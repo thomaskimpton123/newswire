@@ -1,12 +1,12 @@
 {
  "date": "2026-12-16",
  "generated": "2026-12-16T06:23:51.405657+00:00",
- "vibe": "Patch Tuesday's afterglow: vCenter and IIS burning in the wild while AI-driven attacks and agent security move from theory to incident reports.",
+ "vibe": "Patch Tuesday's afterglow gives way to an Australian hack wave: Woolworths offline until the New Year, police and airlines hit, a national response convening — while AI-driven attacks move from theory to incident reports.",
  "stats": {
-  "scanned": 100,
-  "surfaced": 26,
+  "scanned": 200,
+  "surfaced": 35,
   "videos_watched": 5,
-  "sources": 17
+  "sources": 23
  },
  "sections": {
   "cyber": [
@@ -27,6 +27,15 @@
     "score": 9,
     "badge": "must",
     "summary": "NemesIIS Autohunt worm spreads CVE-2026-142748 (9.8 RCE) across unpatched IIS; ransomware crews joining. Patch and scan for web shells."
+   },
+   {
+    "title": "Dark web risk rises for Woolworths, more firms hit with cyberattacks",
+    "source": "SMH.com.au",
+    "loc": "SMH.com.au",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcFBOTnA1RWJNVVg0WkMxWURMdGxRXzVvcVVaSDNKalA5R2pxd0E5dzJmSFo4aXdiQjZBUm4tc0RmcDlzbmJuZk5wWGRHajBxc3E0a0tKVHlMZ3FjdTc2UzVwVUMxV3VJb2dQVUZoYWlKQ3QtVDhURGpsendXY1lYZTVCWGZIYXc1YkxocmtXTXdXZ05feG1HYnBoOXVBak9DMU1lYjdEVGl4OXhoN2h5bk1YRG40VDA4ZHdGbUVQRmtnUUp6a1lRUEY2Vks0a3h2dVc0?oc=5",
+    "score": 9,
+    "badge": "must",
+    "summary": "Australia's biggest retailer keeps online orders down until New Year as dark-web risk rises over customer data; CEO Amanda Bardwell calls the cyber attack a 'worst nightmare'. A national-scale incident-response case study."
    },
    {
     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -65,6 +74,15 @@
     "summary": "AI-powered attack hijacked DEUTZ SerDia's update channel to push an infostealer — another agent-driven supply-chain hit."
    },
    {
+    "title": "NSW Police takes online services offline following suspected third-party data breach",
+    "source": "Australian Cyber Security Magazine",
+    "loc": "Australian Cyber Security Magazine",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5",
+    "score": 8,
+    "badge": "worth",
+    "summary": "Australian police service NSW took online services offline after a suspected third-party data breach — another government estate hit through a vendor rather than its own perimeter."
+   },
+   {
     "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
     "source": "BleepingComputer",
     "loc": "BleepingComputer",
@@ -81,6 +99,42 @@
     "score": 7,
     "badge": "worth",
     "summary": "MetLife confirms cyberattack exposed employee-benefits portal data — treat HR/benefits data as breached."
+   },
+   {
+    "title": "Albanese to convene nation‘s leaders on cyber hacks",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY25mU25KWV9EMkY5YXExWUR6LUR1SmVTOXcwTGczQkRlOFA4OFRtRWVpQXFXRkk2alAwbUxYNXRKQlZjOGZ2RkJ0aHdIa0U4eXZ5S0xkQURDX0xZQUw2WG9mN1pxTXBTQjgzSVVZUUs3c3ZqdGRnNnBFdU1SeElPb0V6aC0tYW5IVWV6WTlTT09EVGRoRWdEMjNfVXNuNmZDbU9EUVdvSTR0Q3hlLWhWVEFEUHZTbF8zRm5yZmllYXpDRlN3Q3FOT0VTUERWWUFaYjJDNDNmX1RiQkhlcVNVWkNZNDQtQTVLa0ptS2YwVjdfeERQeWc?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "The Australian PM will convene the nation's leaders on the hack wave — a coordinated national response is forming on top of the retail and government breaches."
+   },
+   {
+    "title": "Corrective Services hacked as top cyber cop warns about ‘unsophisticated’ operators",
+    "source": "SMH.com.au",
+    "loc": "SMH.com.au",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2duZzRFVDZNSUdYQUEtY3pYa3pEYVdoYWZzVVREdEVSMGdtLU8tMXc5MlJvdTUtTW5kYkpiTmNQRkZRcmpnWW9IX00xQXdCYWhZU0tNMklKd0xYdVhwVEMwMEg0anhMRkcza0N1Q3BOU1RKUk5jR0V2cjRRWTNKQ2tpSXI5d3FoMkRjXzVKWjVFWDJzblpzVkVLS3BBU2h1d0hRWWF3eHoyQVdPQjVRNXpzR1dHaWZnSDFFMG9TbDE?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "NSW Corrective Services was breached as Australia's top cyber cop warns 'unsophisticated' operators are landing the biggest hits — volume over sophistication."
+   },
+   {
+    "title": "Aussie airline latest casualty in hack crisis",
+    "source": "News.com.au",
+    "loc": "News.com.au",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMy1nenRTcVBmcVdMdUdKSDVfVVhmNmdrcG4tZ2ZCdEFXcDBBUW9MeFo2MHpValBOYlZGSXYtMWcxVVBnQTBzWkV0cjUwMnlkelg4R1JZUXhiMkwxTXM1Xzh2eXhybkZ3TmJVMWZuVWVXeE1FWGczaFRObnA3eTdQSXA4MmRQNXBBZ3g0Qmt6ZDhHMkhIdVlzZ011QkNiblFTQ3VQTTlqUEM5Ymk5WVF4NUVHYmRiVDRIU3lVX2lOUllXYThlZHgxb29Tdmc0NkxFT255Q1NFaWg3ZU51TmE4Q2gwZWlBR1FhQUMyZjdjS2s5N1JSMHIwLTJocFVXaWRvTjVCVEc4ZTRVZk9KamdLQW1B0gGXAkFVX3lxTFBXaEUxUXZYaGFnTHp5WHNzQlYtNUlEa0syQmVsU1hQcDJUZ3NYQjFWRGFpS21KTEZZNXhOZUpLODFGSGEzdkVtQk41bzEzRlFoVjBLcTZwa2FfQzdUN1NJY3h5LUZtUkd1VklsVjhWeFhDbjZabWlzcEZnMlpZOWdNZzFub09SR1BSVVdJVlFBaG94bzBMT3VDZUZnc2QwdG1NNjZIeWhTR2tGVlJYTkFjY3VYYkgtRXFxMGZfNUt1ZHFKal9DRzVtMHQzdHIyTWltaUJBaWtOcGNwYUV3cXB2bU9vMGY3X1UwV0lLVmlidFVWV2tweTdqNVAyUWg2VmVBTlNTdzdxMXJ6SXB5STZ6OTdoTk1iYw?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "An Australian airline becomes the latest casualty in the hack crisis — aviation-sector exposure keeps compounding across the national economy."
+   },
+   {
+    "title": "Growing list of Australian retailers including Sportscraft, JAG caught up in Yotpo cyber breach",
+    "source": "The West Australian",
+    "loc": "The West Australian",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUnRHT2J3UHMwT3dLdFFrSlNjN09VcTNvRFJESTZmTU1wSjJYell4QXlMN3hsWEdrTWxIdGFsQTExVTN4MUNnZGYxVmVLbjY4YkNFczlPZHR0aHBxcmJPZTNGanB3VGNYWldIYXhMZXpNS3I2T1ZIMmFvN0FWQkhTYnZYNXFDNmR3LXdOMTVzR0ZyenJNcHdIbXJYYXZ3TDZVeUxxRFZpRjNiMTZyby1LRnZUdHZSNWplRTJWdVV4ZXlIczhZc0dvZWpjdWJWaXJsV2pYeDRmSHU4dFIwckHSAeMBQVVfeXFMTUNyQXVxbnFwZHV2WktYUG93NVZ5ZTM0d0ltYU5ILUs2TU9LQ1ZzTVYzMjVuNFVYTEhsVjZfOVJQX0stcTdmV2twTHFyRG1BTW05RmMwUTNiN2RFWTlFRzJpZ1dLRWxzajI2S0J6Q25NVC1fcC1qM2tiZ0NLYzYyNjJnOEc0Q2pvNUNGZHc0cmVlY1V2S21ZNHhLZTBrVFZwZnNzaEZ6d08zWmJkcjY0dVNiU2FuVTRQU1JBWUFveXV2Ty1CM0RfMXF6Q0ZyMWFFQ0MyY29mdi01dkJLS2lCLTVqYWs?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "SaaS vendor Yotpo's breach sweeps up Australian retailers including Sportscraft and JAG — third-party dependency audits warranted for any Australian estate touching it."
    },
    {
     "title": "AI attack tools are making margin calls on tech debt",
@@ -110,6 +164,15 @@
     "summary": "Deep dive into Kryptos Logic's Intellexa ties maps the spyware supply ecosystem — context on Predator's reach."
    },
    {
+    "title": "How to protect your money and personal data during a cyber attack",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREk1U0pjWVRpWUpoZ1BtNkx4cXBQUXJOTWd5YzEtSURGUEotU1V0WENaWlIyMnRoajV2dGszUTNmUGFCVXN2b0V3eDdjNHVXWDF1WWN1N2lkTWNnQ0tCSWktZ0VZaXZIeExKMm1wcEk2cGljTXhrSVpyVHFmVWw4UUxCc09Xb3BkdFVTLThLQlR5alBaTExUMk95VzdxZ3pCTnRIQ2ctTVdGV050UEtOOWRwOVVCa05mSW0xWnNibTFIbFhqRGJsVkNZNFpBcVdqQ1RNWnk3aHJXRnU3eWpUNUxKZkptd1RHSTBjVjJaODM5SDZEMXV1MGZR?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Practical guidance for Australians on protecting money and personal data while an attack is still in flight."
+   },
+   {
     "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
     "source": "Hacker News",
     "loc": "Hacker News",
@@ -126,6 +189,24 @@
     "score": 5,
     "badge": "skim",
     "summary": "Survey: 95% of businesses use AI but only 10% have security backing it — benchmark for your org's gap."
+   },
+   {
+    "title": "Cyber attacks are money makers, and not just for the crims",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX2xvZklzVkpNWG55dWFqZXZ4SG80bXEwM0owbmxxdnpQNXFLNWtlV2hRVk9sS3FRSlk0MzdsQlpnWW03N3VkTERVa1F1YlplQTI0YVlyNThzSk5jNjB1cUUxU0l3YmVHMXBkMHFiT1hScGkzOEtEbkZqSG1KSzlIcXNIemx0NEFVMXVtMHlQNDJkWXJJT1RCYjA2MkNDTi1qOEpURlQzczZvQXJobWlyd05uLURsMURNdnlIcW9Gb0VPdUJJXzdpMERLX2FOU3I1YldzR2F4Y3JuUkZnbDBweThWTmdFcEZsVlBhMUZ4WQ?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Economics column: cyber attacks are turning into money makers — for the crims and, increasingly, for everyone downstream of a breach."
+   },
+   {
+    "title": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data?",
+    "source": "The Guardian",
+    "loc": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeEV3VmsxSHNlRUhMWE9xc3NreGpTamVUV0pNTlVTVlVvWGlKRTVVSFhfUVIyZUdvX09fZUdUSzUtXzNyUzh6dXNPMm1xSkdHSjhsWFBZeDZpcXFWSlZxdWNERDVMcXZiOHg5YXpDZU5KTUp4ZTM5Q0xCcmZKZEtFZmo2X2o2NXZaWHRaNlpTT1RCNENNdGpfWkJuLThOeVJRZGlHS0N1M1RtaWVKaFE0RXBDc2hwVi02NFNmNHc5QmQyalJiaWp6cnVJUkE2enVyNWxEUVl1WnpQNy0wYzRlbnBlOA?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Analysis of why Australian companies that get hacked are treated as victims even when they lose our data — accountability questions for the national debate."
    }
   ],
   "ai": [

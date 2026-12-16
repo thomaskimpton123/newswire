@@ -331,8 +331,13 @@ const TOPICS=[
     "double extortion","encrypted its network","encrypted their network"]},
   {key:"zeroday", label:"Zero-Day", keywords:["zero-day","zero day","0-day","actively exploited",
     "actively exploiting","in the wild exploitation","under active attack"]},
+  // Australia desk: items marked Australian AND cyber-relevant (title+summary matched).
+  // Custom regex — requires an AUSTRAL* marker plus a cyber term anywhere in the text.
+  {key:"australia", label:"Australia",
+   re:/\b(?=[\s\S]*\baustral)(?=[\s\S]*(?:attack|breach|hack|ransom|cyber|malware|phish|vulnerab|compromis|worm|botnet|ddos|zero-day|data leak))/i},
 ];
 TOPICS.forEach(t=>{
+  if(t.re)return;
   const kw="\\b(?:"+t.keywords.map(escRe).join("|")+")\\b";
   const stems=(t.stems&&t.stems.length)?"|\\b(?:"+t.stems.map(escRe).join("|")+")":"";
   t.re=new RegExp(kw+stems,"i");
