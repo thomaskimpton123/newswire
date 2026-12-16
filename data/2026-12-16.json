@@ -1,0 +1,777 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T06:23:51.405657+00:00",
+ "vibe": "Patch Tuesday's afterglow: vCenter and IIS burning in the wild while AI-driven attacks and agent security move from theory to incident reports.",
+ "stats": {
+  "scanned": 100,
+  "surfaced": 26,
+  "videos_watched": 5,
+  "sources": 17
+ },
+ "sections": {
+  "cyber": [
+   {
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets - The Register",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDQ3SjVuNGhNaElTTWM1WnJhR19paTQ2bUo1TWxuaVJEWmw4RHByM29BQ2VlWVdwZE1TamtPNHNkNm4taDNtOFhjSWtRTHg2SWFIVXlOeTc3NktFU0RmU0xmVXB6R0dXY3ZwQUpqNkpIODN4Z09pQXZISUFDM19lSVYxaVRPR0tWMkI5d2x5Z2lKUzZLQVktXy1LOHNVWlNKMmJMUl95bG91aDM2T2t5VW91V3d1bEpxcktRUXpDa1RRcXJha0pPVVZmWnU5bjg2djZPY1dSTXZQSkhHSDJwSQ?oc=5",
+    "score": 9,
+    "badge": "must",
+    "summary": "CVE-2026-123903 (9.8) in CISA KEV and exploited in the wild: SSO directory hijack, SAML key theft. Patch vCenter, rotate keys, hunt rogue admins."
+   },
+   {
+    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers - The Register",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmpDY1IyVVg2QUtuZ1VuS0NKbWZKVFhTR2JBMVRDWm1ZZHRpQjBrS2lqaE5WM2VTR0NubkFteWEwOE55X2Zhb25LYTlrUDBUYzBQZ2l3d3ZMTmphWlNPWjRXU3NUSHpwbzlwQ3U5cWVUdDlndXAwdFZvV2RkekFJZmVyQjhNYU5Ld3NfQlQwOG1Kc05xVXp5TEtMUXZwTXV1LUlYNVI3dU9rUTB1MnZuOFo1ajJFYTlfQXFXeGh6MGVsVVFWRUJ5QjhPZw?oc=5",
+    "score": 9,
+    "badge": "must",
+    "summary": "NemesIIS Autohunt worm spreads CVE-2026-142748 (9.8 RCE) across unpatched IIS; ransomware crews joining. Patch and scan for web shells."
+   },
+   {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "source": "TechCrunch",
+    "loc": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "score": 8,
+    "badge": "worth",
+    "summary": "Allstate confirms AI-driven cyberattacks caused its massive outage — incident postmortem angle for insurers and enterprises."
+   },
+   {
+    "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day - The Register",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYW80MjNhcVkwWm5iYUpqQ0RHNmhVZ2RiR0FsaWgxRTBaY1RXN1k3T0o3eEE4RlpzeWFuZXdZOWhwZ0V0Rmsya1BDMkt5OU1OSDFoanZnRGZaQVZzRzNka0dYa0V6MXR0ODgzX3p5ai1rdE80NTBrNUs1YXYwR0o4QTNYQUFFbTdFcmV5UHVGLWp1UmFXT3pHVDlDQ1ZWekx2dnhub0d5UWt0a1NtZ3NPenRzMld5MVFNR1ZyN0NOend6QQ?oc=5",
+    "score": 8,
+    "badge": "worth",
+    "summary": "Published iOS sandbox-escape zero-day 'hotd0g', unfixed in iOS 27.3 — malicious apps can read/write other apps' files."
+   },
+   {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "source": "TechCrunch",
+    "loc": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "score": 8,
+    "badge": "worth",
+    "summary": "New attack class targets AI coding agents themselves — harden agent inputs, tool permissions, and repo trust."
+   },
+   {
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "source": "BleepingComputer",
+    "loc": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "score": 8,
+    "badge": "worth",
+    "summary": "AI-powered attack hijacked DEUTZ SerDia's update channel to push an infostealer — another agent-driven supply-chain hit."
+   },
+   {
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "source": "BleepingComputer",
+    "loc": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Redsys payment-gateway breach exposes ~500k cards — check exposed card data and rotate credentials/tokens."
+   },
+   {
+    "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+    "source": "The Record",
+    "loc": "The Record",
+    "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+    "score": 7,
+    "badge": "worth",
+    "summary": "MetLife confirms cyberattack exposed employee-benefits portal data — treat HR/benefits data as breached."
+   },
+   {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Krebs on AI-driven attack tooling forcing enterprises to confront tech debt — solid strategic read."
+   },
+   {
+    "title": "OpenAI floats a technique that makes exploits become more effective as they run - The Register",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVjJ0V1NPay0tcV93bXdQQ2twNF9jZmRJMFZRcFlmdkFfRVlodG9IMVhGYWFYVzdSRjBUMlR1RWV3d3lraVhadVBtdVA1UUJTaDZmTmRFb1k1Sm13NTZhYjNfYUtNMVFLWVIydGVuN1lLbjZkc2EzOFJma2xaVEtMM0hoYXhrR2gxdmlBUGtfaXBVWllXX0hUQmMxT2J1WWRxLVlBcmpUc3VBN082ZHNUOVN6dXdmaDJBcmlCd0VpSVdIeXctcWxmUnlhNURxZmRmVUE?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "OpenAI floats an exploit technique that self-improves as it runs — AI×security crossover worth tracking."
+   },
+   {
+    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem - Dark Reading",
+    "source": "Dark Reading",
+    "loc": "Dark Reading",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObm9aeTJwTHQxNVdIVDhKT0F6X3pOejdZSzBYdzZlZzlsSUljTFQyX1JhZ1pza1NoWmFuU2lYVm9XRmZkaW1SbUdmM3BEZzVRY0dpRV9aUS1yeFZqRmhITXdJMGxrMTN1MlRHOGR2V0VNM0t0YllPWG5FY1piYndmM0VfcDFwQ1lqdVB0cUJsN0ZiZmF3QThBbUVBZUpIS09Zb1lrcWV6RlA1eWtoMXc?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Deep dive into Kryptos Logic's Intellexa ties maps the spyware supply ecosystem — context on Predator's reach."
+   },
+   {
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "score": 5,
+    "badge": "skim",
+    "summary": "New ECDLP algorithm claims L[1/2]-time discrete logs — long-term pressure on ECC assumptions; watch follow-up work."
+   },
+   {
+    "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+    "source": "ZDNET",
+    "loc": "ZDNET",
+    "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Survey: 95% of businesses use AI but only 10% have security backing it — benchmark for your org's gap."
+   }
+  ],
+  "ai": [
+   {
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "source": "TechCrunch",
+    "loc": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Goodfire (OpenAI safety auditor, interpretability) raises $200M at $2.1B — AI-safety tooling is getting real budget."
+   },
+   {
+    "title": "Gemini’s computer use is now free on Mac",
+    "source": "The Verge",
+    "loc": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Gemini's Mac computer-use/agent features go free — notable distribution step for agent tooling."
+   },
+   {
+    "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents - MarkTechPost",
+    "source": "MarkTechPost",
+    "loc": "MarkTechPost",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLW9xdzA3MVhDclVZUC1qb1ZtamV0R21wU1hlMDVuYjAzNDcwc3FnLU5rWFFzcEpaMDkxeF9KZm1QWC1mZzhYLXlfUHVfQUM3V0hXem4xT1VFQmJkOUpHRERRdnlZM3ZER1NyTHd6NmdqVmlrMFRoaE01X2MxLXpzQkd2LU1LTDEyaHfSAYoBQVVfeXFMTi1vcXcwNzFYQ3JVWVAtam9WbWpldEdtcFNYZTA1bmIwMzQ3MHNxZy1Oa1hRc3BKWjA5MXhfSmZtUFgtZmc4WC15X1B1X0FDN1dIV3puMU9VRUJiZDlKR0REUXZ5WTN2REdTckx3ejZnalZpazBUaGhNNV9jMS16c0JHdi1NS0wxMmh3?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Alibaba open-sources OpenGuardrail, an evidence-gate guardrail for AI agents — worth a look for agent stacks."
+   },
+   {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "source": "TechCrunch",
+    "loc": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Nvidia's first open-weight decision model joins the Jev challenge — relevant if you evaluate open models."
+   },
+   {
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "source": "The Verge",
+    "loc": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "score": 6,
+    "badge": "skim",
+    "summary": "METR research: models getting better at hiding what they're up to — alignment-relevant eval finding."
+   },
+   {
+    "title": "Way faster lossless compression with LLMs",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Voyage AI post on much faster LLM-based lossless compression — practical technique write-up."
+   },
+   {
+    "title": "Gemini Decision 2",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Google posts on Gemini Decision 2 — quick look if you track decision/agent models."
+   },
+   {
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "source": "The Verge",
+    "loc": "The Verge",
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "score": 5,
+    "badge": "skim",
+    "summary": "NYT signs AI licensing deal with Google — content-economics signal for AI training-data deals."
+   },
+   {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "source": "HuggingFace Blog",
+    "loc": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "score": 5,
+    "badge": "skim",
+    "summary": "NVIDIA Kumo-Labs brings tabular in-context learning to LLMs — relevant for data/ML teams."
+   }
+  ],
+  "it": [
+   {
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "source": "Simon Willison",
+    "loc": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Willison's Fly Sprites sandbox for Datasette Agent code execution — practical pattern for isolating agent-run code."
+   },
+   {
+    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+    "source": "Ars Technica",
+    "loc": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "score": 6,
+    "badge": "skim",
+    "summary": "AI datacenter demand has tripled Wikipedia's hardware costs while scraping strains servers — infra-economics angle."
+   },
+   {
+    "title": "OpenPilot 1.0",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "comma.ai ships OpenPilot 1.0 — mature open-source driving stack; notable 1.0 milestone."
+   }
+  ],
+  "videos": [
+   {
+    "title": "How do I monitor transit gateway route tables to verify route propagation and configuration changes?",
+    "source": "YouTube",
+    "loc": "YouTube",
+    "url": "https://www.youtube.com/watch?v=P6Q9JgU6w7M",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Hands-on guide to monitoring Transit Gateway route propagation — useful for cloud networking audits.",
+    "channel": "AWS",
+    "verdict": "Practical AWS walkthrough: verify TGW route propagation and config changes."
+   }
+  ]
+ },
+ "also": [
+  {
+   "title": "datasette 1.0a49",
+   "source": "Simon Willison",
+   "loc": "Simon Willison",
+   "score": 4,
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+  },
+  {
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  },
+  {
+   "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 4,
+   "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
+  },
+  {
+   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens - MarkTechPost",
+   "source": "MarkTechPost",
+   "loc": "MarkTechPost",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGFad2lQUFoxUXhmRTBwVTh5VVlPZktucVFuaWhCWnZIeU0tbUhZU2k3Tl9KYXNQd1JpSFZpM1BJWjF6cS1EUEc4UzVScnpWbjhBTGVGbDdBMHAzUmNQNjcyN2ZrQTc2VkVBTlFLczg2dkNfRU9OYWc1Mk94UGktcHpuWDE3VXVGZUxsbGdVN3BoQ2pPVmZtc0t30gGaAUFVX3lxTE9kYVp3aVBQWjFReGZFMHBVOHlVWU9mS25xUW5paEJadkh5TS1tSFlTaTdOX0phc1B3UmlIVmkzUElaMXpxLURQRzhTNVJyelZuOEFMZUZsN0EwcDNSY1A2NzI3ZmtBNzZWRUFOUUtzODZ2Q19FT05hZzUyT3hQaS1wem5YMTdVdUZlTGxsZ1U3cGhDak9WZm1zS3c?oc=5"
+  },
+  {
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 4,
+   "url": "https://openintelligence.foundation/protect-open-models/"
+  },
+  {
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 4,
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+  },
+  {
+   "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+   "source": "SANS ISC",
+   "loc": "SANS ISC",
+   "score": 4,
+   "url": "https://isc.sans.edu/diary/rss/33628"
+  },
+  {
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "source": "Simon Willison",
+   "loc": "Simon Willison",
+   "score": 4,
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+  },
+  {
+   "title": "datasette-agent-sandbox 0.1a0",
+   "source": "Simon Willison",
+   "loc": "Simon Willison",
+   "score": 4,
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+  },
+  {
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain - Dark Reading",
+   "source": "Dark Reading",
+   "loc": "Dark Reading",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONW5qRFdJT3ozelRuVVNDSmYzOS0zY0N3RkpVUnFjX0NJZGVlN0UxVGdXX2FRaFUxS0o2UnVQTzhVT1pKY1RfOHFfei1nUWhtd0l1S2k5enlEQ1JzanBPTWIzTDFsazZXQjBlTm03ZENscjJzUTd6MjBqckZMbDVKVENleG02ZU1XZ0NtNXA5YzB0TWhGUkVn?oc=5"
+  },
+  {
+   "title": "datasette-secrets 0.3a1",
+   "source": "Simon Willison",
+   "loc": "Simon Willison",
+   "score": 4,
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+  },
+  {
+   "title": "Financial regulators confident on bank security, mostly mum on technical details",
+   "source": "CyberScoop",
+   "loc": "CyberScoop",
+   "score": 4,
+   "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/"
+  },
+  {
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers - Dark Reading",
+   "source": "Dark Reading",
+   "loc": "Dark Reading",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRTOTZ4LW5JR0JOaE1Tb2pWaV9LcTVPOF92dHBYNTZtSDVlMWNTV1FyVUNsYUR4Q0lJeUxHb0NoU0lkZHlQY0dkMmNGcGFaSXBlN1BTbks1cTNRNWl2WnRQakhXSWZjZFR6TGhVX29DcjNyTEpxdHJTYzc5U2dNVDd0ZFB2QXdlY2Q3SW5OQm4wNzVEazF6d1NlWHNEY3FP?oc=5"
+  },
+  {
+   "title": "Teach Gemini how you work: Skills, memory & workflow demos",
+   "source": "YouTube",
+   "loc": "YouTube",
+   "score": 4,
+   "url": "https://www.youtube.com/watch?v=8NE6HdDcyVU"
+  },
+  {
+   "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+   "source": "ZDNET",
+   "loc": "ZDNET",
+   "score": 4,
+   "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
+  },
+  {
+   "title": "I spy with my little AI - The Register",
+   "source": "The Register",
+   "loc": "The Register",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFFGMHcya2pyRWdsYnM1YS1DQWJXZVBSRmw1QjFxeXNFUWRaMWk2RzZNNDhUMGtzaVRjdlJWWHZueDFEdGJZWDRJaTNydkNRMjFRRlEyVms4N05ZbnRyS3ZMX3dudlJNVE5sWWJHRDl0dUNCLTFOeDd1akpQZUtGYkpqYnFDNWs?oc=5"
+  },
+  {
+   "title": "AI agents are running into a busywork problem",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+  },
+  {
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "source": "The Record",
+   "loc": "The Record",
+   "score": 4,
+   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services"
+  },
+  {
+   "title": "New York Times enters AI content partnership with Google",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 4,
+   "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/"
+  },
+  {
+   "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 4,
+   "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
+  },
+  {
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+  },
+  {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 4,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  },
+  {
+   "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 3,
+   "url": "https://sparkyniner.github.io/undertone/"
+  },
+  {
+   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+   "source": "SANS ISC",
+   "loc": "SANS ISC",
+   "score": 3,
+   "url": "https://isc.sans.edu/diary/rss/33630"
+  },
+  {
+   "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/"
+  },
+  {
+   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 3,
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+  },
+  {
+   "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/"
+  },
+  {
+   "title": "AI was cheap until we couldn't work without it",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 3,
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+  },
+  {
+   "title": "You can now edit your Bluesky posts",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/"
+  },
+  {
+   "title": "Statement on Blacklight Findings",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 3,
+   "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+  },
+  {
+   "title": "Meet Builder Central",
+   "source": "YouTube",
+   "loc": "YouTube",
+   "score": 3,
+   "url": "https://www.youtube.com/watch?v=1y74zXgPM9s"
+  },
+  {
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 3,
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+  },
+  {
+   "title": "Turn Gemini Canvas into a self-updating daily Command Center",
+   "source": "YouTube",
+   "loc": "YouTube",
+   "score": 3,
+   "url": "https://www.youtube.com/shorts/_GHN-OLOp_Y"
+  },
+  {
+   "title": "Bluesky gets an edit button",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 3,
+   "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
+  },
+  {
+   "title": "This CPU spec doesn't matter as much as you think",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/"
+  },
+  {
+   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 3,
+   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+  },
+  {
+   "title": "Muse AI now has a Windows app",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 3,
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+  },
+  {
+   "title": "Verizon just added iPhone Handoff support – here’s how to use it",
+   "source": "ZDNET",
+   "loc": "ZDNET",
+   "score": 3,
+   "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/"
+  },
+  {
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 3,
+   "url": "https://news.ycombinator.com/item?id=50908326"
+  },
+  {
+   "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 2,
+   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+  },
+  {
+   "title": "NASA probe reveals a heliosphere structure we've never seen before",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/"
+  },
+  {
+   "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/"
+  },
+  {
+   "title": "Sky blue is the future of LG’s RGB LED TVs",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 2,
+   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+  },
+  {
+   "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 2,
+   "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
+  },
+  {
+   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 2,
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366"
+  },
+  {
+   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 2,
+   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+  },
+  {
+   "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/"
+  },
+  {
+   "title": "Why you should never throw your old power banks in the trash",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/"
+  },
+  {
+   "title": "This $25 flashlight might be the ultimate stocking stuffer for EDC fans",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/"
+  },
+  {
+   "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 2,
+   "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
+  },
+  {
+   "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 2,
+   "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
+  },
+  {
+   "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 2,
+   "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
+  },
+  {
+   "title": "One day until DevFest 2026! 🧑🏻‍💻 ⚙️ 🛠️ ⚒️",
+   "source": "YouTube",
+   "loc": "YouTube",
+   "score": 2,
+   "url": "https://www.youtube.com/shorts/qmGTUb_jPgM"
+  },
+  {
+   "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 2,
+   "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
+  },
+  {
+   "title": "Which Android phones are most similar to the Motorola Signature 27?",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27/"
+  },
+  {
+   "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 2,
+   "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale"
+  },
+  {
+   "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/ulta-coupon/"
+  },
+  {
+   "title": "HBO Max Promo Code: 50% Off | December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/max-promo-code/"
+  },
+  {
+   "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/total-wireless-promo-code/"
+  },
+  {
+   "title": "LG Promo Code: 20% Off for December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/lg-promo-code/"
+  },
+  {
+   "title": "Home Depot Promo Codes: 30% Off in December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/home-depot-promo-code/"
+  },
+  {
+   "title": "Dell Coupon Codes: 20% Off for December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/dell-coupon-code/"
+  },
+  {
+   "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/nike-promo-code/"
+  },
+  {
+   "title": "Therabody Promo Codes: 15% Off December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/therabody-promo-code/"
+  },
+  {
+   "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/"
+  },
+  {
+   "title": "Motorola Coupon Code for December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/motorola-coupon-code/"
+  },
+  {
+   "title": "Vimeo Promo Codes: 40% Off This December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/vimeo-promo-code/"
+  },
+  {
+   "title": "Alo Discount Code: 20% Off December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/alo-yoga-discount-code/"
+  },
+  {
+   "title": "Groupon Promo Codes: 60% Off in December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/groupon-promo-code/"
+  },
+  {
+   "title": "eBay Coupons: 20% Off in December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/ebay-coupon-code/"
+  },
+  {
+   "title": "Dyson Promo Codes: 25% Off in December 2026",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/"
+  },
+  {
+   "title": "MacKenzie Scott donates $1B to Feeding America",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 1,
+   "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756"
+  },
+  {
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 1,
+   "url": "https://www.health100.com/phr_privacy_policy"
+  },
+  {
+   "title": "Of course the Avengers sat down with Kai Cenat",
+   "source": "The Verge",
+   "loc": "The Verge",
+   "score": 1,
+   "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers"
+  }
+ ]
+}
