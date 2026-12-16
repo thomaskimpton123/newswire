@@ -11,7 +11,7 @@
  "sections": {
   "cyber": [
    {
-    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets - The Register",
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
     "source": "The Register",
     "loc": "The Register",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDQ3SjVuNGhNaElTTWM1WnJhR19paTQ2bUo1TWxuaVJEWmw4RHByM29BQ2VlWVdwZE1TamtPNHNkNm4taDNtOFhjSWtRTHg2SWFIVXlOeTc3NktFU0RmU0xmVXB6R0dXY3ZwQUpqNkpIODN4Z09pQXZISUFDM19lSVYxaVRPR0tWMkI5d2x5Z2lKUzZLQVktXy1LOHNVWlNKMmJMUl95bG91aDM2T2t5VW91V3d1bEpxcktRUXpDa1RRcXJha0pPVVZmWnU5bjg2djZPY1dSTXZQSkhHSDJwSQ?oc=5",
@@ -20,7 +20,7 @@
     "summary": "CVE-2026-123903 (9.8) in CISA KEV and exploited in the wild: SSO directory hijack, SAML key theft. Patch vCenter, rotate keys, hunt rogue admins."
    },
    {
-    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers - The Register",
+    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
     "source": "The Register",
     "loc": "The Register",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmpDY1IyVVg2QUtuZ1VuS0NKbWZKVFhTR2JBMVRDWm1ZZHRpQjBrS2lqaE5WM2VTR0NubkFteWEwOE55X2Zhb25LYTlrUDBUYzBQZ2l3d3ZMTmphWlNPWjRXU3NUSHpwbzlwQ3U5cWVUdDlndXAwdFZvV2RkekFJZmVyQjhNYU5Ld3NfQlQwOG1Kc05xVXp5TEtMUXZwTXV1LUlYNVI3dU9rUTB1MnZuOFo1ajJFYTlfQXFXeGh6MGVsVVFWRUJ5QjhPZw?oc=5",
@@ -38,7 +38,7 @@
     "summary": "Allstate confirms AI-driven cyberattacks caused its massive outage — incident postmortem angle for insurers and enterprises."
    },
    {
-    "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day - The Register",
+    "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
     "source": "The Register",
     "loc": "The Register",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYW80MjNhcVkwWm5iYUpqQ0RHNmhVZ2RiR0FsaWgxRTBaY1RXN1k3T0o3eEE4RlpzeWFuZXdZOWhwZ0V0Rmsya1BDMkt5OU1OSDFoanZnRGZaQVZzRzNka0dYa0V6MXR0ODgzX3p5ai1rdE80NTBrNUs1YXYwR0o4QTNYQUFFbTdFcmV5UHVGLWp1UmFXT3pHVDlDQ1ZWekx2dnhub0d5UWt0a1NtZ3NPenRzMld5MVFNR1ZyN0NOend6QQ?oc=5",
@@ -92,7 +92,7 @@
     "summary": "Krebs on AI-driven attack tooling forcing enterprises to confront tech debt — solid strategic read."
    },
    {
-    "title": "OpenAI floats a technique that makes exploits become more effective as they run - The Register",
+    "title": "OpenAI floats a technique that makes exploits become more effective as they run",
     "source": "The Register",
     "loc": "The Register",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVjJ0V1NPay0tcV93bXdQQ2twNF9jZmRJMFZRcFlmdkFfRVlodG9IMVhGYWFYVzdSRjBUMlR1RWV3d3lraVhadVBtdVA1UUJTaDZmTmRFb1k1Sm13NTZhYjNfYUtNMVFLWVIydGVuN1lLbjZkc2EzOFJma2xaVEtMM0hoYXhrR2gxdmlBUGtfaXBVWllXX0hUQmMxT2J1WWRxLVlBcmpUc3VBN082ZHNUOVN6dXdmaDJBcmlCd0VpSVdIeXctcWxmUnlhNURxZmRmVUE?oc=5",
@@ -101,7 +101,7 @@
     "summary": "OpenAI floats an exploit technique that self-improves as it runs — AI×security crossover worth tracking."
    },
    {
-    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem - Dark Reading",
+    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
     "source": "Dark Reading",
     "loc": "Dark Reading",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObm9aeTJwTHQxNVdIVDhKT0F6X3pOejdZSzBYdzZlZzlsSUljTFQyX1JhZ1pza1NoWmFuU2lYVm9XRmZkaW1SbUdmM3BEZzVRY0dpRV9aUS1yeFZqRmhITXdJMGxrMTN1MlRHOGR2V0VNM0t0YllPWG5FY1piYndmM0VfcDFwQ1lqdVB0cUJsN0ZiZmF3QThBbUVBZUpIS09Zb1lrcWV6RlA1eWtoMXc?oc=5",
@@ -148,7 +148,7 @@
     "summary": "Gemini's Mac computer-use/agent features go free — notable distribution step for agent tooling."
    },
    {
-    "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents - MarkTechPost",
+    "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
     "source": "MarkTechPost",
     "loc": "MarkTechPost",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLW9xdzA3MVhDclVZUC1qb1ZtamV0R21wU1hlMDVuYjAzNDcwc3FnLU5rWFFzcEpaMDkxeF9KZm1QWC1mZzhYLXlfUHVfQUM3V0hXem4xT1VFQmJkOUpHRERRdnlZM3ZER1NyTHd6NmdqVmlrMFRoaE01X2MxLXpzQkd2LU1LTDEyaHfSAYoBQVVfeXFMTi1vcXcwNzFYQ3JVWVAtam9WbWpldEdtcFNYZTA1bmIwMzQ3MHNxZy1Oa1hRc3BKWjA5MXhfSmZtUFgtZmc4WC15X1B1X0FDN1dIV3puMU9VRUJiZDlKR0REUXZ5WTN2REdTckx3ejZnalZpazBUaGhNNV9jMS16c0JHdi1NS0wxMmh3?oc=5",
@@ -277,7 +277,7 @@
    "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
   },
   {
-   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens - MarkTechPost",
+   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
    "source": "MarkTechPost",
    "loc": "MarkTechPost",
    "score": 4,
@@ -319,7 +319,7 @@
    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
   },
   {
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain - Dark Reading",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
    "source": "Dark Reading",
    "loc": "Dark Reading",
    "score": 4,
@@ -340,7 +340,7 @@
    "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/"
   },
   {
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers - Dark Reading",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
    "source": "Dark Reading",
    "loc": "Dark Reading",
    "score": 4,
@@ -361,7 +361,7 @@
    "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
   },
   {
-   "title": "I spy with my little AI - The Register",
+   "title": "I spy with my little AI",
    "source": "The Register",
    "loc": "The Register",
    "score": 4,
