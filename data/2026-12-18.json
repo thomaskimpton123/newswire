@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-17T23:13:31.451132+00:00",
+ "vibe": "Australia's breach wave forces a national summit while Woolworths stays dark; Oracle and vCenter flaws in the wild demand patches.",
+ "stats": {
+  "scanned": 100,
+  "surfaced": 51,
+  "videos_watched": 0,
+  "sources": 41
+ },
+ "sections": {
+  "cyber": [
+   {
+    "title": "Woolworths online shopping will be down until new year",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObTc4RFZaamF6MmVEUUVGVEd6Z2FUMG1oUXZpVDN1dzJWbWs5UC1DcFZDVEtwRUIyczhtOHRFOGE5amMxM3o3dGJNWXR0UTJ2dUZ5UWtMQ0w5RGtSRTRmQy1JUmhVRmRtZXZtWWFKZFdHcjY1c2cxd2EtNHNIRUlHYlk3ekQzdWRnN0x3dWs4YUZQWDd3STZ6aHJZX203TTRkZkZSTWh1azBiSkw0ZktBVDRTRFEzc3dNb2hPS0VKZlRfMEFFUnlKMy1hUmlSVlNkYzA1dHNqZkczSWt3ZmVTcTJ0SnotUXJkNTJyOVllTlhOSzNFQkRFb0NLNTE5ZFd1?oc=5",
+    "score": 9,
+    "badge": "must",
+    "summary": "Australia's biggest retailer dark until New Year after a cyber attack; shelves empty, food supply strained. Biggest Australian incident of the year."
+   },
+   {
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "source": "The Hacker News",
+    "loc": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2Y4aGgxSHdxWTJWaFRBcW5IcmpzUnBCNnc5ZEE5WjkzSzN0MzNLWDVaMG1TNzVGVTVDY0QtaEFjNnBPNjBuczRFTlU5VE5NaXgyRFJQdjR0LXJpbXkwS0JrcmZ5OG56cW5PRy0xaS1rNDYzYlFqMG42d1BjZ1BhNnpiNk4?oc=5",
+    "score": 9,
+    "badge": "must",
+    "summary": "Unauthenticated Oracle Database RCE via a 24-year-old flaw — patch now if you run Oracle DB anywhere in the estate."
+   },
+   {
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "source": "The Hacker News",
+    "loc": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTNuNHdZeV9aYmlrTG9IcGJhUlpsTUZacjJxclp0Qlh4TFhzWERvV3FtN2w5T3Mtc2t2ZmVhTzdSdGRZMWFtbWhrdVBnWGRRXzhwM2RXVWZUNTZLTDNTa2JyUkFhdzd5bFZzU1ROaGVGVE9RN29jdFNhd2x4Q1VHVmNEUQ?oc=5",
+    "score": 9,
+    "badge": "must",
+    "summary": "CISA KEV: VMware vCenter and ONLYOFFICE flaws exploited in the wild — patch vCenter now if you run it."
+   },
+   {
+    "title": "NSW Police takes online services offline following suspected third-party data breach",
+    "source": "Australian Cyber Security Magazine",
+    "loc": "Australian Cyber Security Magazine",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5",
+    "score": 8,
+    "badge": "worth",
+    "summary": "NSW Police took online services offline after a suspected third-party breach — significant Australian government incident; watch scope."
+   },
+   {
+    "title": "Albanese to convene nation‘s leaders on cyber hacks",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY25mU25KWV9EMkY5YXExWUR6LUR1SmVTOXcwTGczQkRlOFA4OFRtRWVpQXFXRkk2alAwbUxYNXRKQlZjOGZ2RkJ0aHdIa0U4eXZ5S0xkQURDX0xZQUw2WG9mN1pxTXBTQjgzSVVZUUs3c3ZqdGRnNnBFdU1SeElPb0V6aC0tYW5IVWV6WTlTT09EVGRoRWdEMjNfVXNuNmZDbU9EUVdvSTR0Q3hlLWhWVEFEUHZTbF8zRm5yZmllYXpDRlN3Q3FOT0VTUERWWUFaYjJDNDNmX1RiQkhlcVNVWkNZNDQtQTVLa0ptS2YwVjdfeERQeWc?oc=5",
+    "score": 8,
+    "badge": "worth",
+    "summary": "PM Albanese convenes a national leaders' summit on the cyber attack crisis — national response imminent; policy fallout for business."
+   },
+   {
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "source": "BleepingComputer",
+    "loc": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "score": 8,
+    "badge": "worth",
+    "summary": "Automated phishing kit hijacked 2,800 Microsoft 365 accounts — audit OAuth grants and app passwords now."
+   },
+   {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "score": 8,
+    "badge": "worth",
+    "summary": "Researcher ships an iOS zero-day after Apple did not respond — patch/monitor; Apple's slow-response pattern."
+   },
+   {
+    "title": "Aussie airline latest casualty in hack crisis",
+    "source": "News.com.au",
+    "loc": "News.com.au",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMy1nenRTcVBmcVdMdUdKSDVfVVhmNmdrcG4tZ2ZCdEFXcDBBUW9MeFo2MHpValBOYlZGSXYtMWcxVVBnQTBzWkV0cjUwMnlkelg4R1JZUXhiMkwxTXM1Xzh2eXhybkZ3TmJVMWZuVWVXeE1FWGczaFRObnA3eTdQSXA4MmRQNXBBZ3g0Qmt6ZDhHMkhIdVlzZ011QkNiblFTQ3VQTTlqUEM5Ymk5WVF4NUVHYmRiVDRIU3lVX2lOUllXYThlZHgxb29Tdmc0NkxFT255Q1NFaWg3ZU51TmE4Q2gwZWlBR1FhQUMyZjdjS2s5N1JSMHIwLTJocFVXaWRvTjVCVEc4ZTRVZk9KamdLQW1B0gGXAkFVX3lxTFBXaEUxUXZYaGFnTHp5WHNzQlYtNUlEa0syQmVsU1hQcDJUZ3NYQjFWRGFpS21KTEZZNXhOZUpLODFGSGEzdkVtQk41bzEzRlFoVjBLcTZwa2FfQzdUN1NJY3h5LUZtUkd1VklsVjhWeFhDbjZabWlzcEZnMlpZOWdNZzFub09SR1BSVVdJVlFBaG94bzBMT3VDZUZnc2QwdG1NNjZIeWhTR2tGVlJYTkFjY3VYYkgtRXFxMGZfNUt1ZHFKal9DRzVtMHQzdHIyTWltaUJBaWtOcGNwYUV3cXB2bU9vMGY3X1UwV0lLVmlidFVWV2tweTdqNVAyUWg2VmVBTlNTdzdxMXJ6SXB5STZ6OTdoTk1iYw?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Another Australian airline joins the crisis — the breach wave is spreading across sectors; check exposure to affected vendors."
+   },
+   {
+    "title": "Growing list of Australian retailers including Sportscraft, JAG caught up in Yotpo cyber breach",
+    "source": "The West Australian",
+    "loc": "The West Australian",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUnRHT2J3UHMwT3dLdFFrSlNjN09VcTNvRFJESTZmTU1wSjJYell4QXlMN3hsWEdrTWxIdGFsQTExVTN4MUNnZGYxVmVLbjY4YkNFczlPZHR0aHBxcmJPZTNGanB3VGNYWldIYXhMZXpNS3I2T1ZIMmFvN0FWQkhTYnZYNXFDNmR3LXdOMTVzR0ZyenJNcHdIbXJYYXZ3TDZVeUxxRFZpRjNiMTZyby1LRnZUdHZSNWplRTJWdVV4ZXlIczhZc0dvZWpjdWJWaXJsV2pYeDRmSHU4dFIwckHSAeMBQVVfeXFMTUNyQXVxbnFwZHV2WktYUG93NVZ5ZTM0d0ltYU5ILUs2TU9LQ1ZzTVYzMjVuNFVYTEhsVjZfOVJQX0stcTdmV2twTHFyRG1BTW05RmMwUTNiN2RFWTlFRzJpZ1dLRWxzajI2S0J6Q25NVC1fcC1qM2tiZ0NLYzYyNjJnOEc0Q2pvNUNGZHc0cmVlY1V2S21ZNHhLZTBrVFZwZnNzaEZ6d08zWmJkcjY0dVNiU2FuVTRQU1JBWUFveXV2Ty1CM0RfMXF6Q0ZyMWFFQ0MyY29mdi01dkJLS2lCLTVqYWs?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Yotpo breach widens: Sportscraft, JAG and other Australian retailers exposed — audit Yotpo in your SaaS stack."
+   },
+   {
+    "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
+    "source": "Reuters",
+    "loc": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUhFMkh2NXFUVHFNY19pazJUMHFGZjFRQUNaUTYyelBmU2FDeDJUbkxCRUtJSjZYNWxUUXJoMnBZWVpqOXRNZEZaQXVJUnVLZmFjT2lRT1czbU1hZ2FvTUdDdVkxZWsza0ZGRG5xN3h0bTk5bkN3VjdiWG96VUNzNlhzd2JieEJ5SWg1b203LTc2a0JqVHRkQjBsN25qWERCTUVzMzZ5ZXN3ZUlUWlNpWGd2Y0h2aExKMjZmb0ZkcDZDVzljcFk5bFpQT1Zldw?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Reuters: Universal Store confirms customer and employee data breach — one of many Australian retail breaches this week."
+   },
+   {
+    "title": "Corrective Services hacked as top cyber cop warns about ‘unsophisticated’ operators",
+    "source": "SMH.com.au",
+    "loc": "SMH.com.au",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2duZzRFVDZNSUdYQUEtY3pYa3pEYVdoYWZzVVREdEVSMGdtLU8tMXc5MlJvdTUtTW5kYkpiTmNQRkZRcmpnWW9IX00xQXdCYWhZU0tNMklKd0xYdVhwVEMwMEg0anhMRkcza0N1Q3BOU1RKUk5jR0V2cjRRWTNKQ2tpSXI5d3FoMkRjXzVKWjVFWDJzblpzVkVLS3BBU2h1d0hRWWF3eHoyQVdPQjVRNXpzR1dHaWZnSDFFMG9TbDE?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "NSW Corrective Services hacked too; cyber coordinator warns of unsophisticated operators — Australian government sector taking hits."
+   },
+   {
+    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwweC1DZnZaM2NPVHBfYUxxbDdIZVFHQWwtYnVzNzlFZ005MF80NFZqR0xnZWJpZEthMlplMlBjLUtrandOakNNMGZkN24tbDNqUFMxdFRFUGJ0cktXZkJuMG9sdFZ1Tk9DZnhUUXpDcFlDdzJNWVBHRzFmMWxyNXdYVGltM252aUx3d2RHNEMwclhKMlVtQzFZdWlOOGhsbmE0T1ZuUy1uOHBrWUJiLTItb29Zak5iSW1KZUU2Q2JTZTNrYlJJR0tKQmtsVTJMR1NON3FSRGVUdw?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Mailbird: malware found in official Windows downloads — reinstall the OS; check email-client supply chain."
+   },
+   {
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "source": "The Hacker News",
+    "loc": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FZ2JGYlFvNzdLMG9jY3ptYWN5bHIxbmVyNVk0c0huaWhOUjZubGpzN0taWmllRXVCNkZ6elBSc282czBKZ1haejZuc3dxdHJ2STB4SGxUUUdySUlQbzJQRjFzVHotX0otSlhKWG1xZVU1MElraEc0?oc=5",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Bex supply-chain attack dumped production secrets into public GitHub Actions logs — audit workflow log exposure."
+   },
+   {
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "source": "BleepingComputer",
+    "loc": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Trend Micro discloses NemesIIS data breach — a security vendor breached; check your own toolchain."
+   },
+   {
+    "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+    "source": "The Guardian",
+    "loc": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Guardian explainer on the Australian data-breach wave — useful context if you missed the week."
+   },
+   {
+    "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
+    "source": "The Conversation",
+    "loc": "The Conversation",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHFUM3JuTThYRndjUzdvUTN5ckstYkhWTFk4SjNrLTh6N1RVQmY1NFFUYTg1dWhXS25zREtrWjMzYlBvYlpjWElCTDhiUktqMmZkSlhaVVhCUHdfbTFtTEJVZEJvSll5VWhTOVQ1VEt3eFBSS0FEY2tubVpka0JINXUza2pFOG56akt0ckZIOUNFc3lwZUpIM2dUSXdsT1dvd09qanBia3R4ZmR4QjE1RGNzNTFKb1U?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Analysis of why fixing Woolworths' food supply will take time."
+   },
+   {
+    "title": "Dark web risk rises for Woolworths, more firms hit with cyberattacks",
+    "source": "SMH.com.au",
+    "loc": "SMH.com.au",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcFBOTnA1RWJNVVg0WkMxWURMdGxRXzVvcVVaSDNKalA5R2pxd0E5dzJmSFo4aXdiQjZBUm4tc0RmcDlzbmJuZk5wWGRHajBxc3E0a0tKVHlMZ3FjdTc2UzVwVUMxV3VJb2dQVUZoYWlKQ3QtVDhURGpsendXY1lYZTVCWGZIYXc1YkxocmtXTXdXZ05feG1HYnBoOXVBak9DMU1lYjdEVGl4OXhoN2h5bk1YRG40VDA4ZHdGbUVQRmtnUUp6a1lRUEY2Vks0a3h2dVc0?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Woolworths data surfacing on the dark web; more Australian firms hit."
+   },
+   {
+    "title": "Were NSW Police, Legal Aid NSW and TAFE NSW hacked? What was accessed in each breach",
+    "source": "Nacionale",
+    "loc": "Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTNrSHp5LWllRXVKOXQyNEUwNTdQUGxFa3hUMldoZDJadFVESWZ6bFNGUWdBUGhTUFd0UDF1MHctOWZUc1NwT0tCbzBYV1dqVnBSUVAtV0NmOURrd3NUVndIbWNlMG9hODNzSE56bXRsSjVKcy1Wa3FZdWl4SW5vY0xuMnlqRm02SENCYzNEc2xJcGNsczdCNDAxclhBRjJBQUJpN0VOYVJrRndMWEhqSTV3QTRHbk85UFh4XzMyaw?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Detail on what was accessed in the NSW Police, Legal Aid and TAFE NSW breaches."
+   },
+   {
+    "title": "Cyber experts detail painstaking path ahead for Woolworths as retailer still offline",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "loc": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2FIanNlNC1UUkMyZ3ZFakRvVllvV2pESHBZc1lYa2ZjMzVHdW9sd29zSTBZX2k0SkRVaUJIR05SVXRjN0NGSU9YaGxxNUs3Yjg3WFo5T0tBZnc5QXlQX2tMYnd3VU5nWVp0WG4xM0xCakxSRHJYTWJ5QWZzMXRES1MyaXNQR0VPbnc?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "ABC: painstaking path ahead for Woolworths, retailer still offline."
+   },
+   {
+    "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+    "source": "The Record",
+    "loc": "The Record",
+    "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions."
+   },
+   {
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "source": "The Hacker News",
+    "loc": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93MGttcXpfRzVERDFWM2tBU0QxUFdmam5TVUdNdFZHQWc5dzVObkxNUHJGX181aXpoVTlkVzhJQklNQS1FZHFHb2lidEpzdG91RVptRWo5RzZNcWh3VXA4QjNxSUJ2TTczRnRqOVlUNllSNWVEd3k4bXhxaw?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "iOS 27.3 reintroduces iCloud Private Relay bug exposing real IP — relevant if you use relay."
+   },
+   {
+    "title": "Woolworths cyber attack a wake up for food security",
+    "source": "Beef Central",
+    "loc": "Beef Central",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGdEbjNQQmdKakRySWhCNzhGMElIX1c1SUVFODhtVjlTVk9Xc2sxM1owa1B6VmkxME1wU2RxSTVmNGZtNnJ0dGNGa3pTUWlPYlQ2d205TE16OGxZX0UwelBWZHRWbXJUR1ZsSldkZThUaGJmcmVHaXRLdlg2U3BYSmUyQld1bHdqTVFpckpR?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Food-security angle on the Woolworths outage."
+   },
+   {
+    "title": "Australia's cyber attack crisis deepens",
+    "source": "7NEWS",
+    "loc": "7NEWS",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjdyakhIMUdnbW1aVHRuTVpMVnZFdlc4OHVabTJXVUlIei1YZWUzdmpBMTlRdmdEWTdHX2VPOEp0QXVXLXpJMFNsajQxamtpalltZHB1cHpkaXJENHNUT201M0wwWEp6MUdrc0l3NGJzMnpFMVdBUjE5U0ZFTEF1b0xjbXMtQlJXM1BnYWtjWG8?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Headline roundup of the deepening Australian cyber crisis; dup coverage."
+   },
+   {
+    "title": "Aussie bank’s big move during cyber chaos",
+    "source": "Yahoo Finance Australia",
+    "loc": "Yahoo Finance Australia",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbndwVmNPNGpKSWNZeWN0YUpRdjBKaVlIVHBPcDI2aVI5bzRYeWp5QWZ4Z2U0TkpGb05tYXlhVVIxNkxfcnRjeG9zT3pqSjhvVFVNdHN2Z1dPZTNITFNfY3pTZThONFlqU1FLUlRmNTdaVHoyTnduNVZmNjhwZzlUX1dn?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Vague Australian bank moves during the cyber chaos."
+   },
+   {
+    "title": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data?",
+    "source": "The Guardian",
+    "loc": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeEV3VmsxSHNlRUhMWE9xc3NreGpTamVUV0pNTlVTVlVvWGlKRTVVSFhfUVIyZUdvX09fZUdUSzUtXzNyUzh6dXNPMm1xSkdHSjhsWFBZeDZpcXFWSlZxdWNERDVMcXZiOHg5YXpDZU5KTUp4ZTM5Q0xCcmZKZEtFZmo2X2o2NXZaWHRaNlpTT1RCNENNdGpfWkJuLThOeVJRZGlHS0N1M1RtaWVKaFE0RXBDc2hwVi02NFNmNHc5QmQyalJiaWp6cnVJUkE2enVyNWxEUVl1WnpQNy0wYzRlbnBlOA?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Commentary on why hacked Australian companies get treated as victims."
+   },
+   {
+    "title": "Woolworths cyberattack: ‘Criminal gangs’ being investigated as shelves remain bare",
+    "source": "News24",
+    "loc": "News24",
+    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSDBZMkFaU1IzMGRiNjRWVGp0eGQ1X081dHNmbXA0SGxGTVZYdWx2bXpXWGR0ei12SlMwVjhqZmxGVFVyMTA2RWQzUGJ5S3daVTJkOVZZSW0wVFZxQV9YZThuMDhkd0d2RGl3SFFnX0E1VkxGQ1dJUzRxMUlfNGpkRFhkdjlqd1F0ekZfSW42Y0wta0dXRTJzWjZpekhDQ0czSXE0VmpvdEFOZVRMVWtKeVpEaWxvN3d3SUlvTDBoLXVGdmRSTTNqZkxJc3A1b1JYLUVURmx3MGEyTGhrd044bm9oM21Qa3QwaWRMN0RtbDVPT3VFdHowejlKWE14Z09obFhuZ01hNGZhZnQ5MF9jNzJPazNLRnhpa1FVTzVrNW9pZUQzZTNSbUJ5V1lRUFFCeExkNHpqTG54ZmhfdzV30gHEAkFVX3lxTFBoWTgtSkNDVHJKSjZKVktWS0Y3MWVYNFVaUDhnRlpsZ3hwa25LUDBFS2JBcjJMR1FaUVNadklQTmIyUDJhZHhzSXZRdUt6T1lIQXRXNjRIb2pEbUxZS0w5eWViUlMzTGhYYW9HMUNTZkdwckpQQ2g4Unotb1ltVS1lZXV4blA1VFMyeXpKNGxaWjRsMmlyOGRzdEVHT2NTc01GTUlNZHZhcjMwOFp1bzRaSGp6N2FPRXVJUUd2UTNPRkJId1FKOHZtRmtKdVlBZTZ1Vmd3VHNzLUp1bFRQYTNnbDRCWEtHRnI3M2hBQUNtMzRxVUc2bW1rMVd1UmFoVVhCTUNYaFlRMmhSVE44eDVNTUdjUHlORHlfdXRXMFdTTmhwYmI2MkVJcTR5NkNEaU5Fekg5dUkxLUo1WU5tcjFWdDdSdA?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Criminal gangs under investigation; Woolworths shelves remain bare."
+   },
+   {
+    "title": "Cyber attacks are money makers, and not just for the crims",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX2xvZklzVkpNWG55dWFqZXZ4SG80bXEwM0owbmxxdnpQNXFLNWtlV2hRVk9sS3FRSlk0MzdsQlpnWW03N3VkTERVa1F1YlplQTI0YVlyNThzSk5jNjB1cUUxU0l3YmVHMXBkMHFiT1hScGkzOEtEbkZqSG1KSzlIcXNIemx0NEFVMXVtMHlQNDJkWXJJT1RCYjA2MkNDTi1qOEpURlQzczZvQXJobWlyd05uLURsMURNdnlIcW9Gb0VPdUJJXzdpMERLX2FOU3I1YldzR2F4Y3JuUkZnbDBweThWTmdFcEZsVlBhMUZ4WQ?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Analysis: cyber attacks are money makers for crims and vendors alike."
+   },
+   {
+    "title": "How Woolworths’ little-known CEO Amanda Bardwell is fighting a “worst nightmare” cyber attack",
+    "source": "The Australian",
+    "loc": "The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUVvTXhjN0FEWVV4dVlsZkl4ZnEyeF9NaHloeXI0SDJmVVpaX3pQTjltWXJxQjE5NGlwcFFOOHNULUZQbHdvenJGQjAwRzR1RzBZSFFQTEhGNWFGVDZ5ZVIwSnhZNk1XaEw2enozZkFmYUlJRU9MQW1pX0FZVkJCRnFSMVRvVVlMTDIzZktWVXlnQ1IzdTVjVDhoc21wNEJDN01KTHg5eHNnd3JvUng0MkNHcnFub0xZcjJ1dGVEOVRyclBkZXZzdzA5X2UtcHhfTzlsMlV1ZDFWcjNFTG1MNHRuVVZlSEFqbHk2YmV5SXpfbktCYm10QVd3?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Profile of Woolworths CEO Amanda Bardwell fighting the crisis."
+   },
+   {
+    "title": "‘No plan B’: Cyber attack exposes food supply chain fragilities",
+    "source": "The Weekly Times",
+    "loc": "The Weekly Times",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNFFJZTMxX2JIRU14NzFyU2Y1aW9vc0pNYnBQeFNEaDRLdmhhOWJhdkRZcENNa3gwV0FEeDVMNkpXeXZRYnpNdFZRWVpnT0FOWlJDckswd0RrNmJCMDU5bnM4bURtRjdMUDZhWXBLemFzdU1ZMlMwbDFYU2k5TFdUekhtWGYzTEdpc29hY3FNQ1FLakZhaXZIVVo0Yi03UUlWQ1BjaW5WeDNuajhtVUpsRllSQmk0b2dqazVmN2xVQjVuYmI3LU9pbElLVmZ5dnJwOWJUbWl3anpERGt4V19GcTE4MEFpM2xJQmZva0l4S3dOZDNoWHFwaWgtSQ?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Food supply chain fragility exposed by the attack; no plan B."
+   },
+   {
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "source": "The Hacker News",
+    "loc": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vWVFUYktUakpHYlkxTkxyQkV2aDF2U3dkLUkzYlduZmRMcldjbHdDdGtZM3R5T2hXM0xFLTI1SXJqeF9RMC1WeEFrTTd3aEVzc2tzbnIzbTFseG5DUWVVUjlfYllTc3p3bTBRdmtmOUp3VXhlY05mREhPSEM?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Flawed signatures let researchers recover 678 Bitcoin Taproot private keys holding 103 BTC."
+   },
+   {
+    "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlhmS2hwdlh1cVh0UnRoZjMyQVJQTDdjMDI3NlpWTGpuUFYweUZNZnZzRGktLW41NjdJY3dLUzE5NVZPZGVQalNfN2RjT0FGc3VtWnhUeWNwdXhwSGRCeWpobTRZTFlWa04wMFNzU2x6dDVUSlVqZ25Qb0lzRFFYT3RxUHFjcjVPbk92UWRUVzJPM0dpVnR4NklmSTY2cVo3Z0Z0V19BZzQ3OUQxcjNKcExmelFicnhqdFE?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Sainsbury's Christmas food orders targeted by data-grabbing attack."
+   },
+   {
+    "title": "MetLife confirms data breach after November cyberattack",
+    "source": "TechCrunch",
+    "loc": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "MetLife confirms data breach after November cyber attack."
+   },
+   {
+    "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+    "source": "The Record",
+    "loc": "The Record",
+    "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Ukraine busts deepfake/dating-scam call-center networks."
+   },
+   {
+    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+    "source": "SANS ISC",
+    "loc": "SANS ISC",
+    "url": "https://isc.sans.edu/diary/rss/33626",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Apple's December 2026 patch roundup — routine, but check anything touching your Macs."
+   },
+   {
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "source": "The Hacker News",
+    "loc": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TQmg2SjM2cllLMHMtR05hb3hDTXc5bHl2QzlGbHBfYVFxT2R4Ymdic1l3eUNIWk0zS2xYOVFFU21sTnVOTkRSMHdVRjVqYlJVek54UEs5UFJkNEZYb2F2Y0RpUll5dzFaNW5Oc19Td2hPaTF3NVl2UUVpTWtOUU0?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Year-end threat-trends roundup for SOC teams."
+   }
+  ],
+  "ai": [
+   {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "source": "TechCrunch",
+    "loc": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "score": 7,
+    "badge": "worth",
+    "summary": "Reportedly Nvidia pauses AI chip shipments to China — supply-chain signal for AI infra planning."
+   },
+   {
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Research feeding AI models fake universes to test creativity — interesting read."
+   },
+   {
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "source": "Ars Technica",
+    "loc": "Ars Technica",
+    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Google ships Lyria 4 music AI with creative controls."
+   },
+   {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Anthropic and OpenAI SDKs added 75MB to a Go binary — dependency-bloat gripe worth noting."
+   },
+   {
+    "title": "Ask HN: How do I stop getting dumber",
+    "source": "Simon Willison",
+    "loc": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Simon Willison asks how to stop getting dumber on LLMs — good discussion."
+   },
+   {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "source": "HuggingFace Blog",
+    "loc": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Robot arm driven from an 8GB Jetson with skills learned in simulation."
+   },
+   {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "source": "HuggingFace Blog",
+    "loc": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "score": 5,
+    "badge": "skim",
+    "summary": "HuggingFace builds domain-adapted tabular foundation models."
+   },
+   {
+    "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHQwcWdmVkVxZFBoX0h3LWZFcW1rVjBtQUlxWktyckZGSC1iY25ab0V2a0V1VTVUeVdya3dwTDVDXzNKVFF2aTNPNHdqaUZ4OGRSd3d4YVp0Y191OTAxUnlNREdyNHpmNkZ3eldnNEU3bGxYNDBSUDFMc1JmNENMWmlObWpzX2FWSTY4dklSZHVHT09hek0yd2pmR3ZQQzV3MUNZbzhtU200LVE1V2RYUUVSejRIZWlSdnFWZkRxQzJLT1dFZFhydDFjUUluNUE?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "UK competition order makes Meta let rival AI agents back into WhatsApp."
+   },
+   {
+    "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmVQVGZRYjkybU9ZUVRTUEt2ekcyM2dUcUFPZGpLMlZCR1Vqb1F4S1VBODF2dHBKVjFiLVgtaThtamlQbmlSdktJQV9KaVNUbHd6bEdnNU9OVEdCWktuUVVVYjQ3ZDFHTllLdkoxUGIxTUtjeE1wbUFicU01XzdBd3lad0lmLXJTWWZjVkNJX2cxUXFKWkFQUXZjNHF0bGYwNVVCV0hGSTJTRGJoX0ZzR3M2aThHc0ozdDctRGV0dzlKVlJaVktkai1BY0htRDBjbU5JbnZDSEZabWFUQ3Z0OTJ4aEtaT2xqQV9R?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "UK PM warns a dangerous AI incident could be weeks away."
+   }
+  ],
+  "it": [
+   {
+    "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcVBReHZwUGF3eVloLTdwRVpYSXVYcnNCOHg1bG92WE9qTjg4RkJMY3hTNWlBSFVQY1pXUko3blRGNTRTcFZxd0VEbHdaVkhidi0tNU1oQWhmdHhpVGRnOWpBWktPYVZhbmNtVFRfbmxDTzVpbFQ3YmJZaThnZnJldzVkc0lBQzkzRmF2REtDd0hzdGI0UGNGbXJDZzNfSHl0cGJHdlNwNUFpNFhqbUhKaUJDZkVNQks0aWc?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "US chip restrictions hit Oracle AI cloud backlog — relevant if you run OCI workloads."
+   },
+   {
+    "title": "Windows 11 throws a TPM tantrum after November update",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHJVVzBSQmVBd2R1ZnhBN1ZIZ2VCSFhZeFRncjVkSkV4SjVENnFjOWlzTEo4Z21NZG0zUU1rTG5GZlRXN0N3MF9PRDA0OUFJajNhQ2w0azROS0NHZWRaU3dRcEJwQmRMaHJrbjdYMDZDaEdhQkZrZF9hSkZINDNUbXFzNWM1R1hQeXZzSU94U3h4T2JVWDM4T1pDZEFVNFZtR2Q1NjJvaFprUU0xLVpqb3kyMA?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": "Windows 11 TPM tantrum after November update — actionable if you manage Windows fleets."
+   },
+   {
+    "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+    "source": "The Register",
+    "loc": "The Register",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUU1clFoazBwenZoenFqWFExal9wNTYwTWNHSmFfVzBRWjFIY0NWUHNCSk44bGhTS1ppUXo4elhKM05Nckw2Tms0Z0EzQ2dxcmR0ZXpuNnp0dm9fYnpiS3Bhd3JuVUJMX0syRklkSHBrNlJjQ3NkcUpiWGhySS1lU3ZmeVZYM015YXRSYV9jOU02VE9ZcDF3MXlRYjVKMXJfRXFDT0hjUTdfWUU2TjdYRjAtX3J0cTVTX1RTQg?oc=5",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Researchers log MacBook keystrokes from motion sensors."
+   },
+   {
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "source": "Hacker News",
+    "loc": "Hacker News",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Fibmalloc released as the new fastest general-purpose memory allocator."
+   },
+   {
+    "title": "Here's how you can give your old Mac mini a new purpose as a home server",
+    "source": "Engadget",
+    "loc": "Engadget",
+    "url": "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Guide to repurposing an old Mac mini as a home server."
+   },
+   {
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "source": "BleepingComputer",
+    "loc": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "score": 5,
+    "badge": "skim",
+    "summary": "Cloud security essay: credentials rotate, trust cannot."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Woolworths Cyber Attack Empties Shelves Across New Zealand And Australia | Woolworths group - YouTube",
+    "source": "Howl.Link",
+    "loc": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84WjRETnY4TmR4WnJORkdVYlBTMzAxYzFTc25NRmpyZDJPdWsxZEUwY2Z1Qi1kTzhOck9B?oc=5",
+    "score": 6,
+    "badge": "skim",
+    "summary": ""
+   }
+  ]
+ },
+ "also": [
+  {
+   "title": "Australia's hacking crisis a sign of AI future to come",
+   "source": "France 24",
+   "loc": "France 24",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenpycFcxaGlfZlpwTkViLUVNSVVzdUM1RjZ4d1FFTXozYllQR3VoZm1vZFpFQU1FaVpWNVowWnNDV256S0xYUElSMmpCZzBFcXBtd01qVUtUVVlUNjVKT3lHb1h5ZHgyN0hHb3lsODdnMHJUT1pBTjdLWHBHS1hMM2huMGZzUVpnRE9kWjFtSGNqRnB3QnE4UDBETTNjSVRKVWhr?oc=5"
+  },
+  {
+   "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
+   "source": "The Guardian",
+   "loc": "The Guardian",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjIwZF9OX0xxZDlpUHU1a1g2dUlwVjZjZU1zaXQ2Rk03UFpNVG0tYVJVaGV3X0tXeG9QcXhnUWhDLUNjM1l2V1N0T1FXUkpiWklkaERWZWxaZk1EVEVFaWl6b2MxUy1wZ0o1eEhFQ0ZMMTZmbmpSYW1INEJ4eWVzNlFXaWEtX2I5eFZHUmd0V282QVFNMEdRbXFBOA?oc=5"
+  },
+  {
+   "title": "LIVE UPDATE on cybersecurity incidents and breaches on December 16",
+   "source": "SmartCompany",
+   "loc": "SmartCompany",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmFCYmNJU2tMMWdrT2ljei0yb1N6VEk5eFlTX01Ba1lsdGdBWERNc19hOEFsbDl2RGxhNDNNWmtiZThRTXAtelU4ZUhQR2w0QWR5SDgxd3VnZndlSUVWTGxfQW93TUNOd2ltRUFfSjlGcUEtTXJ4Y0NvMm5JQW9iaUJ4Z1pKbUtaSl9yWnBhNTgxb2FUdTZjWU9NOEJaczdoZXRzOWM3U1ZzZ3d4YmtRT2pSdFdRWkU?oc=5"
+  },
+  {
+   "title": "Woolworths faces stock crisis as investigators target ‘criminal gangs’",
+   "source": "AFR",
+   "loc": "AFR",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbk43SjR5cXpscE9TX1V0ZlJWSDBEd2JVS0p5bS1OZWdLYlNSSHR3TlR5NVhGY2hDLVZzSEMxYWFnN1ZPMV9GeHFKekhvc2lrblBrdFhHV3dSeE1vSUJtS1drOWE2SThpSGJYcVZUaThVOG0ySUZKLXBDMmxJS0FhcEc1UEpBckJJNjhYbnpDdWMxVzQ1alc2LW9FTTV3cHdyU0podjlWSGdzNFYyendCOWN2Zkt4dkpoaVZFdGF3?oc=5"
+  },
+  {
+   "title": "Why you should never ignore updates on your iOS device",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 4,
+   "url": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/"
+  },
+  {
+   "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+   "source": "CyberScoop",
+   "loc": "CyberScoop",
+   "score": 4,
+   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/"
+  },
+  {
+   "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 4,
+   "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+  },
+  {
+   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+  },
+  {
+   "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 4,
+   "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/"
+  },
+  {
+   "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 4,
+   "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/"
+  },
+  {
+   "title": "Why you shouldn’t leave kids alone with AI chatbots",
+   "source": "Malwarebytes Labs",
+   "loc": "Malwarebytes Labs",
+   "score": 4,
+   "url": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots"
+  },
+  {
+   "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
+  },
+  {
+   "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 4,
+   "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+  },
+  {
+   "title": "Apple delays Watch features that overheard more than wearers bargained for",
+   "source": "The Register",
+   "loc": "The Register",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmRQQ2Q0aWQ1U2dGcmhrcVNLdG5hUjh1eTY2cnVqZXFlZ29vSmFwNVdUMm11eS1CM1pwTzR0WjNKVWIxUmE5bXk3UzJHSXQtLUxoN1E3Q1YwQ2xEZ2hxNTBzd3M0a3llWk15aUhOdVkxdExDc1VNdTFnY09RUFkwR0k2cWVnNE9UcS1lc2prYzN5cDFyb1NqLUlOeV9hdWRUeE9VZDJtdXJ3dmxXMTZFd29ndEhJYVV2MnRTMm45VjhCZUVaNGhodGJn?oc=5"
+  },
+  {
+   "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
+  },
+  {
+   "title": "Australia hack wave widens as TAFE NSW confirms breach",
+   "source": "Insurance Business",
+   "loc": "Insurance Business",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3JtOEdtZk56Zk1Qak51ZlN0MHdoOW40bTl2QTdiT1lZTE44T0NoQWVWbTNUUVZ5d2RwSUNuRmFoZ3NoNjFwOUIxVlN4TFJhcUtiS3oySnBkbkdhQUc2NVVwMUNiMmtEd2xDUm9kczAtSGhEUWd3bTVZOWFSeGlrbWtyVVp1dkRvYzdPeVNLZU9tekN6NlRvVE43NnRtNktjbzE3cmsxTkowLUNVTFFDZ2Uwb0lUaXk4?oc=5"
+  },
+  {
+   "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+   "source": "The Register",
+   "loc": "The Register",
+   "score": 4,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHJoM1AyNENIUEhuMmtvVGhVV2ZQNlQwY2ZncE11aHl5TjNPR1RIOHdxNlRtRHRTVURNVGlhODAtLXc3SkFacF8wTjZFZE1hSFBwb3IyT2wtRE52S3k0enRIamtkem96OHY1MUFpbFFhLUlfRml2aUc3MGZPbFpwa29VdlNNRC1KclhNV0dDd2hQbkprVUhwVl9SRE5jdl9sZUxEUW9HamMyX0YwRjYtc2s3bVN4MGV3ZFE0?oc=5"
+  },
+  {
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 4,
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+  },
+  {
+   "title": "How to protect your money and personal data during a cyber attack",
+   "source": "The Australian",
+   "loc": "The Australian",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREk1U0pjWVRpWUpoZ1BtNkx4cXBQUXJOTWd5YzEtSURGUEotU1V0WENaWlIyMnRoajV2dGszUTNmUGFCVXN2b0V3eDdjNHVXWDF1WWN1N2lkTWNnQ0tCSWktZ0VZaXZIeExKMm1wcEk2cGljTXhrSVpyVHFmVWw4UUxCc09Xb3BkdFVTLThLQlR5alBaTExUMk95VzdxZ3pCTnRIQ2ctTVdGV050UEtOOWRwOVVCa05mSW0xWnNibTFIbFhqRGJsVkNZNFpBcVdqQ1RNWnk3aHJXRnU3eWpUNUxKZkptd1RHSTBjVjJaODM5SDZEMXV1MGZR?oc=5"
+  },
+  {
+   "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 3,
+   "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+  },
+  {
+   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+   "source": "The Register",
+   "loc": "The Register",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGZFaHJ0SFVpN2xFZDVCdDd0TGJHeWpnQ1hmcnBqOGxpeDd6bEpUbU5ORVZXcnpVNDBTaE4weWNvaG1IYjZ2ZjNudFREd0dBRjRucjQ2S21zRU9kZE5GeEc1ZXBFX05sblFnSkpEc3VaYnJuSlBpN25sdDFLV2gyZTZqSFlfU1Y0VTRla3REYlNzWm9qYTI0aG1ZRlNXVzNsaTBOaURsYWFkNGNGa2xJUHJ2empvLWlDVnhjNnA4MVZyZW9rOXNqejAxaw?oc=5"
+  },
+  {
+   "title": "Universal Store confirms data breach involving customers and employees",
+   "source": "SmartCompany",
+   "loc": "SmartCompany",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUE1RRnJCYWpJUlBwc3ZnbVFtX202V1VzNjdQRTVDTUtiOERFU3FaZlJTMGxicmNuSW1HNi1JcUVMSTZna3k0RGRtR0hnZGVHcnZlMk9oQ2xONl9BU1ViNWtYaVZybG5tT2s5UXJ6LTVDcnVUSEFFNXE5YVhvR3RleVQ3ZXVNRmRlUkxwLWtOM01Dd1JKNDRLcmJUdWNxcWZCUWFVV0h5bkx0NFl4RFZZ?oc=5"
+  },
+  {
+   "title": "Cyber-attack crisis prompts PM to call national summit",
+   "source": "The New Daily",
+   "loc": "The New Daily",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZF9NOWhyRzkzaHQyR3ZJV21LUDk5NFc1eGdEVFhhb0RQeGtRYjhGYkd6YjhERnZVREhQQWthblNsYlgyekpYSGtvUTRBRjQ3VEJzenRYNUdsNXF3WEh1ODFKS243cWl5M3U3QjZvRDkxMTg3UE5PUFZGTlJHT3RaNFdUdzRORmtvajZESVNCaw?oc=5"
+  },
+  {
+   "title": "Another cyber blow as NSW Police shuts down online services",
+   "source": "News24",
+   "loc": "News24",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNX2RVeC1qdVB2UjZVMkdXMnNpZi1hV3RHYkxIZzFCY2J0TklqdUFKdXJvSWk1RGRCNUhPM3hRV0dDdUtxWHRkbkU4RDVNYjRybFRRN2JxX3NZUDN5dV9VVnVmcWtZNmZua1ZhM3lyakJkQnpYYm03bl82cUl5by1OLV9xZTk5dXhMVnl3cS1NS0F4aV9GYmdjcUlfQURDUm9fa1lIaDlybmVmX3JvZVVqbFgxS3FNLUJWRWNiNDJhV0lXWnV5c19zR044NHU2clh0RW1QNnRvVVNBWERPS1ZnMVZBdjA4akpOOFMyYjV2SGZ6QkhqTjJ0SFFsc3dsc1daN0Jr0gGIAkFVX3lxTE9sc0ZGSzdkb253cG5fWFdkUWEtLWpBMkxjVXBxbkhIeHVWcGI2ZFdWbER3OFdYV3V4cW9HaEZEbDg5M29hNzNUWGxpQjNBcXd0ajY0SnFBdks4V09YU2I2VHlfMUJfeHY1OVg0VE1kQnJuUjhaNWZJMzhpM2lzSmx4TlNZYjBCOWFCX0dxTjlOM1JGbWJRSDRCUHFvcVg1UU5lLVlhR05mOUVTNmxvUTJVWHFkcHlaMG5UdVdyc2UxeG91dEJ0Zi04MVZqREZ2NjZRRmNSSXRqVWtBVDB5aGVyOEY5Z0FJQl8wejVraTFfYVIzcElCVjM0NDIxam1ueE52MzB6Y1J2SA?oc=5"
+  },
+  {
+   "title": "Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler, and more",
+   "source": "SmartCompany",
+   "loc": "SmartCompany",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5"
+  },
+  {
+   "title": "Albanese calls national cabinet meeting amid cyber-attack crisis – and dodges G20 ceiling snafu",
+   "source": "The Guardian",
+   "loc": "The Guardian",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHdNbFNFYVplYlpkenFzdmhoTUZKemJWM1J4SWJIQ1RiRDlIal9ad00xN2ZHYnJzNm5BVnJ5UGNoa25CWktwVGJHV0owV3I1Z2tHU1pUUFAwT3ZxMG1acXdabWZHYkJla3VrOWJLZWVzX3A4cktyWmtjcnJCSkJMZHhDU2R4Mi03MHZ4U1Y3cHlCRXpGR3Y5OTJvckhTMWhYMXJYZHF0MkQtWHBMdEFQT3MwV0dqY2VRSkVXd0FxaUtubVhlVlE?oc=5"
+  },
+  {
+   "title": "Morning Mail: Climate records smashed; cyber-attack boosts independent grocers; and films of the year",
+   "source": "The Guardian",
+   "loc": "The Guardian",
+   "score": 3,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWW53QXZNYXpzT0gxcXdYZ2JQX3NpVlBudEdJdVE4M0hWRWVJTDllbWNlcnExdVdjS2dmM3BtVThMbUo1cGRFcmJEdExuSFJ5cmgyUkNucXdpci1aVmloQ1ZkekhWZWxpNWdRZzJFQW5VbFNxRzBZQnpxaXp1WWkxRDFoUC02MDZ4RGc?oc=5"
+  },
+  {
+   "title": "Tesla wins preliminary approval to deploy assisted driving in the EU",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/"
+  },
+  {
+   "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 3,
+   "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+  },
+  {
+   "title": "Sprites 2",
+   "source": "Hacker News",
+   "loc": "Hacker News",
+   "score": 3,
+   "url": "https://docs.fly.io/sprites/sprites-2/overview"
+  },
+  {
+   "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
+   "source": "ZDNET",
+   "loc": "ZDNET",
+   "score": 3,
+   "url": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/"
+  },
+  {
+   "title": "Apple starts shipping Mac minis assembled at its Houston campus",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/"
+  },
+  {
+   "title": "The simplest way to move your Android Auto taskbar anywhere you want",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 3,
+   "url": "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/"
+  },
+  {
+   "title": "The satellite launch market is broken—how might we fix it?",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 3,
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
+  },
+  {
+   "title": "Out There: See what a scammer can do with your exposed information",
+   "source": "Malwarebytes Labs",
+   "loc": "Malwarebytes Labs",
+   "score": 3,
+   "url": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information"
+  },
+  {
+   "title": "The Download: Teaching robots to move and the AI clone economy",
+   "source": "MIT Technology Review",
+   "loc": "MIT Technology Review",
+   "score": 3,
+   "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+  },
+  {
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "source": "TechCrunch",
+   "loc": "TechCrunch",
+   "score": 3,
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+  },
+  {
+   "title": "Universal Store reports data breach",
+   "source": "Ragtrader.com.au",
+   "loc": "Ragtrader.com.au",
+   "score": 2,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NTzY1eVpsQUZIRjNZOGd0QW5rbDdqNjdJRHB5alVYT2t6dUQ3N2luZXd0dmNuazBjNzZqY3JBeUZ6MXBUUHVYY0VYOWE4cXZHTDlkUEhkVWQ4d2xZbnkyczJQcTI4OXFZU0Nhc2RyWlk1MWZ5TXRMUQ?oc=5"
+  },
+  {
+   "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
+   "source": "CNA",
+   "loc": "CNA",
+   "score": 2,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1F3Z0Q0c1Buc01oaW9fb1VzSkRQc3E4bVFmU09wU2NKejZ5R0NpbmdiVTcxUWRXSEg1TlVVamhaRnd3Z1JsZUYxakhIUGpoWlpERDZ4VXdEa0F2TzRiZGFHdkZyekI5WXdlSXlZVlNmcTE4OWpBaTBvWkpnRktOYVdnQmwxRTZ2Q3dEWUtwT180Y1JnVUdiTjBIRDFyQi11cmRMLWJPS25KTFh4U2JTT1hXVEtaU1JuQm1rektUakVlODNmSUtOYw?oc=5"
+  },
+  {
+   "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
+   "source": "Yahoo News Singapore",
+   "loc": "Yahoo News Singapore",
+   "score": 2,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTl9QbmdpdnVCS1BrMC1LS2k2N2NIXzQxYlphbkpSb1IxVVhmMjQwQmRqczN5Z2xqM1B3UEpOcEZpbzFuazkxSzk5RHUyZ3AzQ0VKQWFyOVJJbkx2c0FJQkZkd2o2eXhBWHZZNUEtRzF6eVF1eThNYnlfaDF0elQxTEhIc19JeWJW?oc=5"
+  },
+  {
+   "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
+   "source": "marketscreener.com",
+   "loc": "marketscreener.com",
+   "score": 2,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTmFvWFVaZ08teUhlT0hIbFU4bkNEdWZ4QVo1dk1iV0VhOGx2ZXFBOE9FUmhhZ0pZakhZRHZSdFVqbi0zamxHZU5MdzBDRGVBaGFucXc1RkUyUjFkeWRNOWk3ZDhqckhDWk4zM0VldHU5WVQ0T3FzNjNZcTQtSjZLU3ZFT25FNWZndDg5MGtkT3JCeU12SnY4LU00WXZ0ZUk2SXItRGRqbmxoZzB6RkVVdVg5TGx0OE1lV0xNY21qSDFiVlBDS19CdndvbHFLOXc?oc=5"
+  },
+  {
+   "title": "3 useful apps that can assist you during a power outage",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2340301/apps-that-assist-during-power-outage/"
+  },
+  {
+   "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 2,
+   "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/"
+  },
+  {
+   "title": "Why you should never point a laser pointer at a smartphone camera",
+   "source": "Engadget",
+   "loc": "Engadget",
+   "score": 2,
+   "url": "https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera/"
+  },
+  {
+   "title": "SPONSORED: AI agents: be prepared to fail",
+   "source": "The Register",
+   "loc": "The Register",
+   "score": 2,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHd5OS1xSTNOZXIyakx1YTVFM1g1Ni1lT2pTQUN5TTdXN3d3VVRkRkF6ZWI3NEZtY01fVFkyaEYzYUszenM3R2RRdHRiMjZFLUszRlpwRV9QUFpKY2oxc0hfcmZvM3lEQUhsZ0l2bGRCS0VRbWFOak9pZjF3NlJPdkdEMF9yMjludDdreUpsY2I2TmpYSkZOM0xtOXQ?oc=5"
+  },
+  {
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 2,
+   "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
+  },
+  {
+   "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+   "source": "WIRED",
+   "loc": "WIRED",
+   "score": 1,
+   "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/"
+  },
+  {
+   "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 1,
+   "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/"
+  },
+  {
+   "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "source": "Ars Technica",
+   "loc": "Ars Technica",
+   "score": 1,
+   "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+  }
+ ]
+}
