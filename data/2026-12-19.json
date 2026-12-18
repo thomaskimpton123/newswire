@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T06:45:00+11:00",
+  "vibe": "Christmas week, and the patch-pocalypse lands: December Patch Tuesday's 1,500+ fixes with exploited Exchange and Entra zero-days, a fresh Barracuda ESG zero-day, and 1Password's fake-interview breach traced — patch your edge gear before you unwrap gifts.",
+  "stats": {"scanned": 122, "surfaced": 16, "videos_watched": 3, "sources": 14},
+  "sections": {
+    "cyber": [
+      {
+        "title": "1Password traces November breach to fake job interview — and is ditching corporate Linux devices",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "score": 9,
+        "badge": "must",
+        "summary": "PCMag's update (12/17) traces the breach to an employee whose PC was infected with malware during a fake job interview — 1Password suspects the follow-on attack was AI-assisted, with OpenCode AI agents implicated. The Register adds 1Password is retiring corporate Linux devices over it. Corroborated across BleepingComputer, PCMag, The Register. The lesson for any dev shop: interview laptops and personal devices are an attack surface, and AI agents widen the blast radius."
+      },
+      {
+        "title": "New Barracuda ESG zero-day exploited — unauthenticated command injection to root",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "score": 9,
+        "badge": "must",
+        "summary": "CVE-2026-151754: unauthenticated remote command injection in Barracuda Email Security Gateway (appliance form factor only). Barracuda's own advisory confirms exploitation observed in the wild — attackers got root, installed persistent files, and ERASED LOG ENTRIES. Patching stops further exploitation but does not clean an already-owned appliance: check for unexpected files, scheduled tasks, and log gaps, and contact support if you see signs. Third ESG episode since 2023 — this product keeps getting picked."
+      },
+      {
+        "title": "December Patch Tuesday: 1,500+ flaws, exploited Exchange and Azure APIM zero-days, 'Syncjacking' in Entra Connect",
+        "source": "CrowdStrike",
+        "loc": "CrowdStrike",
+        "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+        "score": 9,
+        "badge": "must",
+        "summary": "The year's biggest release (BleepingComputer tallies 1,541 flaws; CrowdStrike counts 1,314 CVEs incl. 4 zero-days and 105 criticals). Actively exploited: CVE-2026-145693 Exchange Server XSS/spoofing (Outlook on the web — no permanent patch yet, CSP mitigation only; same fix as CVE-2026-42897 if already applied) and CVE-2026-139934 Azure API Management auth flaw (CVSS 9.8, admin ops incl. secrets on Classic tier). Publicly disclosed: CVE-2026-20961 'Syncjacking' — write access to an on-prem account escalates to Entra cloud tenant admin. Exchange also carries CVE-2026-118158 unauth RCE via email attachment. For a cloud engineer: APIM, Entra Connect and Exchange are the three to action first."
+      },
+      {
+        "title": "NemesIIS keeps giving: ransomware deployed via CVE-2026-142748 on Exchange servers",
+        "source": "Unit 42",
+        "loc": "Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Unit 42 update (Dec 12): attackers exploiting the NemesIIS IIS/ASP.NET flaw (CVE-2026-142748, patched Dec 8) are now deploying Sorry ransomware on vulnerable Exchange servers. Huntress has logged 1,500+ servers across ~1,400 orgs impacted, with cryptomining (XMRig via .bat and a Rust Stratum relay), GodPotato privesc, Cygwin tooling and Invoke-ConPtyShell reverse shells. A second exploited IIS flaw, CVE-2026-105519, got an out-of-band fix Dec 10. Three UK councils are already feeling NemesIIS fallout. Patch, then hunt the hours before the restart."
+      },
+      {
+        "title": "Acronis cPanel/WHM backup plugin hit by two more exploited flaws — root and unauth data reads",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "CVE-2026-87886 (insecure file permissions → local privesc to root, CVSS 7.8, already in CISA KEV since September) and CVE-2026-87887 (authorization flaw letting unauthenticated callers read sensitive backup registration/config data) are both under limited, targeted exploitation on cPanel/WHM. Acronis published no IOCs, so patch status alone won't tell you if a server was already touched — audit local accounts and check backup configs. Hosting shops: run the Acronis downgrade command as root."
+      },
+      {
+        "title": "Critical LiteLLM proxy flaws enable admin takeover and AI provider API key theft",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Two critical flaws in the LiteLLM proxy (the popular LLM gateway): one enables admin takeover, the other leaks AI provider API keys. If you run LiteLLM in front of your OpenAI/Anthropic/etc. keys — which is most AI infra these days — upgrade and rotate any exposed provider keys. NVD shows a related MCP Streamable HTTP endpoint issue fixed in 1.84.0."
+      },
+      {
+        "title": "Deloitte breach exposed payroll data of nearly 390,000 employees",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Attackers stole payroll data for 389,450 Deloitte employees (incl. 37,296 Texans) in a hack detected Sept 21 — disclosed this week. Another reminder that HR/payroll systems are a soft underbelly of the big consultancies; the Australia Post breach had the same shape (staff pay and super details taken)."
+      },
+      {
+        "title": "Britain's Christmas breach wave: 20+ brands hit in 10 days",
+        "source": "The Record",
+        "loc": "The Record",
+        "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+        "score": 6,
+        "badge": "skim",
+        "summary": "More than 20 UK brands reported breaches in a 10-day stretch over the holidays — the same festive-season attack pattern hitting Australian retailers (Woolworths, Australia Post, Bunnings, 4WD Supacentre). Seasonal retail/logistics supply-chain exposure is the common thread; expect scam follow-ups using real names and addresses."
+      },
+      {
+        "title": "CISA flags 21 flaws under active attack — PingAM, Barracuda ESG, Drupal among them",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "CISA's latest KEV additions bring the under-attack list to 21, including PingAM privilege escalation (CVE-2026-133146, self-service registration), the Barracuda ESG zero-day, and Drupal. Dark Reading similarly flags max-severity Cisco and Barracuda edge-device flaws under attack. If you run any of these, they're in the patch-now bucket."
+      },
+      {
+        "title": "SonicWall SMA 1000 critical flaw — suspected exploitation attempts",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "SonicWall warns of suspected exploitation attempts against a critical SMA 1000 vulnerability — the fourth or fifth chained-attack episode on this appliance family this year (CVE-2026-83548/83549, CVE-2026-15409/15410 all confirmed in the wild). If you have SMA 1000 VPN gear, upgrade to the fixed platform hotfix; Sophos and Tenable both track the active exploitation."
+      },
+      {
+        "title": "Eight Mitel MiCollab / MiVoice flaws exploited, including critical RCE",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Hackers are exploiting eight flaws across Mitel MiCollab and MiVoice, including critical RCE bugs — business VoIP infra is quietly becoming one of the most-hit edges. Patch MiCollab if it's internet-facing."
+      },
+      {
+        "title": "New Rust-based SUOMIRAT backdoor spreads via ClickFix, with worming capabilities",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "SUOMIRAT, a new Rust-written backdoor delivered through ClickFix-style social-engineering lures, can worm across a network — the ClickFix pattern (paste-this-into-your-terminal) keeps evolving into full backdoor delivery. Worth a read for the TTPs if you care about endpoint hygiene."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Gemini Helium arrives — Google retires version numbers and replaces month-old Gemini 4 Hydrogen",
+        "source": "Ars Technica",
+        "loc": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Google dropped the version-number scheme entirely: Gemini Helium is the new lightweight/fast option, replacing Gemini 4 Hydrogen after just one month (itself a replacement for 3.8 Flash). Available today across apps and dev tools. The churn rate is the story — Google is now iterating faster than the naming convention can track. For anyone wiring Gemini into tools, expect frequent model-string changes."
+      },
+      {
+        "title": "Anthropic offers scientists up to $100M to test Claude's biology 'discoveries'",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Claude Conjectures: an open catalog of several hundred AI-identified biological research candidates, with up to $100M in grants for scientists to test them (Reuters, Dec 17). Anthropic is essentially crowdsourcing verification of its own outputs — a clever answer to 'is the AI talking nonsense?' Corroborated across The Verge, Engadget, Ars Technica. If the wet-lab results hold (first discovery reportedly came 21 hours after opening), this changes how AI-driven science gets funded."
+      },
+      {
+        "title": "Mistral releases Mistral 5 Flash and Nano — open-weight MoE models",
+        "source": "MarkTechPost",
+        "loc": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Mistral's new open-weight MoE line: 5 Flash ($0.08 in / $0.24 out per 1M tokens) and 5 Nano, aimed at cheap, fast, self-hostable inference. Continues the pressure on China's open-weight dominance (yesterday's briefing covered the same launch from The Register's angle). Worth a look if you're price-sensitive on API spend or want an on-prem option."
+      },
+      {
+        "title": "ChatGPT comes to Apple Watch with Dots agents; live video chat lands in ChatGPT",
+        "source": "Engadget",
+        "loc": "Engadget",
+        "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "OpenAI shipped two consumer features this week: ChatGPT on Apple Watch (Dots personal agents handling calls, texts and tasks) and live video chat in ChatGPT. The watch integration puts an agent on your wrist — the same 'always-on assistant' direction as Skydive's desktop control. ZDNet and Engadget both covered the watch rollout."
+      },
+      {
+        "title": "Google knew schools and parents wouldn't like Gemini being forced on kids",
+        "source": "Engadget",
+        "loc": "Engadget",
+        "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Reporting (via Engadget) that Google internally knew the forced rollout of Gemini to kids would meet resistance from schools and parents — lands days after the $1B FTC child-privacy settlement covered in yesterday's briefing. The Register adds a useful question: if Google can turn off AI Overviews for school kids, why not for everyone?"
+      },
+      {
+        "title": "Anna's Archive sunk — locked out of servers after apparent enforcement action",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+        "score": 5,
+        "badge": "skim",
+        "summary": "The world's largest open library went dark Dec 16: operators locked out of their servers after what they call an apparent enforcement action (no culprit confirmed; the $322M Spotify default judgment earlier this year is unconfirmed as a factor). Volunteers have backed up most of the data and the team left a 'treasure map' for successors. HN is full of memorial posts — the shadow-library era may genuinely be ending."
+      }
+    ],
+    "it": [
+      {
+        "title": "OpenAI's Skydive can run your Mac — IBM asks: should you let it?",
+        "source": "IBM Technology",
+        "loc": "IBM Technology",
+        "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+        "score": 6,
+        "badge": "skim",
+        "summary": "IBM's Mixture of Experts panel (Dec 18) discusses Skydive — OpenAI's voice-driven computer control for macOS — plus GPT-6.3 Astra's release froth and a concept called 'search smuggling'. The panel's framing is the valuable bit: AI has moved from hallucinating answers to hallucinating actions, so the real question is how much of your workflow you're willing to hand over. Transcript-verified; see the video entry for the full verdict."
+      },
+      {
+        "title": "AWS honeypot data: AI exploit attempts up 800% in 2026, attacks arriving in minutes",
+        "source": "Cryptobriefing",
+        "loc": "Cryptobriefing",
+        "url": "https://cryptobriefing.com/aws-ai-exploit-attempts-rise-800-percent/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "AWS honeypot telemetry shows AI-driven exploit attempts rose ~800% during 2026, with over 70% of payloads previously unseen and attack timelines compressing to minutes. Matches the AI-accelerated-attack thesis running through this week's cyber coverage (ARTEX, Inception, AI-assisted 1Password breach). Expect scanner noise on any exposed endpoint to keep getting smarter, not just louder."
+      }
+    ],
+    "au": [
+      {
+        "title": "Australia Post says its breached data is being offered for sale online",
+        "source": "Neighbourhood",
+        "loc": "Neighbourhood",
+        "url": "https://www.nbh.co/learn/australia-cyber-attacks-december-2026-what-to-do/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Dec 14 update: Australia Post confirmed the data from its December breach (5M customers + 335k staff, incl. pay and super details) is being offered for sale online — the scam follow-up wave has started. Woolworths' sites and apps were still offline as of Dec 14. The same roundup notes NAB's DDoS (Dec 9) and Bunnings' 70k-record incident, and that the ACSC's critical .NET Framework alert (CVE-2026-142748 — the same NemesIIS flaw) is being used against Australian orgs. If your staff or customers are in these datasets, expect convincing phishing."
+      },
+      {
+        "title": "4WD Supacentre joins the wave — credit card details accessed Nov 30–Dec 9",
+        "source": "ground.news",
+        "loc": "ground.news",
+        "url": "https://ground.news/article/popular-camping-retailer-hacked",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Camping retailer 4WD Supacentre is the latest Australian victim, with customer data (incl. credit card details) accessed between Nov 30 and Dec 9. Combined with Boost Juice and Crown (via outside providers), the Australian wave now spans retail, logistics, banking, health and government — 25+ organisations in ten days. The AFR live blog tracks the running list."
+      }
+    ],
+    "videos": [
+      {
+        "title": "OpenAI's Skydive can run your Mac. Should you let it? (Mixture of Experts)",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "SKIM — transcript-verified. IBM's weekly AI panel: the first ~third covers GPT-6.3 Astra and Skydive (voice-controlled Mac use), later segments cover 'search smuggling'. The staff AI engineer's framing — 'AI has gone from hallucinating answers to hallucinating actions, so how much of your life are you willing to give over?' — is the worth-hearing bit. Skip the release-froth recap.",
+        "summary": "IBM engineers debate whether Skydive's desktop control and Astra's capabilities mark a real frontier or just pattern-matching, and what humans should retain control of."
+      },
+      {
+        "title": "ChatGPT Skydive Forever Changed the Way We Use Computers (7 Real Examples)",
+        "channel": "The AI Advantage",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=bjnMrVTIGYc",
+        "score": 5,
+        "badge": "skim",
+        "verdict": "SKIM — transcript-verified. Live demo of Skydive driving the desktop in real time (open tabs, file management, voice commands), plus coverage of Dots on Apple Watch and Claude widgets. Useful as a fast visual of what Skydive actually does; access caveat: Pro/Business Premium only, ~$100/mo, not yet in Europe.",
+        "summary": "Hands-on demo of ChatGPT Skydive controlling a Mac at 'speed of thought', with seven real use cases and a look at the week's other releases (Watch Dots, Claude widgets)."
+      },
+      {
+        "title": "Computers have 11 years left to learn how to count... (The Code Report)",
+        "channel": "Fireship",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+        "score": 5,
+        "badge": "skim",
+        "verdict": "SKIM — transcript-verified. Fireship's explanation of the year-2038 problem: Unix time as a signed 32-bit counter hits 2,147,483,647 on Jan 19, 2038, and plenty of embedded/industrial gear still counts that way. Good 5-minute refresher on why 2038 is a real ops deadline, not a meme — relevant if you touch IoT, SCADA or anything old.",
+        "summary": "Ken Thompson and Dennis Ritchie's 1971 decision to count time in 32-bit seconds means hundreds of millions of devices will think it's 1901 in 2038 unless patched first."
+      }
+    ]
+  },
+  "also": [
+    {"title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"},
+    {"title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"},
+    {"title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"},
+    {"title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack", "source": "Dark Reading", "loc": "Dark Reading", "score": 5, "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"},
+    {"title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"},
+    {"title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 10.0 Flaws", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"},
+    {"title": "Booking.com warns of third-party breach exposing ID verification data", "source": "BleepingComputer", "loc": "BleepingComputer", "score": 4, "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"},
+    {"title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam", "source": "Graham Cluley", "loc": "Graham Cluley", "score": 4, "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam"},
+    {"title": "Blue Badge holders' personal details exposed in parking supplier breach", "source": "The Register", "loc": "The Register", "score": 4, "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"},
+    {"title": "British tax agency was hacked and never told 8.5M people their data was stolen", "source": "The Record", "loc": "The Record", "score": 4, "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"},
+    {"title": "Keycloak authentication bypass/account takeover vulnerability", "source": "HackerNews", "loc": "HackerNews", "score": 4, "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"},
+    {"title": "FBI warns of fake 'CITA Lab' company operating as North Korean front for blockchain attacks", "source": "The Record", "loc": "The Record", "score": 4, "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"},
+    {"title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall", "source": "Dark Reading", "loc": "Dark Reading", "score": 4, "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"},
+    {"title": "What We Missed: Chinese Code Found in Air Force's Platform One", "source": "Dark Reading", "loc": "Dark Reading", "score": 4, "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"},
+    {"title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft", "source": "The Record", "loc": "The Record", "score": 4, "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"},
+    {"title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a 'security concern'", "source": "TechCrunch", "loc": "TechCrunch", "score": 4, "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"},
+    {"title": "Mercor acknowledges customers paused projects after security incident", "source": "TechCrunch", "loc": "TechCrunch", "score": 4, "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"},
+    {"title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions", "source": "Engadget", "loc": "Engadget", "score": 4, "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/"},
+    {"title": "Duolingo Went 'AI First.' Some Power Users Are Rage-Quitting", "source": "Wired", "loc": "Wired", "score": 4, "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"},
+    {"title": "The finest Qwen4 harness adapters: a single LoRA adapter for agentic coding at every reasoning level", "source": "Hugging Face Blog", "loc": "Hugging Face Blog", "score": 4, "url": "https://huggingface.co/blog/qwen4-harness-adapters"},
+    {"title": "llm-openai-via-codex 0.1a1", "source": "Simon Willison", "loc": "Simon Willison", "score": 4, "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"},
+    {"title": "OpenAI reportedly delays smart speaker as it mulls potential business use", "source": "Ars Technica", "loc": "Ars Technica", "score": 4, "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential"},
+    {"title": "Pentagon given 180-day deadline to remove Anthropic AI products from military systems", "source": "Just The News", "loc": "Just The News", "score": 4, "url": "https://justthenews.com/nation/technology/pentagon-given-180-day-deadline-remove-anthropic-ai-products-military-systems"},
+    {"title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it's sold next year's HBM already", "source": "The Register", "loc": "The Register", "score": 4, "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583"},
+    {"title": "Three UK councils suffer disruption amid suspected NemesIIS fallout", "source": "The Register", "loc": "The Register", "score": 4, "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"},
+    {"title": "Microsoft extends classic Outlook's life support to at least 2035", "source": "The Register", "loc": "The Register", "score": 4, "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008"},
+    {"title": "Bing Wallpaper caught interfering with Chrome default search dialog", "source": "The Register", "loc": "The Register", "score": 3, "url": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556"},
+    {"title": "Inception joins the ARTEX hacking party", "source": "The Register", "loc": "The Register", "score": 3, "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534"},
+    {"title": "8 AI Tricks That Feel Illegal (GPT-6.3 Astra)", "source": "YouTube/The AI Advantage", "loc": "YouTube", "score": 4, "url": "https://www.youtube.com/watch?v=_YSPnD88NQw"},
+    {"title": "Setting AI Ground Rules", "source": "YouTube/IBM Technology", "loc": "YouTube", "score": 3, "url": "https://www.youtube.com/watch?v=Ky6YeISP5KY"},
+    {"title": "Real AI results from Nokia, Reddit, Wayfair, and more | 2026 customer innovation highlights", "source": "YouTube/Google Cloud Tech", "loc": "YouTube", "score": 3, "url": "https://www.youtube.com/watch?v=nD9qzAwePIU"},
+    {"title": "Give all your photos to AI……", "source": "YouTube/NetworkChuck", "loc": "YouTube", "score": 2, "url": "https://www.youtube.com/watch?v=kTzxI8d_vQ0"},
+    {"title": "Built in Hours, Shipped in Three Weeks", "source": "YouTube/DevOps Toolkit", "loc": "YouTube", "score": 2, "url": "https://www.youtube.com/watch?v=Rtk3EvglOnQ"}
+  ]
+}
