@@ -1,60 +1,431 @@
 {
- "date":"2026-12-18",
- "generated":"2026-12-18T04:30:00+00:00",
- "vibe":"Patch Tuesday aftershocks everywhere — IIS, FortiWeb and Barracuda all under active attack — while OpenAI and Anthropic jointly sound the post-quantum alarm.",
- "stats":{"scanned":124,"surfaced":19,"videos_watched":1,"sources":14},
- "sections":{
-  "cyber":[
-   {"title":"Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching","source":"The Hacker News","loc":"The Hacker News","url":"https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html","score":9,"badge":"must","summary":"CVE-2026-142383 (path traversal in the FortiWeb management interface, also confirmed actively exploited by SOC Prime) lets attackers plant admin backdoors that survive patching — patched appliances can still be owned. Audit admin accounts and re-verify configs; don't trust the patch alone."},
-   {"title":"NemesIIS exploitation: From reconnaissance to ransomware","source":"BleepingComputer","loc":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/","score":9,"badge":"must","summary":"CVE-2026-142748 (IIS + ASP.NET, zero-click unauth RCE) is being exploited within hours of disclosure — Unit 42 tracked mass scanning since Dec 9 and Sorry ransomware is being dropped via it. If you run internet-facing IIS, patch now. Strong cross-source corroboration (SecurityWeek, Cybersecurity Dive, Unit 42)."},
-   {"title":"PHP fixes two critical RCE flaws in Apache mod_php","source":"BleepingComputer","loc":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/","score":7,"badge":"worth","summary":"Two critical command-injection flaws in the decades-old Apache mod_php module, plus a shell-escaping bypass in legacy charsets (CVE-2026-128988). Corroborated by The Hacker News and HN. Anything still loading PHP via mod_php is a patch-today item."},
-   {"title":"Microsoft: Windows IIS2Bleed flaw now exploited in attacks","source":"BleepingComputer","loc":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/","score":7,"badge":"worth","summary":"CVE-2026-145705 (out-of-bounds read on IIS) can let unprivileged attackers crash the server or reach RCE — now confirmed in the wild alongside NemesIIS. Same Patch Tuesday batch, same fix urgency if you run IIS/ASP.NET."},
-   {"title":"Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs","source":"The Hacker News","loc":"The Hacker News","url":"https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html","score":7,"badge":"worth","summary":"CVE-2026-151754 on Barracuda Email Security Gateway gives root-level access and lets attackers erase their own logs — CISA added it to the KEV catalog Dec 17 with a Dec 20 remediation deadline (Sophos confirms active exploitation). If you run ESG, patch before the deadline."},
-   {"title":"Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools","source":"The Hacker News","loc":"The Hacker News","url":"https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html","score":6,"badge":"skim","summary":"The Wireless Emergency Alert system was breached using AI-assisted attack tooling — another data point that AI is materially accelerating attack quality against government infrastructure."},
-   {"title":"Redis suffers security breach exposing customer database backups","source":"BleepingComputer","loc":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/","score":6,"badge":"skim","summary":"Redis's own infrastructure was breached, exposing customer database backups. Ironic and relevant — if you've ever shipped Redis snapshots off-box, check where they live."},
-   {"title":"Cisco inferno: 10.0-rated firewall flaw already under attack","source":"The Register","loc":"The Register","url":"https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544","score":6,"badge":"skim","summary":"CVE-2026-131524, a heap overflow in the Cisco ASA/FTD SSL VPN web server rated a perfect 10.0, is already being exploited (SOC Prime analysis matches). Patch VPN concentrators first — they're internet-facing by definition."},
-   {"title":"New GhostBroker Android malware uses 133 exploits to root devices","source":"BleepingComputer","loc":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/","score":6,"badge":"skim","summary":"GhostBroker chains 133 exploits to gain root on Android devices — an arsenal-style approach worth watching as mobile exploit chains get absurd."},
-   {"title":"Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests","source":"The Record","loc":"The Record","url":"https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat","score":5,"badge":"skim","summary":"Candiru (the Pegasus rival) shipped a zero-click WeChat exploit via a friend request — and per The Register it was reportedly 'vibe coded'. Three outlets covering it; the AI-assisted-spyware-dev story is the real signal."},
-   {"title":"Hackers now exploit max-severity SAP NetWeaver flaw in attacks","source":"BleepingComputer","loc":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/","score":5,"badge":"skim","summary":"CVE-2026-120017, a max-severity SAML auth bypass in SAP NetWeaver, is now exploited in the wild. If you run SAP anywhere in the estate, queue it."}
-  ],
-  "ai":[
-   {"title":"OpenAI and Anthropic issue joint statement: AI found crypto weaknesses, move to post-quantum now","source":"AP News","loc":"AP News","url":"https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf","score":8,"badge":"worth","summary":"Today's big one: OpenAI and Anthropic published a joint statement that unreleased models separately found weaknesses in P-256-class cryptography; Microsoft, Google and others are backing the US government's call to upgrade 'high value data' systems to post-quantum standards (Chrome/Edge reportedly to distrust affected certs by 2027). Directly relevant to any cloud security roadmap — start inventorying crypto dependencies."},
-   {"title":"Google agrees to record $1 billion FTC settlement over Gemini's child privacy violations","source":"The Hacker News","loc":"The Hacker News","url":"https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html","score":7,"badge":"worth","summary":"The FTC settlement over Gemini being force-enabled for kids lands at ~$1B, with new reporting (Engadget) that Google's internal documents showed it knew parents and schools would push back. The regulatory template for AI-in-every-product is being set here."},
-   {"title":"US states sue AI giants to force stronger safety measures","source":"Malwarebytes Labs","loc":"Malwarebytes Labs","url":"https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures","score":6,"badge":"skim","summary":"A coalition of US states is suing the major AI labs to compel stronger safety measures — state-level AI regulation is now active litigation, not just talk."},
-   {"title":"OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements","source":"The Register","loc":"The Register","url":"https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387","score":6,"badge":"skim","summary":"Astra infers 4-6 digit iPhone PINs from thumb-movement videos, and people are turning it into a viral surveillance machine (The Verge). Fun, but also a reminder of how much side-channel data multimodal models can squeeze out."},
-   {"title":"Mistral takes aim at China's open AI dominance with two new models","source":"TechCrunch","loc":"TechCrunch","url":"https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/","score":6,"badge":"skim","summary":"Mistral 5 Nano and Flash are positioned as cheap-enough open-weight models to undercut China's open-model dominance (Wired + TechCrunch). Worth a skim if you're evaluating open-weight options for internal tooling."},
-   {"title":"Anthropic adds live translation and more voice controls to its AI chatbot","source":"Engadget","loc":"Engadget","url":"https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/","score":5,"badge":"skim","summary":"Anthropic's chatbot gets a live-translation beta and expanded voice controls (dictation/quick write in other apps, voice-triggered tasks). Covered by TechCrunch and ZDNet too. Useful if you dictate."}
-  ],
-  "it":[
-   {"title":"Google suspended our whole GCP project on a suspected Gemini terms violation","source":"Hacker News","loc":"Hacker News","url":"https://canarics.com/blog/google-suspended-our-gcp-project","score":6,"badge":"skim","summary":"A company's entire GCP project got suspended over a suspected Gemini ToS violation — AI terms are now entangled with core cloud billing/enforcement. A cautionary tale before wiring Gemini into production workloads on GCP."}
-  ],
-  "videos":[
-   {"title":"How do I make sure that a CodeDeploy agent runs on my EC2 instance provisioned by CloudFormation?","channel":"Amazon Web Services","source":"YouTube","loc":"YouTube","url":"https://www.youtube.com/watch?v=PJ4dD5WHQIE","score":5,"badge":"skim","verdict":"SKIM — competent AWS TAM walkthrough of cfn-init metadata, CreationPolicy signals and DependsOn for CodeDeploy-on-CloudFormation; fine as a 4-min refresher if you deploy EC2 via CFn, skip otherwise.","summary":"Standard AWS how-to: use AWS::CloudFormation::Init metadata + cfn-init UserData to install the CodeDeploy agent, CreationPolicy to hold CREATE_COMPLETE until the agent signals success, and DependsOn so the deployment group only forms after the agent is live. Verify with systemctl status codedeploy-agent."}
+  "date": "2026-12-18",
+  "generated": "2026-12-18T04:28:51.932677+00:00",
+  "vibe": "Patch Tuesday aftershocks everywhere — IIS, FortiWeb and Barracuda all under active attack — while Australia enters its worst cyber crisis in decades: Woolworths down, National Cabinet convened, CI-ISAC threat level ELEVATED.",
+  "stats": {
+    "scanned": 124,
+    "surfaced": 27,
+    "videos_watched": 1,
+    "sources": 14
+  },
+  "sections": {
+    "cyber": [
+      {
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "score": 9,
+        "badge": "must",
+        "summary": "CVE-2026-142383 (path traversal in the FortiWeb management interface, also confirmed actively exploited by SOC Prime) lets attackers plant admin backdoors that survive patching — patched appliances can still be owned. Audit admin accounts and re-verify configs; don't trust the patch alone."
+      },
+      {
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+        "score": 9,
+        "badge": "must",
+        "summary": "CVE-2026-142748 (IIS + ASP.NET, zero-click unauth RCE) is being exploited within hours of disclosure — Unit 42 tracked mass scanning since Dec 9 and Sorry ransomware is being dropped via it. If you run internet-facing IIS, patch now. Strong cross-source corroboration (SecurityWeek, Cybersecurity Dive, Unit 42)."
+      },
+      {
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Two critical command-injection flaws in the decades-old Apache mod_php module, plus a shell-escaping bypass in legacy charsets (CVE-2026-128988). Corroborated by The Hacker News and HN. Anything still loading PHP via mod_php is a patch-today item."
+      },
+      {
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "CVE-2026-145705 (out-of-bounds read on IIS) can let unprivileged attackers crash the server or reach RCE — now confirmed in the wild alongside NemesIIS. Same Patch Tuesday batch, same fix urgency if you run IIS/ASP.NET."
+      },
+      {
+        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "CVE-2026-151754 on Barracuda Email Security Gateway gives root-level access and lets attackers erase their own logs — CISA added it to the KEV catalog Dec 17 with a Dec 20 remediation deadline (Sophos confirms active exploitation). If you run ESG, patch before the deadline."
+      },
+      {
+        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "score": 6,
+        "badge": "skim",
+        "summary": "The Wireless Emergency Alert system was breached using AI-assisted attack tooling — another data point that AI is materially accelerating attack quality against government infrastructure."
+      },
+      {
+        "title": "Redis suffers security breach exposing customer database backups",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Redis's own infrastructure was breached, exposing customer database backups. Ironic and relevant — if you've ever shipped Redis snapshots off-box, check where they live."
+      },
+      {
+        "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+        "score": 6,
+        "badge": "skim",
+        "summary": "CVE-2026-131524, a heap overflow in the Cisco ASA/FTD SSL VPN web server rated a perfect 10.0, is already being exploited (SOC Prime analysis matches). Patch VPN concentrators first — they're internet-facing by definition."
+      },
+      {
+        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "GhostBroker chains 133 exploits to gain root on Android devices — an arsenal-style approach worth watching as mobile exploit chains get absurd."
+      },
+      {
+        "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+        "source": "The Record",
+        "loc": "The Record",
+        "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Candiru (the Pegasus rival) shipped a zero-click WeChat exploit via a friend request — and per The Register it was reportedly 'vibe coded'. Three outlets covering it; the AI-assisted-spyware-dev story is the real signal."
+      },
+      {
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "CVE-2026-120017, a max-severity SAML auth bypass in SAP NetWeaver, is now exploited in the wild. If you run SAP anywhere in the estate, queue it."
+      }
+    ],
+    "ai": [
+      {
+        "title": "OpenAI and Anthropic issue joint statement: AI found crypto weaknesses, move to post-quantum now",
+        "source": "AP News",
+        "loc": "AP News",
+        "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Today's big one: OpenAI and Anthropic published a joint statement that unreleased models separately found weaknesses in P-256-class cryptography; Microsoft, Google and others are backing the US government's call to upgrade 'high value data' systems to post-quantum standards (Chrome/Edge reportedly to distrust affected certs by 2027). Directly relevant to any cloud security roadmap — start inventorying crypto dependencies."
+      },
+      {
+        "title": "Google agrees to record $1 billion FTC settlement over Gemini's child privacy violations",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "The FTC settlement over Gemini being force-enabled for kids lands at ~$1B, with new reporting (Engadget) that Google's internal documents showed it knew parents and schools would push back. The regulatory template for AI-in-every-product is being set here."
+      },
+      {
+        "title": "US states sue AI giants to force stronger safety measures",
+        "source": "Malwarebytes Labs",
+        "loc": "Malwarebytes Labs",
+        "url": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+        "score": 6,
+        "badge": "skim",
+        "summary": "A coalition of US states is suing the major AI labs to compel stronger safety measures — state-level AI regulation is now active litigation, not just talk."
+      },
+      {
+        "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Astra infers 4-6 digit iPhone PINs from thumb-movement videos, and people are turning it into a viral surveillance machine (The Verge). Fun, but also a reminder of how much side-channel data multimodal models can squeeze out."
+      },
+      {
+        "title": "Mistral takes aim at China's open AI dominance with two new models",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Mistral 5 Nano and Flash are positioned as cheap-enough open-weight models to undercut China's open-model dominance (Wired + TechCrunch). Worth a skim if you're evaluating open-weight options for internal tooling."
+      },
+      {
+        "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+        "source": "Engadget",
+        "loc": "Engadget",
+        "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Anthropic's chatbot gets a live-translation beta and expanded voice controls (dictation/quick write in other apps, voice-triggered tasks). Covered by TechCrunch and ZDNet too. Useful if you dictate."
+      }
+    ],
+    "it": [
+      {
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+        "score": 6,
+        "badge": "skim",
+        "summary": "A company's entire GCP project got suspended over a suspected Gemini ToS violation — AI terms are now entangled with core cloud billing/enforcement. A cautionary tale before wiring Gemini into production workloads on GCP."
+      }
+    ],
+    "au": [
+      {
+        "title": "Woolworths cyber-attack: 14 million customers' data taken, online shopping down until New Year",
+        "source": "Cyber Daily",
+        "loc": "Cyber Daily",
+        "url": "https://www.cyberdaily.au/security/14611-woolworths-secures-court-order-against-alleged-data-thief",
+        "score": 9,
+        "badge": "must",
+        "summary": "The biggest Australian story right now: Woolworths confirms names, emails, phone numbers, addresses, DOBs and Everyday Rewards numbers were stolen. 14 million customer records exposed; online shopping won't resume until the New Year. CEO Amanda Bardwell is fronting the crisis personally. If you're an Australian cloud engineer, this is the case study of the month — retail-critical infrastructure taken down by a single breach."
+      },
+      {
+        "title": "Albanese convenes National Cabinet amid cyber-attack crisis; urges 'human control' of AI",
+        "source": "The Guardian",
+        "loc": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/16/anthony-albanese-calls-national-cabinet-meeting-amid-cyber-attack-crisis",
+        "score": 8,
+        "badge": "worth",
+        "summary": "PM Albanese called a virtual National Cabinet meeting of the nation's leaders to discuss AI and the cyber-attack crisis. He proposed closer cooperation between AI companies and Australia's intelligence/cyber agencies (Reuters), and announced next-gen privacy laws due 2027 focused on collecting less data. The government is treating this as a national-security event, not just a retail outage."
+      },
+      {
+        "title": "CI-ISAC raises national cyber threat level from Guarded to ELEVATED",
+        "source": "CI-ISAC",
+        "loc": "CI-ISAC",
+        "url": "https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-to-elevated",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Australia's critical-infrastructure intel sharing centre upgraded the national threat level on Dec 10 after a surge in confirmed incidents across all sectors since mid-November. They attribute part of the rise to offensive AI tooling (including ARTEX), social engineering, and third-party platform compromises. Com-affiliated actors (SLSH) jumped from 1% of Australian victims in August to 13% in October (Unit 42 data). This is the formal signal that Australia is in a sustained campaign, not isolated breaches."
+      },
+      {
+        "title": "Yotpo breach cascades through Australian retail: David Jones, Kathmandu and others exposed",
+        "source": "SBS News",
+        "loc": "SBS News",
+        "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+        "score": 7,
+        "badge": "worth",
+        "summary": "The third-party platform Yotpo was breached on Dec 10 (contained Dec 14), and because dozens of Australian retailers use it for reviews/loyalty/marketing, their customers' data is exposed too — names, emails, phones, purchase history. David Jones and Kathmandu are among the named. This is the supply-chain attack pattern CI-ISAC warned about: one vendor compromise, dozens of Australian brands affected."
+      },
+      {
+        "title": "NAB online banking knocked offline by cyber-attack (DDoS), services restored",
+        "source": "ABC News",
+        "loc": "ABC News",
+        "url": "https://www.stockopedia.com/share-prices/national-australia-bank-ASX:NAB/news/brief-nab-apos-s-online-banking-services-outage-was-caused-by-a-cyber-attack-services-have-now-been-restored-abc-news-01a25a76-13e5-78d2-a500-a1c9dd1686b6/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "NAB's online banking went down Dec 9 after a cyber-attack (denial-of-service per incident briefs); services restored with no evidence of data loss reported. Combined with Woolworths and Australia Post alerts, it shows the financial + retail + postal sectors all hit within the same two weeks."
+      },
+      {
+        "title": "CrowdStrike's ARTEX interview: AI-powered attack frameworks are 'industrialising cybercrime'",
+        "source": "Cyber Daily",
+        "loc": "Cyber Daily",
+        "url": "https://www.cyberdaily.au/security/14619-in-conversation-with-crowdstrike-s-michael-sentonas-thats-what-makes-artex-so-devastating-its-changed-everything",
+        "score": 6,
+        "badge": "skim",
+        "summary": "CrowdStrike president Michael Sentonas (interview, Dec 18) says ARTEX-style AI frameworks have 'changed everything' — attacks now go from first access to full identity/cloud/source-code takeover in ~24 hours (Sekoia incident data). FBI warns criminal and state-linked groups are weaponising the open-source pentest tool. Directly relevant to why Australia's threat level rose."
+      },
+      {
+        "title": "ASD Annual Cyber Threat Report 2025-26: state actors pre-positioning in critical infrastructure",
+        "source": "cyber.gov.au",
+        "loc": "cyber.gov.au",
+        "url": "https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26",
+        "score": 5,
+        "badge": "skim",
+        "summary": "The ASD's annual report (released Oct/Nov) found state-sponsored actors continue targeting Australian critical infrastructure — and the analysis suggests they may be pre-positioning for potential disruption. Five Eyes advisories this year covered Cisco SD-WAN, hijacked routers, FSB Center 16, and North Korean fake-recruiter campaigns. The backdrop to everything happening in December."
+      },
+      {
+        "title": "Alliance Airlines: staff and commercial data stolen in cyber attack",
+        "source": "Cyber Daily",
+        "loc": "Cyber Daily",
+        "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Regional airline Alliance Airlines confirms staff and commercial data stolen. One more Australian sector (aviation) added to the December incident list — ~20 businesses and two government departments reported incidents in the first two weeks of December alone."
+      }
+    ],
+    "videos": [
+      {
+        "title": "How do I make sure that a CodeDeploy agent runs on my EC2 instance provisioned by CloudFormation?",
+        "channel": "Amazon Web Services",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=PJ4dD5WHQIE",
+        "score": 5,
+        "badge": "skim",
+        "verdict": "SKIM — competent AWS TAM walkthrough of cfn-init metadata, CreationPolicy signals and DependsOn for CodeDeploy-on-CloudFormation; fine as a 4-min refresher if you deploy EC2 via CFn, skip otherwise.",
+        "summary": "Standard AWS how-to: use AWS::CloudFormation::Init metadata + cfn-init UserData to install the CodeDeploy agent, CreationPolicy to hold CREATE_COMPLETE until the agent signals success, and DependsOn so the deployment group only forms after the agent is live. Verify with systemctl status codedeploy-agent."
+      }
+    ]
+  },
+  "also": [
+    {
+      "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
+      "source": "The Register",
+      "loc": "The Register",
+      "score": 4,
+      "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504"
+    },
+    {
+      "title": "Oracle squashes critical database bug that's been lurking since 2002",
+      "source": "The Register",
+      "loc": "The Register",
+      "score": 4,
+      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "source": "Dark Reading",
+      "loc": "Dark Reading",
+      "score": 4,
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "source": "BleepingComputer",
+      "loc": "BleepingComputer",
+      "score": 4,
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "source": "The Register",
+      "loc": "The Register",
+      "score": 4,
+      "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "source": "The Hacker News",
+      "loc": "The Hacker News",
+      "score": 4,
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "source": "The Hacker News",
+      "loc": "The Hacker News",
+      "score": 4,
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+      "title": "Thinking Machines launches real-time AI model in limited preview",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 4,
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 4,
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 4,
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "source": "Hacker News",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://go.dev/doc/go1.28"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "source": "Ars Technica",
+      "loc": "Ars Technica",
+      "score": 4,
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+    },
+    {
+      "title": "The Best Teams Aren't the Most Agentic",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=4dIkePI_fgs"
+    },
+    {
+      "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=czFRwQSDkgw"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "source": "Hacker News",
+      "loc": "Hacker News",
+      "score": 3,
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "source": "Hacker News",
+      "loc": "Hacker News",
+      "score": 3,
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "source": "BleepingComputer",
+      "loc": "BleepingComputer",
+      "score": 3,
+      "url": "https://www.bleepingcomputer.com/"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "source": "Hacker News",
+      "loc": "Hacker News",
+      "score": 3,
+      "url": "https://blog.magnolia-ca.eu/hello/"
+    },
+    {
+      "title": "OSINT Capture the Flag!",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA"
+    },
+    {
+      "title": "Roulette, PINs, and Poker Faces: Can GPT-6.3 Astra Really Do This?",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=_YSPnD88NQw"
+    },
+    {
+      "title": "Why GPT-6.3 Astra Feels Like GPT-7 (10 Real Demos)",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=ZOcJf_N0vuY"
+    },
+    {
+      "title": "Built to solve your hardest problems: How companies build with Gemini",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=KdrRTeM9gl8"
+    },
+    {
+      "title": "Real AI results from Nokia, Reddit, Wayfair, and more",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=nD9qzAwePIU"
+    }
   ]
- },
- "also":[
-  {"title":"Pirated book search index Anna's Archive sunk after 'enforcement action'","source":"The Register","loc":"The Register","score":4,"url":"https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504"},
-  {"title":"Oracle squashes critical database bug that's been lurking since 2002","source":"The Register","loc":"The Register","score":4,"url":"https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"},
-  {"title":"Abbott Suffers 14M+ Data Breach & Class 1 Device Recall","source":"Dark Reading","loc":"Dark Reading","score":4,"url":"https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"},
-  {"title":"Booking.com warns of third-party breach exposing ID verification data","source":"BleepingComputer","loc":"BleepingComputer","score":4,"url":"https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"},
-  {"title":"Kids' card details caught up in HyperJar payment processor breach","source":"The Register","loc":"The Register","score":4,"url":"https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"},
-  {"title":"AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment","source":"The Hacker News","loc":"The Hacker News","score":4,"url":"https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"},
-  {"title":"Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data","source":"The Hacker News","loc":"The Hacker News","score":4,"url":"https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"},
-  {"title":"Thinking Machines launches real-time AI model in limited preview","source":"TechCrunch","loc":"TechCrunch","score":4,"url":"https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"},
-  {"title":"Grok offered suicide advice to a man who gambled away his savings, lawsuit says","source":"TechCrunch","loc":"TechCrunch","score":4,"url":"https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"},
-  {"title":"Mercor acknowledges customers paused projects after security incident","source":"TechCrunch","loc":"TechCrunch","score":4,"url":"https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"},
-  {"title":"Go 1.28 Release Candidate is released","source":"Hacker News","loc":"Hacker News","score":4,"url":"https://go.dev/doc/go1.28"},
-  {"title":"OpenAI reportedly delays smart speaker as it mulls potential business use","source":"Ars Technica","loc":"Ars Technica","score":4,"url":"https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"},
-  {"title":"The Best Teams Aren't the Most Agentic","source":"YouTube","loc":"YouTube","score":4,"url":"https://www.youtube.com/watch?v=4dIkePI_fgs"},
-  {"title":"AI Existential Risk: Does Smarter AI Mean Greater Danger?","source":"YouTube","loc":"YouTube","score":4,"url":"https://www.youtube.com/watch?v=czFRwQSDkgw"},
-  {"title":"Keycloak authentication bypass/account takeover vulnerability","source":"Hacker News","loc":"Hacker News","score":3,"url":"https://nvd.nist.gov/vuln/detail/cve-2026-127227"},
-  {"title":"1Password autofill leaked name, email and partial card numbers","source":"Hacker News","loc":"Hacker News","score":3,"url":"https://www.terra.security/blog/1leak-1password-autofill-leak"},
-  {"title":"Germany sends Android device alerts to Keenadu malware victims","source":"BleepingComputer","loc":"BleepingComputer","score":3,"url":"https://www.bleepingcomputer.com/"},
-  {"title":"Magnolia, a free post-quantum CA operated in Europe","source":"Hacker News","loc":"Hacker News","score":3,"url":"https://blog.magnolia-ca.eu/hello/"},
-  {"title":"OSINT Capture the Flag!","source":"YouTube","loc":"YouTube","score":3,"url":"https://www.youtube.com/watch?v=bjT93NoS_ZA"},
-  {"title":"Roulette, PINs, and Poker Faces: Can GPT-6.3 Astra Really Do This?","source":"YouTube","loc":"YouTube","score":3,"url":"https://www.youtube.com/watch?v=_YSPnD88NQw"},
-  {"title":"Why GPT-6.3 Astra Feels Like GPT-7 (10 Real Demos)","source":"YouTube","loc":"YouTube","score":3,"url":"https://www.youtube.com/watch?v=ZOcJf_N0vuY"},
-  {"title":"Built to solve your hardest problems: How companies build with Gemini","source":"YouTube","loc":"YouTube","score":3,"url":"https://www.youtube.com/watch?v=KdrRTeM9gl8"},
-  {"title":"Real AI results from Nokia, Reddit, Wayfair, and more","source":"YouTube","loc":"YouTube","score":3,"url":"https://www.youtube.com/watch?v=nD9qzAwePIU"}
- ]
 }
