@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "generated": "2026-12-18T04:28:51.932677+00:00",
-  "vibe": "Patch Tuesday aftershocks everywhere — IIS, FortiWeb and Barracuda all under active attack — while Australia enters its worst cyber crisis in decades: Woolworths down, National Cabinet convened, CI-ISAC threat level ELEVATED.",
+  "vibe": "Patch Tuesday aftershocks everywhere — IIS, FortiWeb and Barracuda all under active attack — while Australia works through its worst cyber crisis in decades. The Woolworths breach is now one incident in a 60+ organisation wave that has its own Wikipedia entry, spreading through third-party vendors rather than state actors. The Australia desk is now a standing section on NEWSWIRE.",
   "stats": {
     "scanned": 124,
     "surfaced": 27,
@@ -179,6 +179,16 @@
     ],
     "au": [
       {
+        "title": "Australia's cyber crisis is now a 60+ organisation wave — and it's still running",
+        "source": "Wikipedia",
+        "loc": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
+        "score": 9,
+        "badge": "must",
+        "summary": "The scale finally has a name and a count: '2026 Australian cyberattacks' now has its own Wikipedia article, running from 11 November to present, with more than 20 organisations initially reporting unauthorised access and the list since passing 60 — retail, healthcare, government, finance, energy, unions, universities. The groups behind it remain largely anonymous; the FBI and the Australian Government are still investigating. If you want one link to understand the situation, this is it — it's continuously updated and sourced.",
+        "verdict": "Read this first. It's the single best map of a situation that's moving faster than any one news report."
+      },
+      {
         "title": "Woolworths cyber-attack: 14 million customers' data taken, online shopping down until New Year",
         "source": "Cyber Daily",
         "loc": "Cyber Daily",
@@ -188,13 +198,24 @@
         "summary": "The biggest Australian story right now: Woolworths confirms names, emails, phone numbers, addresses, DOBs and Everyday Rewards numbers were stolen. 14 million customer records exposed; online shopping won't resume until the New Year. CEO Amanda Bardwell is fronting the crisis personally. If you're an Australian cloud engineer, this is the case study of the month — retail-critical infrastructure taken down by a single breach."
       },
       {
-        "title": "Albanese convenes National Cabinet amid cyber-attack crisis; urges 'human control' of AI",
+        "title": "Woolworths hit harder than reported — CCTV and hot-chicken checks also taken down",
         "source": "The Guardian",
         "loc": "The Guardian",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/16/anthony-albanese-calls-national-cabinet-meeting-amid-cyber-attack-crisis",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
         "score": 8,
         "badge": "worth",
-        "summary": "PM Albanese called a virtual National Cabinet meeting of the nation's leaders to discuss AI and the cyber-attack crisis. He proposed closer cooperation between AI companies and Australia's intelligence/cyber agencies (Reuters), and announced next-gen privacy laws due 2027 focused on collecting less data. The government is treating this as a national-security event, not just a retail outage."
+        "summary": "Internal documents show the outage reached further than the company admitted: store CCTV and the hot-chicken compliance checks went down too, forcing a reversion to paper-based compliance logs across stores. This is the operational-detail story behind the headline — when an ERP failure reaches the store floor, it's not an IT problem any more, it's a food-safety and liability problem. pork deliveries were cut and Everyday Rewards points only partially restored.",
+        "verdict": "The most instructive Australian infrastructure failure in years. Worth the read for anyone who runs production systems."
+      },
+      {
+        "title": "NSW Legal Aid breached via voice phishing — an impersonated ICT help desk on a Teams call",
+        "source": "ABC News",
+        "loc": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+        "score": 8,
+        "badge": "worth",
+        "summary": "The attack vector that should worry every cloud engineer: someone telephoned Legal Aid NSW pretending to be the ICT help desk, got through on a Microsoft Teams call, and walked out with data. Same pattern hit Queensland's Department of Justice (11,200 documents including closed and children's court judgements, 800 from Legal Aid Queensland) and Austin Health, hacked by impersonation of IT staff. AI-assisted voice cloning has made this cheap and convincing. MFA on telephony is not a thing — verification policy is the control.",
+        "verdict": "Not a zero-day. A phone call. That's the lesson."
       },
       {
         "title": "CI-ISAC raises national cyber threat level from Guarded to ELEVATED",
@@ -206,22 +227,54 @@
         "summary": "Australia's critical-infrastructure intel sharing centre upgraded the national threat level on Dec 10 after a surge in confirmed incidents across all sectors since mid-November. They attribute part of the rise to offensive AI tooling (including ARTEX), social engineering, and third-party platform compromises. Com-affiliated actors (SLSH) jumped from 1% of Australian victims in August to 13% in October (Unit 42 data). This is the formal signal that Australia is in a sustained campaign, not isolated breaches."
       },
       {
-        "title": "Yotpo breach cascades through Australian retail: David Jones, Kathmandu and others exposed",
-        "source": "SBS News",
-        "loc": "SBS News",
-        "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+        "title": "Health sector is the quiet epicentre: Monash IVF, Cabrini, Estia, Mind Australia, ForHealth all hit",
+        "source": "Wikipedia",
+        "loc": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks#healthcare",
         "score": 7,
-        "badge": "worth",
-        "summary": "The third-party platform Yotpo was breached on Dec 10 (contained Dec 14), and because dozens of Australian retailers use it for reviews/loyalty/marketing, their customers' data is exposed too — names, emails, phones, purchase history. David Jones and Kathmandu are among the named. This is the supply-chain attack pattern CI-ISAC warned about: one vendor compromise, dozens of Australian brands affected."
+        "badge": "skim",
+        "summary": "At least a dozen health organisations are listed, and the sensitive-data cases are the worst of the crisis: Monash IVF exposed partner names and pregnancy results plus 53 patients' financial details; Mind Australia had 120,000 records spanning Medicare, NDIS, payroll and billing; ForHealth had 100,000+ patient records taken via social engineering; Albury Wodonga Health and Estia Health both claimed by the ransomware group 2027 Dataleaks. Notably, Monash IVF, Australia Post and Woolworths have all obtained interim NSW Supreme Court injunctions barring third parties from publishing or transmitting the stolen data — contempt of court if they do. That's a new legal tool in Australian breach response.",
+        "verdict": "Healthcare is where the privacy damage is deepest. The court injunctions are the detail to watch."
       },
       {
-        "title": "NAB online banking knocked offline by cyber-attack (DDoS), services restored",
-        "source": "ABC News",
-        "loc": "ABC News",
-        "url": "https://www.stockopedia.com/share-prices/national-australia-bank-ASX:NAB/news/brief-nab-apos-s-online-banking-services-outage-was-caused-by-a-cyber-attack-services-have-now-been-restored-abc-news-01a25a76-13e5-78d2-a500-a1c9dd1686b6/",
+        "title": "Supply-chain is the real breach surface: Yotpo, Bazaarvoice, Accesso, Retail Express, Union Innovation Hub",
+        "source": "Wikipedia",
+        "loc": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
+        "score": 7,
+        "badge": "skim",
+        "summary": "The pattern across this wave is almost entirely third-party. Yotpo's loyalty platform exposed dozens of Australian retailers at once (Billabong, Quiksilver, Bonds, David Jones, Kathmandu, SABA, Quad Lock). Bazaarvoice hit Bondi Sands, Officeworks and Miele. Accesso hit Village Roadshow and both Sea Life aquariums. Retail Express exposed 339,055 Napoleon Perdis records back in August — noticed only in October. And four national unions (ANMF, CPSU, Professionals Australia, MEAA) were all reached through one shared ACTU system, Union Innovation Hub, running vulnerable iMIS software from Advanced Solutions International. One vendor, four organisations, one breach.",
+        "verdict": "This is the part that should change how you think about vendor risk. Your attack surface is your vendors' attack surface."
+      },
+      {
+        "title": "Albanese: no sign of a foreign state behind it — this is criminal, AI-assisted",
+        "source": "The Guardian",
+        "loc": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+        "score": 7,
+        "badge": "skim",
+        "summary": "The PM told the G20 there's no indication a foreign state actor is behind the Woolworths hack, and Cyber Security Minister Tony Burke framed it as a 'new era' — criminal syndicates using commercial and open-source AI tools, citing the ARTEX platform, to scale intrusions. The ASD had already warned in early December that actors were using AI to find vulnerabilities and breach corporate networks within minutes, and federal officials noted the Australian incidents coincide with a broader international rise in AI-assisted cybercrime. Albanese has convened the National Security Committee and announced data-minimisation privacy reforms for 2027.",
+        "verdict": "The attribution matters: this isn't espionage, it's industrially-scaled crime. Different defence problem entirely."
+      },
+      {
+        "title": "Government and academia are not spared: Attorney-General's, NSW Police, TAFE NSW, University of Sydney",
+        "source": "Wikipedia",
+        "loc": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks#government-and-academia",
         "score": 6,
         "badge": "skim",
-        "summary": "NAB's online banking went down Dec 9 after a cyber-attack (denial-of-service per incident briefs); services restored with no evidence of data loss reported. Combined with Woolworths and Australia Post alerts, it shows the financial + retail + postal sectors all hit within the same two weeks."
+        "summary": "The federal Attorney-General's Department lost its Family Disputes Resolution register. NSW Police found a third-party provider breach on its own website. TAFE NSW exposed ~1,600 staff and student emails and user IDs. Corrective Services NSW was hit through an unsecured API on its Just Connect booking system. The University of Sydney had ~15,000 staff, student and supporter records exposed via a code repository that also held development code and historical data files. Tasmania's government, QRIDA, Legal Aid Tasmania, the ACNC and James Cook University are all on the list too.",
+        "verdict": "Note the unsecured API and the code repo. Both are ordinary engineering oversights, not sophisticated exploits."
+      },
+      {
+        "title": "Farmers left rotting fruit as Woolworths' logistics stayed down — one week to Christmas",
+        "source": "AFP via Breitbart",
+        "loc": "AFP",
+        "url": "https://www.breitbart.com/news/australias-woolworths-warns-of-more-gaps-on-shelves-after-hack/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "The human cost of the outage: WA strawberry farmer Lyn Handasyde said her Perth market agent had 'so much fruit in their cool rooms they can't get rid of' — 'We've just stopped picking. It's rotting on the plants.' Cherries, mangoes and strawberries normally destined for holiday tables went unpicked. Woolworths is rerouting supplies across states; CEO Amanda Bardwell warned customers to expect continued shelf gaps for days, with online services down until at least the New Year and no restoration date.",
+        "verdict": "The clearest illustration of how far a single system failure cascades. A cyber incident, measured in tonnes of fruit."
       },
       {
         "title": "CrowdStrike's ARTEX interview: AI-powered attack frameworks are 'industrialising cybercrime'",
@@ -231,24 +284,6 @@
         "score": 6,
         "badge": "skim",
         "summary": "CrowdStrike president Michael Sentonas (interview, Dec 18) says ARTEX-style AI frameworks have 'changed everything' — attacks now go from first access to full identity/cloud/source-code takeover in ~24 hours (Sekoia incident data). FBI warns criminal and state-linked groups are weaponising the open-source pentest tool. Directly relevant to why Australia's threat level rose."
-      },
-      {
-        "title": "ASD Annual Cyber Threat Report 2025-26: state actors pre-positioning in critical infrastructure",
-        "source": "cyber.gov.au",
-        "loc": "cyber.gov.au",
-        "url": "https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26",
-        "score": 5,
-        "badge": "skim",
-        "summary": "The ASD's annual report (released Oct/Nov) found state-sponsored actors continue targeting Australian critical infrastructure — and the analysis suggests they may be pre-positioning for potential disruption. Five Eyes advisories this year covered Cisco SD-WAN, hijacked routers, FSB Center 16, and North Korean fake-recruiter campaigns. The backdrop to everything happening in December."
-      },
-      {
-        "title": "Alliance Airlines: staff and commercial data stolen in cyber attack",
-        "source": "Cyber Daily",
-        "loc": "Cyber Daily",
-        "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack",
-        "score": 5,
-        "badge": "skim",
-        "summary": "Regional airline Alliance Airlines confirms staff and commercial data stolen. One more Australian sector (aviation) added to the December incident list — ~20 businesses and two government departments reported incidents in the first two weeks of December alone."
       }
     ],
     "videos": [
