@@ -256,13 +256,12 @@
     <div class="mast-row">
       <span class="mast-side">Cyber · AI · Infra<br>Daily briefing edition</span>
       <h1 class="nameplate">NEWS<span class="wire"></span>WIRE</h1>
-      <span class="mast-side r">Curated + rated by Tom</span>
+      <span class="mast-side r" id="mastSideR"></span>
     </div>
     <div class="dateline" id="dateline">
       <span id="dlDate">LOADING EDITION…</span><span class="dl-dot">·</span>
       <span id="dlVol">—</span><span class="dl-dot">·</span>
-      <span id="dlNo">—</span><span class="dl-dot">·</span>
-      <span id="dlStats">—</span>
+      <span id="dlNo">—</span>
     </div>
     <div class="mast-rule double"></div>
   </header>
@@ -275,7 +274,7 @@
   <button class="fab" id="fab" aria-label="Open menu" title="Menu">☰</button>
 
   <main id="view"></main>
-  <footer>NEWSWIRE · CURATED + RATED BY TOM · <span id="gen"></span> · ARCHIVE ROLLS OFF AFTER 7 DAYS</footer>
+  <footer>NEWSWIRE · <span id="gen"></span> · ARCHIVE ROLLS OFF AFTER 7 DAYS</footer>
 </div>
 <script>
 const BADGE={must:"MUST",worth:"WORTH IT",skim:"SKIM",low:"NOTED"};
@@ -560,10 +559,12 @@ function updateDateline(d){
   document.getElementById("dlDate").textContent=days[dt.getDay()]+" "+dt.getDate()+" "+mon[dt.getMonth()]+" "+dt.getFullYear()+" — "+relLabel(d.date).toUpperCase()+" EDITION";
   document.getElementById("dlVol").textContent="VOL. "+dt.getFullYear();
   document.getElementById("dlNo").textContent="NO. "+String(doy).padStart(3,"0");
+  // stats row removed from the masthead — kept in the footer for anyone who wants it
   const s=d.stats||{};
   const bits=[s.scanned&&s.scanned+" SCANNED",s.surfaced&&s.surfaced+" SURFACED",
     s.videos_watched&&s.videos_watched+" WATCHED",s.sources&&s.sources+" SOURCES"].filter(Boolean);
-  document.getElementById("dlStats").textContent=bits.length?bits.join(" · ").toUpperCase():"STATS UNAVAILABLE";
+  const genEl=document.getElementById("gen");
+  if(genEl&&bits.length) genEl.dataset.stats=bits.join(" · ");
 }
 function renderMain(){
   CUR_VIEW="main";
