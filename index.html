@@ -201,7 +201,16 @@
     .streakchip{margin-left:0}
   }
 
-  /* ── v7: pull-out side menu + smoother flow ── */
+  /* ── v7: pull-out side menu + floating menu button + smoother flow ── */
+  .fab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;
+    width:52px;height:52px;border:0;background:var(--ink);color:var(--paper);cursor:pointer;
+    font:400 22px/1 var(--sans);display:flex;align-items:center;justify-content:center;
+    box-shadow:0 3px 14px rgba(0,0,0,.35);
+    transition:transform .3s cubic-bezier(.32,.72,0,1),opacity .25s ease}
+  .fab:hover{background:var(--red)}
+  .fab.fab-hidden{transform:translateY(140%);opacity:0;pointer-events:none}
+  .fab:active{transform:scale(.94)}
+  .fab.fab-hidden:active{transform:translateY(140%)}
   #backdrop{backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
   #drawer{transition:transform .3s cubic-bezier(.32,.72,0,1)}
   .dgroup{animation:dIn .32s cubic-bezier(.32,.72,0,1) both}
@@ -259,10 +268,11 @@
   </header>
 
   <nav class="indexstrip" aria-label="Tools and sections">
-    <button class="ixbtn" id="menuBtn">☰ MENU</button>
     <span class="streakchip" id="streakChip" title="Consecutive days you've opened NEWSWIRE"></span>
-    <span class="khint">PRESS <b>/</b> MENU · <b>J/K</b> MOVE · <b>ENTER</b> OPEN</span>
+    <span class="khint">PRESS <b>/</b> FOR MENU · <b>J/K</b> MOVE · <b>ENTER</b> OPEN</span>
   </nav>
+
+  <button class="fab" id="fab" aria-label="Open menu" title="Menu">☰</button>
 
   <main id="view"></main>
   <footer>NEWSWIRE · CURATED + RATED BY TOM · <span id="gen"></span> · ARCHIVE ROLLS OFF AFTER 7 DAYS</footer>
@@ -689,9 +699,26 @@ const drawer=document.getElementById("drawer"),backdrop=document.getElementById(
   dlist=document.getElementById("dlist"),dfoot=document.getElementById("dfoot"),
   view=document.getElementById("view"),gen=document.getElementById("gen"),
   dsearch=document.getElementById("dsearch");
-document.getElementById("menuBtn").onclick=openDrawer;
-document.getElementById("dclose").onclick=closeDrawer;
-backdrop.onclick=closeDrawer;
+const fab=document.getElementById("fab");
+fab.onclick=openDrawer;
+/* floating menu button: ascends on scroll-up, descends on scroll-down */
+let lastY=window.scrollY, fabHidden=false, fabTicking=false;
+function fabUpdate(){
+  fabTicking=false;
+  const y=window.scrollY;
+  const drawerOpen=drawer.classList.contains("open");
+  const goingDown=y>lastY+6, goingUp=y<lastY-6;
+  if(drawerOpen){ fab.classList.remove("fab-hidden"); fabHidden=false; }
+  else if(y<80){ fab.classList.remove("fab-hidden"); fabHidden=false; }   // always visible at the top
+  else if(goingDown&&!fabHidden){ fab.classList.add("fab-hidden"); fabHidden=true; }
+  else if(goingUp&&fabHidden){ fab.classList.remove("fab-hidden"); fabHidden=false; }
+  lastY=y;
+}
+window.addEventListener("scroll",()=>{ if(!fabTicking){ fabTicking=true; requestAnimationFrame(fabUpdate); } },{passive:true});
+// re-show the button whenever the drawer closes or the page regains focus
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden) fabUpdate(); });
+document.getElementById("dclose").onclick=()=>{ closeDrawer(); fabUpdate(); };
+backdrop.onclick=()=>{ closeDrawer(); fabUpdate(); };
 dsearch.addEventListener("input",()=>filterList(dsearch.value));
 
 const cloudBtn=document.getElementById("cloudBtn"), savedTopBtn=document.getElementById("savedTopBtn");
@@ -733,7 +760,7 @@ function navMove(dir){
   const el=navEls[navIdx]; el.classList.add("kfocus"); el.scrollIntoView({behavior:"smooth",block:"center"});
 }
 document.addEventListener("keydown",e=>{
-  if(e.key==="Escape"){ closeDrawer(); if(navIdx>=0&&navEls[navIdx])navEls[navIdx].classList.remove("kfocus"); navIdx=-1; return; }
+  if(e.key==="Escape"){ closeDrawer(); fabUpdate(); if(navIdx>=0&&navEls[navIdx])navEls[navIdx].classList.remove("kfocus"); navIdx=-1; return; }
   const typing=document.activeElement&&(document.activeElement.tagName==="INPUT"||document.activeElement.tagName==="TEXTAREA");
   if(e.key==="/"&&!typing){ e.preventDefault(); openDrawer(); setTimeout(()=>dsearch.focus(),60); return; }
   if(typing) return;
