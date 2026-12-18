@@ -201,35 +201,17 @@
     .streakchip{margin-left:0}
   }
 
-  /* ── v6: section rail (toggleable sidebar) + smoother flow ── */
-  .pagewrap{display:block}
-  .rail{display:none}
-  body.rail-on .pagewrap{display:grid;grid-template-columns:186px minmax(0,1fr);gap:26px;align-items:start}
-  body.rail-on .rail{display:block;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;
-    border-top:3px solid var(--ink);border-bottom:1px solid var(--line2);padding:8px 0 12px;
-    animation:railIn .26s cubic-bezier(.4,0,.2,1)}
-  @keyframes railIn{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
-  .railhead{font:800 9px/1 var(--mono);letter-spacing:.22em;color:var(--dim);padding:0 2px 8px;border-bottom:1px solid var(--line)}
-  .raillist{display:flex;flex-direction:column;margin-top:6px}
-  .raillist button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;
-    background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px;cursor:pointer;color:var(--ink2);
-    font:700 10px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:color .14s,padding-left .14s}
-  .raillist button:hover{color:var(--ink);padding-left:8px}
-  .raillist button.on{color:var(--paper);background:var(--ink)}
-  .raillist button .n{color:var(--red);font-weight:800}
-  .raillist button.on .n{color:var(--paper)}
-  .raillist button.sec-au .n{color:var(--red)}
-  .raillink{margin-top:12px;padding-top:10px;border-top:1px solid var(--line2);color:var(--dim2);font:600 9px/1.7 var(--mono);letter-spacing:.08em}
-  .raillink button{display:block;width:100%;text-align:left;background:none;border:0;padding:4px 2px;cursor:pointer;
-    color:var(--dim);font:700 9.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
-  .raillink button:hover{color:var(--red)}
-  @media (max-width:860px){
-    body.rail-on .pagewrap{display:block}
-    body.rail-on .rail{position:static;max-height:none;margin-bottom:14px}
-    .raillist{flex-direction:row;flex-wrap:wrap;gap:6px}
-    .raillist button{width:auto;border:1px solid var(--line2);padding:6px 9px}
-    .raillist button:hover{padding-left:9px}
-  }
+  /* ── v7: pull-out side menu + smoother flow ── */
+  #backdrop{backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+  #drawer{transition:transform .3s cubic-bezier(.32,.72,0,1)}
+  .dgroup{animation:dIn .32s cubic-bezier(.32,.72,0,1) both}
+  .dgroup:nth-child(2){animation-delay:.05s}
+  .dgroup:nth-child(3){animation-delay:.1s}
+  .dgroup:nth-child(4){animation-delay:.15s}
+  .dgroup:nth-child(5){animation-delay:.2s}
+  .dgroup:nth-child(6){animation-delay:.25s}
+  @keyframes dIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
+  .ditem.sec-au .t{color:var(--red);font-weight:800}
   /* smoother reading flow */
   #view{transition:opacity .18s ease,transform .18s ease}
   #view.swapping{opacity:0;transform:translateY(6px)}
@@ -277,26 +259,12 @@
   </header>
 
   <nav class="indexstrip" aria-label="Tools and sections">
-    <button class="ixbtn" id="menuBtn">INDEX / MENU</button>
-    <button class="ixbtn" id="railBtn" aria-pressed="false" title="Toggle the section rail">SECTIONS</button>
-    <button class="ixbtn" id="cloudBtn">CLOUD DESK</button>
-    <button class="ixbtn" id="savedTopBtn">SAVED</button>
-    <button class="ixbtn" id="denseBtn" aria-pressed="false">DENSITY</button>
-    <button class="ixbtn" id="searchBtn">ARCHIVE SEARCH</button>
-    <button class="ixbtn" id="threadsBtn">THREADS</button>
-    <button class="ixbtn" id="editionBtn" aria-pressed="false">EDITION: DAY</button>
+    <button class="ixbtn" id="menuBtn">☰ MENU</button>
     <span class="streakchip" id="streakChip" title="Consecutive days you've opened NEWSWIRE"></span>
-    <span class="khint">PRESS <b>/</b> SEARCH · <b>J/K</b> MOVE · <b>ENTER</b> OPEN</span>
+    <span class="khint">PRESS <b>/</b> MENU · <b>J/K</b> MOVE · <b>ENTER</b> OPEN</span>
   </nav>
 
-  <div class="pagewrap">
-   <nav class="rail" id="rail" aria-label="Sections" aria-pressed="false">
-    <div class="railhead">SECTIONS</div>
-    <div class="raillist" id="raillist"></div>
-    <div class="raillink" id="raillink"></div>
-   </nav>
-   <main id="view"></main>
-  </div>
+  <main id="view"></main>
   <footer>NEWSWIRE · CURATED + RATED BY TOM · <span id="gen"></span> · ARCHIVE ROLLS OFF AFTER 7 DAYS</footer>
 </div>
 <script>
@@ -366,8 +334,7 @@ function saveBtnHtml(it){
 }
 function updateSavedCount(){
   const n=SAVED.length;
-  savedTopBtn.textContent=n?`SAVED (${n})`:"SAVED";
-  savedTopBtn.classList.toggle("on",n>0);
+  if(savedTopBtn){ savedTopBtn.textContent=n?`SAVED (${n})`:"SAVED"; savedTopBtn.classList.toggle("on",n>0); }
 }
 
 /* ── auto-topic pages: keyword-detected topic hubs, generalized beyond Cloud ── */
@@ -485,7 +452,7 @@ function heroCard(it,covered){
     <div class="src">${metaLine(it)} <span class="rate" aria-hidden="true">${rateBar(it)}</span></div>${body}${coverBlk(covered)}${verdict}</a></div>`;
 }
 
-/* ── drawer ── */
+/* ── drawer: the full side menu (sections, desks, tools, settings, briefings) ── */
 function openDrawer(){drawer.classList.add("open");backdrop.classList.add("open");}
 function closeDrawer(){drawer.classList.remove("open");backdrop.classList.remove("open");}
 function buildDrawer(d){
@@ -494,10 +461,29 @@ function buildDrawer(d){
       <span class="t">${relLabel(x)}</span><span class="meta">${x}</span></button>`).join("");
   const topics=topicCounts(d).map(t=>`<button class="ditem src" data-topic="${esc(t.key)}"><span class="cnt">${t.count}</span><span class="t">${esc(t.label)}</span></button>`).join("");
   const yours=`<button class="ditem src" data-saved="1"><span class="cnt">${SAVED.length}</span><span class="t">★ Saved for later</span></button>`+topics;
-  const sources=`<button class="ditem src" data-home="1"><span class="cnt">ALL</span><span class="t">All sections</span></button>`+
-    locs.map(l=>`<button class="ditem src" data-loc="${esc(l.name)}"><span class="cnt">${l.count}</span><span class="t">${esc(l.name)}</span></button>`).join("");
+  // sections of today's briefing, jump-to-section
+  const secs=SEC.map(([key,label])=>{
+    const n=(d.sections?.[key]||[]).length;
+    return n?`<button class="ditem ${key==="au"?"sec-au":""}" data-sec="${key}"><span class="cnt">${n}</span><span class="t">${esc(label)}</span></button>`:"";
+  }).join("");
+  const alsoN=(d.also||[]).length;
+  const sections=(secs||"")+
+    `<button class="ditem" data-home="1"><span class="cnt">ALL</span><span class="t">All sections</span></button>`+
+    (alsoN?`<button class="ditem" data-sec="also"><span class="cnt">${alsoN}</span><span class="t">Also Happened</span></button>`:"");
+  const tools=
+    `<button class="ditem src" data-tool="search"><span class="t">Archive search</span></button>`+
+    `<button class="ditem src" data-tool="threads"><span class="t">Story threads</span></button>`+
+    `<button class="ditem src" data-tool="timeline"><span class="t">Recurring stories</span></button>`;
+  const denseOn=document.body.classList.contains("dense"), nightOn=document.documentElement.getAttribute("data-edition")==="night";
+  const settings=
+    `<button class="ditem src" data-tool="dense"><span class="t">Density: ${denseOn?"Cards":"Dense"}</span></button>`+
+    `<button class="ditem src" data-tool="edition"><span class="t">Edition: ${nightOn?"Night":"Day"}</span></button>`;
+  const sources=locs.map(l=>`<button class="ditem src" data-loc="${esc(l.name)}"><span class="cnt">${l.count}</span><span class="t">${esc(l.name)}</span></button>`).join("");
   dlist.innerHTML=
-    `<div class="dgroup"><div class="glabel">Yours</div>${yours}</div>`+
+    `<div class="dgroup"><div class="glabel">Today's sections</div>${sections}</div>`+
+    `<div class="dgroup"><div class="glabel">Yours & desks</div>${yours}</div>`+
+    `<div class="dgroup"><div class="glabel">Tools</div>${tools}</div>`+
+    `<div class="dgroup"><div class="glabel">Settings</div>${settings}</div>`+
     `<div class="dgroup"><div class="glabel">Sources</div>${sources}</div>`+
     `<div class="dgroup"><div class="glabel">Briefings</div>${days}</div>`;
   dfoot.textContent=`${locs.length} sources · ${allItems(d).length} items · ${DATES.length} day${DATES.length!==1?"s":""} archived`;
@@ -505,8 +491,17 @@ function buildDrawer(d){
     closeDrawer();
     if(b.dataset.day){ if(b.dataset.day!==CUR) load(b.dataset.day); }
     else if(b.dataset.home){ renderMain(); }
+    else if(b.dataset.sec){ jumpToSec(b.dataset.sec); }
     else if(b.dataset.saved){ renderSaved(); }
     else if(b.dataset.topic){ renderTopic(b.dataset.topic); }
+    else if(b.dataset.tool){
+      const t=b.dataset.tool;
+      if(t==="search") renderArchiveSearch();
+      else if(t==="threads") renderThreads();
+      else if(t==="dense") applyDense(!denseOn);
+      else if(t==="edition") applyEdition(!nightOn);
+      else if(t==="timeline"){ const first=allItems(MASTER)[0]; if(first) openTimeline(idOf(first)); }
+    }
     else { renderSource(b.dataset.loc); }
   });
   buildSparkline();
@@ -580,8 +575,7 @@ function renderMain(){
       d.also.map(a=>`<a class="${isNewItem(a)?"is-new":""}" href="${esc(a.url)}" id="${a._id||""}" target="_blank" rel="noopener"><span class="albody"><span>▹ ${esc(a.title)}</span><span class="s">${esc(a.source)}</span></span>${saveBtnHtml(a)}</a>`).join("")+`</div></section>`;
   }
   if(!any) h+=`<div class="quiet">Quiet day — nothing cleared the bar.</div>`;
-  buildRail(d);
-  swapView(h,()=>{ navEls=[...view.querySelectorAll(".hero,.card")]; navIdx=-1; watchRail(); });
+  swapView(h,()=>{ navEls=[...view.querySelectorAll(".hero,.card")]; navIdx=-1; });
 }
 
 // fade-swap the main column so section changes read as a flow, not a hard cut
@@ -595,68 +589,14 @@ function swapView(html,after){
   },130);
 }
 
-/* ── section rail: sticky jump-to-section sidebar (toggle, persisted) ── */
-function railCounts(d){
-  const out=[];
-  for(const [key,label] of SEC){
-    const n=(d.sections?.[key]||[]).length;
-    if(n) out.push({key,label:label==="IT / INFRA"?"INFRA":label.split(" ")[0],n});
-  }
-  if(d.also?.length) out.push({key:"also",label:"ALSO",n:d.also.length});
-  return out;
-}
-function buildRail(d){
-  const list=document.getElementById("raillist"), link=document.getElementById("raillink");
-  if(!list||!link) return;
-  list.innerHTML=railCounts(d).map(s=>
-    `<button class="${s.key==="au"?"sec-au":""}" data-sec="${s.key}"><span>${esc(s.label)}</span><span class="n">${s.n}</span></button>`
-  ).join("");
-  link.innerHTML=
-    `<button data-goto="saved">★ Saved (${SAVED.length})</button>`+
-    `<button data-goto="search">Archive search</button>`+
-    `<button data-goto="threads">Story threads</button>`+
-    `<button data-goto="topic:australia">Australia desk</button>`;
-  list.querySelectorAll("button").forEach(b=>b.onclick=()=>jumpToSec(b.dataset.sec));
-  link.querySelectorAll("button").forEach(b=>b.onclick=()=>{
-    const g=b.dataset.goto;
-    if(g==="saved") renderSaved();
-    else if(g==="search") renderArchiveSearch();
-    else if(g==="threads") renderThreads();
-    else if(g.startsWith("topic:")) renderTopic(g.slice(6));
-  });
-  markRail();
-}
+/* ── jump-to-section (used by the drawer menu) ── */
 function jumpToSec(key){
-  const el=view.querySelector(`.sec[data-sec="${CSS.escape(key)}"]`);
-  if(!el) return;
-  el.scrollIntoView({behavior:"smooth",block:"start"});
-  markRail(key);
+  if(CUR_VIEW!=="main"){ renderMain(); }
+  requestAnimationFrame(()=>{
+    const el=view.querySelector(`.sec[data-sec="${CSS.escape(key)}"]`);
+    if(el){ el.scrollIntoView({behavior:"smooth",block:"start"}); el.classList.add("flash"); setTimeout(()=>el.classList.remove("flash"),1100); }
+  });
 }
-function markRail(active){
-  document.querySelectorAll("#raillist button").forEach(b=>b.classList.toggle("on",!!active&&b.dataset.sec===active));
-}
-// keep the rail highlight in sync with what's actually on screen
-let railWatch=null;
-function watchRail(){
-  if(railWatch) railWatch.disconnect();
-  const secs=[...view.querySelectorAll(".sec[data-sec]")];
-  if(!secs.length) return;
-  railWatch=new IntersectionObserver(entries=>{
-    const vis=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
-    if(vis) markRail(vis.target.dataset.sec);
-  },{rootMargin:"-15% 0px -60% 0px",threshold:[0,.25,.6]});
-  secs.forEach(s=>railWatch.observe(s));
-}
-const railBtn=document.getElementById("railBtn");
-function applyRail(on){
-  document.body.classList.toggle("rail-on",on);
-  railBtn.classList.toggle("on",on);
-  railBtn.setAttribute("aria-pressed",on?"true":"false");
-  railBtn.textContent=on?"SECTIONS: ON":"SECTIONS";
-  try{localStorage.setItem("nw_rail",on?"1":"0");}catch(e){}
-}
-railBtn.onclick=()=>applyRail(!document.body.classList.contains("rail-on"));
-try{ if(localStorage.getItem("nw_rail")==="1") applyRail(true); }catch(e){}
 
 function renderSource(name){
   CUR_VIEW="source";
@@ -755,10 +695,8 @@ backdrop.onclick=closeDrawer;
 dsearch.addEventListener("input",()=>filterList(dsearch.value));
 
 const cloudBtn=document.getElementById("cloudBtn"), savedTopBtn=document.getElementById("savedTopBtn");
-cloudBtn.onclick=()=>renderTopic("cloud");
-savedTopBtn.onclick=renderSaved;
-document.getElementById("searchBtn").onclick=renderArchiveSearch;
-document.getElementById("threadsBtn").onclick=renderThreads;
+if(cloudBtn) cloudBtn.onclick=()=>renderTopic("cloud");
+if(savedTopBtn) savedTopBtn.onclick=renderSaved;
 view.addEventListener("click",e=>{
   const save=e.target.closest(".savebtn");
   if(save){ e.preventDefault(); e.stopPropagation(); toggleSave(save.dataset.saveId); return; }
@@ -767,22 +705,24 @@ view.addEventListener("click",e=>{
 });
 updateSavedCount();
 
-/* density toggle (persisted) */
+/* density toggle (persisted; toggled from the drawer menu) */
 const denseBtn=document.getElementById("denseBtn");
-function applyDense(on){document.body.classList.toggle("dense",on);denseBtn.classList.toggle("on",on);denseBtn.textContent=on?"DENSITY: CARDS":"DENSITY: DENSE";denseBtn.setAttribute("aria-pressed",on?"true":"false");try{localStorage.setItem("nw_density",on?"1":"0");}catch(e){}}
-denseBtn.onclick=()=>applyDense(!document.body.classList.contains("dense"));
+function applyDense(on){
+  document.body.classList.toggle("dense",on);
+  try{localStorage.setItem("nw_density",on?"1":"0");}catch(e){}
+  if(denseBtn){denseBtn.classList.toggle("on",on);denseBtn.textContent=on?"DENSITY: CARDS":"DENSITY: DENSE";}
+  if(MASTER) buildDrawer(MASTER); // keep the drawer's Settings label in sync
+}
 try{ if(localStorage.getItem("nw_density")==="1") applyDense(true); }catch(e){}
 
-/* edition toggle (persisted) */
+/* edition toggle (persisted; toggled from the drawer menu) */
 const editionBtn=document.getElementById("editionBtn");
 function applyEdition(night){
   document.documentElement.setAttribute("data-edition",night?"night":"day");
-  editionBtn.textContent=night?"EDITION: NIGHT":"EDITION: DAY";
-  editionBtn.classList.toggle("on",night);
-  editionBtn.setAttribute("aria-pressed",night?"true":"false");
   try{localStorage.setItem("nw_edition",night?"night":"day");}catch(e){}
+  if(editionBtn){editionBtn.textContent=night?"EDITION: NIGHT":"EDITION: DAY";editionBtn.classList.toggle("on",night);}
+  if(MASTER) buildDrawer(MASTER); // keep the drawer's Settings label in sync
 }
-editionBtn.onclick=()=>applyEdition(document.documentElement.getAttribute("data-edition")!=="night");
 try{ if(localStorage.getItem("nw_edition")==="night") applyEdition(true); }catch(e){}
 
 /* keyboard navigation (HN-style) */
