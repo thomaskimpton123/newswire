@@ -200,6 +200,54 @@
     .card,.hero{padding-right:64px}
     .streakchip{margin-left:0}
   }
+
+  /* ── v6: section rail (toggleable sidebar) + smoother flow ── */
+  .pagewrap{display:block}
+  .rail{display:none}
+  body.rail-on .pagewrap{display:grid;grid-template-columns:186px minmax(0,1fr);gap:26px;align-items:start}
+  body.rail-on .rail{display:block;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;
+    border-top:3px solid var(--ink);border-bottom:1px solid var(--line2);padding:8px 0 12px;
+    animation:railIn .26s cubic-bezier(.4,0,.2,1)}
+  @keyframes railIn{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
+  .railhead{font:800 9px/1 var(--mono);letter-spacing:.22em;color:var(--dim);padding:0 2px 8px;border-bottom:1px solid var(--line)}
+  .raillist{display:flex;flex-direction:column;margin-top:6px}
+  .raillist button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;
+    background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px;cursor:pointer;color:var(--ink2);
+    font:700 10px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:color .14s,padding-left .14s}
+  .raillist button:hover{color:var(--ink);padding-left:8px}
+  .raillist button.on{color:var(--paper);background:var(--ink)}
+  .raillist button .n{color:var(--red);font-weight:800}
+  .raillist button.on .n{color:var(--paper)}
+  .raillist button.sec-au .n{color:var(--red)}
+  .raillink{margin-top:12px;padding-top:10px;border-top:1px solid var(--line2);color:var(--dim2);font:600 9px/1.7 var(--mono);letter-spacing:.08em}
+  .raillink button{display:block;width:100%;text-align:left;background:none;border:0;padding:4px 2px;cursor:pointer;
+    color:var(--dim);font:700 9.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+  .raillink button:hover{color:var(--red)}
+  @media (max-width:860px){
+    body.rail-on .pagewrap{display:block}
+    body.rail-on .rail{position:static;max-height:none;margin-bottom:14px}
+    .raillist{flex-direction:row;flex-wrap:wrap;gap:6px}
+    .raillist button{width:auto;border:1px solid var(--line2);padding:6px 9px}
+    .raillist button:hover{padding-left:9px}
+  }
+  /* smoother reading flow */
+  #view{transition:opacity .18s ease,transform .18s ease}
+  #view.swapping{opacity:0;transform:translateY(6px)}
+  .sec{animation:secIn .3s cubic-bezier(.4,0,.2,1) both}
+  @keyframes secIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  .sec:nth-of-type(2){animation-delay:.04s}
+  .sec:nth-of-type(3){animation-delay:.08s}
+  .sec:nth-of-type(4){animation-delay:.12s}
+  .sec:nth-of-type(5){animation-delay:.16s}
+  .hero-wrap{animation:secIn .3s cubic-bezier(.4,0,.2,1) both}
+  .vibe{animation:secIn .3s cubic-bezier(.4,0,.2,1) both}
+  .card,.also a{transition:background .16s ease,transform .16s ease}
+  .card:hover{transform:translateX(3px)}
+  .hero h1{letter-spacing:-.022em}
+  /* Australia desk gets a standing flag rule so it reads as a desk, not a topic */
+  .sec[data-sec="au"] h2{background:var(--red);color:var(--paper)}
+  .sec[data-sec="au"] h2 .k{color:var(--paper)}
+  .sec[data-sec="au"]{border-left:3px solid var(--red);padding-left:14px;margin-left:-17px}
 </style>
 </head>
 <body>
@@ -230,6 +278,7 @@
 
   <nav class="indexstrip" aria-label="Tools and sections">
     <button class="ixbtn" id="menuBtn">INDEX / MENU</button>
+    <button class="ixbtn" id="railBtn" aria-pressed="false" title="Toggle the section rail">SECTIONS</button>
     <button class="ixbtn" id="cloudBtn">CLOUD DESK</button>
     <button class="ixbtn" id="savedTopBtn">SAVED</button>
     <button class="ixbtn" id="denseBtn" aria-pressed="false">DENSITY</button>
@@ -240,12 +289,19 @@
     <span class="khint">PRESS <b>/</b> SEARCH · <b>J/K</b> MOVE · <b>ENTER</b> OPEN</span>
   </nav>
 
-  <div id="view"></div>
+  <div class="pagewrap">
+   <nav class="rail" id="rail" aria-label="Sections" aria-pressed="false">
+    <div class="railhead">SECTIONS</div>
+    <div class="raillist" id="raillist"></div>
+    <div class="raillink" id="raillink"></div>
+   </nav>
+   <main id="view"></main>
+  </div>
   <footer>NEWSWIRE · CURATED + RATED BY TOM · <span id="gen"></span> · ARCHIVE ROLLS OFF AFTER 7 DAYS</footer>
 </div>
 <script>
 const BADGE={must:"MUST",worth:"WORTH IT",skim:"SKIM",low:"NOTED"};
-const SEC=[["cyber","CYBERSECURITY"],["ai","ARTIFICIAL INTELLIGENCE"],["it","IT / INFRA"],["videos","VIDEOS WATCHED"]];
+const SEC=[["cyber","CYBERSECURITY"],["ai","ARTIFICIAL INTELLIGENCE"],["it","IT / INFRA"],["au","AUSTRALIA"],["videos","VIDEOS WATCHED"]];
 let DATA=null, DATES=[], CUR=null, CUR_VIEW="main";
 let MASTER=null, RECUR=new Map(), navEls=[], navIdx=-1;
 const clone=o=>JSON.parse(JSON.stringify(o));
@@ -516,20 +572,91 @@ function renderMain(){
   for(const [key,label] of SEC){
     const arr=(d.sections?.[key]||[]).filter(it=>!skip.has(it._id)); if(!arr.length) continue;
     any=true;
-    h+=`<section class="sec"><h2><span class="k">${label}</span></h2><div class="cards">${arr.map(it=>card(it,covered[it._id])).join("")}</div></section>`;
+    h+=`<section class="sec" data-sec="${key}"><h2><span class="k">${label}</span> · ${arr.length}</h2><div class="cards">${arr.map(it=>card(it,covered[it._id])).join("")}</div></section>`;
   }
   if(d.also?.length){
     any=true;
-    h+=`<section class="sec"><h2><span class="k">ALSO HAPPENED</span> · below the bar</h2><div class="also">`+
+    h+=`<section class="sec" data-sec="also"><h2><span class="k">ALSO HAPPENED</span> · below the bar</h2><div class="also">`+
       d.also.map(a=>`<a class="${isNewItem(a)?"is-new":""}" href="${esc(a.url)}" id="${a._id||""}" target="_blank" rel="noopener"><span class="albody"><span>▹ ${esc(a.title)}</span><span class="s">${esc(a.source)}</span></span>${saveBtnHtml(a)}</a>`).join("")+`</div></section>`;
   }
   if(!any) h+=`<div class="quiet">Quiet day — nothing cleared the bar.</div>`;
-  view.style.opacity=0;
-  view.innerHTML=h;
-  requestAnimationFrame(()=>{ view.style.opacity=1; });
-  window.scrollTo(0,0);
-  navEls=[...view.querySelectorAll(".hero,.card")]; navIdx=-1;
+  buildRail(d);
+  swapView(h,()=>{ navEls=[...view.querySelectorAll(".hero,.card")]; navIdx=-1; watchRail(); });
 }
+
+// fade-swap the main column so section changes read as a flow, not a hard cut
+function swapView(html,after){
+  view.classList.add("swapping");
+  setTimeout(()=>{
+    view.innerHTML=html;
+    requestAnimationFrame(()=>view.classList.remove("swapping"));
+    window.scrollTo(0,0);
+    if(after) after();
+  },130);
+}
+
+/* ── section rail: sticky jump-to-section sidebar (toggle, persisted) ── */
+function railCounts(d){
+  const out=[];
+  for(const [key,label] of SEC){
+    const n=(d.sections?.[key]||[]).length;
+    if(n) out.push({key,label:label==="IT / INFRA"?"INFRA":label.split(" ")[0],n});
+  }
+  if(d.also?.length) out.push({key:"also",label:"ALSO",n:d.also.length});
+  return out;
+}
+function buildRail(d){
+  const list=document.getElementById("raillist"), link=document.getElementById("raillink");
+  if(!list||!link) return;
+  list.innerHTML=railCounts(d).map(s=>
+    `<button class="${s.key==="au"?"sec-au":""}" data-sec="${s.key}"><span>${esc(s.label)}</span><span class="n">${s.n}</span></button>`
+  ).join("");
+  link.innerHTML=
+    `<button data-goto="saved">★ Saved (${SAVED.length})</button>`+
+    `<button data-goto="search">Archive search</button>`+
+    `<button data-goto="threads">Story threads</button>`+
+    `<button data-goto="topic:australia">Australia desk</button>`;
+  list.querySelectorAll("button").forEach(b=>b.onclick=()=>jumpToSec(b.dataset.sec));
+  link.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+    const g=b.dataset.goto;
+    if(g==="saved") renderSaved();
+    else if(g==="search") renderArchiveSearch();
+    else if(g==="threads") renderThreads();
+    else if(g.startsWith("topic:")) renderTopic(g.slice(6));
+  });
+  markRail();
+}
+function jumpToSec(key){
+  const el=view.querySelector(`.sec[data-sec="${CSS.escape(key)}"]`);
+  if(!el) return;
+  el.scrollIntoView({behavior:"smooth",block:"start"});
+  markRail(key);
+}
+function markRail(active){
+  document.querySelectorAll("#raillist button").forEach(b=>b.classList.toggle("on",!!active&&b.dataset.sec===active));
+}
+// keep the rail highlight in sync with what's actually on screen
+let railWatch=null;
+function watchRail(){
+  if(railWatch) railWatch.disconnect();
+  const secs=[...view.querySelectorAll(".sec[data-sec]")];
+  if(!secs.length) return;
+  railWatch=new IntersectionObserver(entries=>{
+    const vis=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+    if(vis) markRail(vis.target.dataset.sec);
+  },{rootMargin:"-15% 0px -60% 0px",threshold:[0,.25,.6]});
+  secs.forEach(s=>railWatch.observe(s));
+}
+const railBtn=document.getElementById("railBtn");
+function applyRail(on){
+  document.body.classList.toggle("rail-on",on);
+  railBtn.classList.toggle("on",on);
+  railBtn.setAttribute("aria-pressed",on?"true":"false");
+  railBtn.textContent=on?"SECTIONS: ON":"SECTIONS";
+  try{localStorage.setItem("nw_rail",on?"1":"0");}catch(e){}
+}
+railBtn.onclick=()=>applyRail(!document.body.classList.contains("rail-on"));
+try{ if(localStorage.getItem("nw_rail")==="1") applyRail(true); }catch(e){}
 
 function renderSource(name){
   CUR_VIEW="source";

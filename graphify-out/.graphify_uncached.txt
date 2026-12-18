@@ -1,0 +1,10 @@
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/axios.com.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/bbc.com-news.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/morningbrew.com-daily.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/news.ycombinator.com.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/reuters.com-world.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/techmeme.com.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/theguardian.com-international.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/.firecrawl/theverge.com.md
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/index.html
+/Users/deathstarhomeserver/.openclaw/workspace/news-briefing/web/version.txt
