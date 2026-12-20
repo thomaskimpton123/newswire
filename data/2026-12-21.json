@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T06:30:00+11:00",
+  "vibe": "Patch-mas week: record 1,329-fix Microsoft Tuesday still leaves two exploited zero-days live, Barracuda and Node.js both need urgent action — while Australia's breach wave rolls on into a third week.",
+  "stats": {"scanned": 41, "surfaced": 12, "videos_watched": 3, "sources": 12},
+  "sections": {
+    "cyber": [
+      {
+        "title": "Barracuda Email Security Gateway flaw CVE-2026-151754 under active exploitation — CISA remediation deadline is today",
+        "source": "ThreatsEye",
+        "loc": "BleepingComputer",
+        "url": "https://threatseye.io/blog/barracuda-confirms-active-exploitation-of-critical-email-security-gateway-flaw-c",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Barracuda confirmed attackers are actively exploiting CVE-2026-151754 (CVSS 9.2), an unauthenticated OS command injection in the ESG web interface disclosed 16 December; CISA added it to KEV on 17 December with a federal remediation due date of 20 December — today. If you run (or manage) Barracuda ESG appliances, patch now and assess for compromise: attackers can also erase the mail logs. Corroborated across dzined, NLcyber, Mallory and Volturion advisories."
+      },
+      {
+        "title": "Critical Node.js JSON.parse use-after-free (CVE-2026-143945) — upgrade to 26.15.1",
+        "source": "Node.js blog",
+        "loc": "Node.js",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "score": 7,
+        "badge": "worth",
+        "summary": "A V8 use-after-free reachable through JSON.parse() lets malformed input corrupt process memory — unauthenticated attackers can crash Node.js 26 apps and, in a reproduced exploit, run code on the server. CVSS 9.8. All 26.x releases before 26.15.1 are affected (Node 22/24 are not); upgrading is the only supported fix, and catching the thrown error does not help. If you run Node services, this is a today's-queue patch."
+      },
+      {
+        "title": "Exchange OWA zero-day CVE-2026-145693 still unpatched — mitigation is the only protection",
+        "source": "SecurityWeek",
+        "loc": "SecurityWeek",
+        "url": "https://www.splashtop.com/blog/patch-tuesday-december-2026",
+        "score": 7,
+        "badge": "worth",
+        "summary": "December's record Patch Tuesday (1,329 flaws, 105 critical) left the exploited Exchange Server SE OWA spoofing/XSS zero-day unfixed: the December Exchange SE update KB5133455 does not resolve it. Until Microsoft ships a fix, verify the Emergency Mitigation Service applied CSP mitigation on internet-connected servers and run the EOMT tool manually on offline ones — any unmitigated Exchange SE server is still exposed. The other exploited zero-day (Azure APIM CVE-2026-139934, CVSS 9.8) was fixed server-side, but stolen APIM/Key Vault credentials stay valid until you rotate them. Corroborated across Splashtop, Aviatrix, Stingrai and HelpdeskGeek."
+      },
+      {
+        "title": "Hacker sentenced for Russian-backed attacks on the US energy sector",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "A sentencing in the long-running case over Russian-backed intrusions into US energy-sector control systems — a reminder that OT/ICS remains a persistent, state-adjacent attack surface even as the holiday news cycle moves on."
+      },
+      {
+        "title": "Cloudflare starts blocking browsers that try too hard to avoid fingerprinting",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50975635",
+        "score": 5,
+        "badge": "skim",
+        "summary": "488-point HN thread: Cloudflare is blocking users of niche/privacy browsers (Falkon, Pale Moon, SeaMonkey et al.) whose aggressive anti-fingerprinting makes them look bot-like to its bot detection — a six-week-old complaint now spiking. The privacy-vs-bot-detection arms race keeps tightening; relevant if you self-host behind Cloudflare."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google Research unveils Model Specializer for agentic LLM fine-tuning",
+        "source": "MarkTechPost",
+        "loc": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Google Research's new Model Specializer targets fine-tuning LLMs specifically for agentic use — specialising behaviour for tool use and multi-step workflows rather than general chat. Worth a skim if you're architecting agent pipelines; the framing (specialise instead of giant general models) is the interesting bit."
+      },
+      {
+        "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+        "source": "Financial Times",
+        "loc": "Financial Times",
+        "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+        "score": 6,
+        "badge": "skim",
+        "summary": "FT: lenders are tightening terms on OpenAI as the scale of its infrastructure commitments and doubts about the path to profitability grow. If the debt market starts pricing OpenAI risk, it ripples through the whole AI buildout — pricing, GPU deals, and the cloud partnerships everyone is scrambling into (see the Google Cloud distribution story above)."
+      },
+      {
+        "title": "Best AI agent frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+        "source": "MarkTechPost",
+        "loc": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Year-end comparison of the mainstream agent-framework field — LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra — with tradeoffs around orchestration, state and production readiness. Useful as a 2027 planning reference if you're picking a stack for agent work."
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "TechCrunch examines whether Anthropic's publication and access restrictions are genuine safety practice or competitive strategy — building on the Fable/Mythos access-suspension episode and its 30-day data-retention stance. Good context for why frontier-model access now looks more like regulated utility than open API."
+      },
+      {
+        "title": "OpenAI claims to have solved another Millennium Prize problem",
+        "source": "The Verge",
+        "loc": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "score": 5,
+        "badge": "skim",
+        "summary": "OpenAI says it solved another of the Millennium Prize problems (the Birch and Swinnerton-Dyer rank conjecture also trending on HN at 357 points). The 'AI as mathematician' streak continues — skim for the method, not the headline."
+      },
+      {
+        "title": "Wired lets OpenAI's Skydive agent loose on an iPhone",
+        "source": "Wired",
+        "loc": "Wired",
+        "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Hands-on with OpenAI's 'Skydive' agent running wild on an iPhone — the writer could barely keep up with what it did. A datapoint in how fast agentic mobile UX is outrunning human review habits."
+      }
+    ],
+    "it": [
+      {
+        "title": "geohot: 'It's already too late' — the 537-point AI inevitability essay",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+        "score": 6,
+        "badge": "skim",
+        "summary": "geohot's essay arguing the AI outcome is already locked in regardless of what guardrails get built — 537 points and 498 comments of disagreement. Whatever you think of the take, it crystallises the year-end mood (The Verge's 'AI got better and the backlash got worse' podcast covers the same shift from the other side)."
+      },
+      {
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Colin Haltom's 454-point essay on TypeScript's Content Mapper API and why it changes what's possible in the type system. Skim if you live in TS; it's the kind of language feature that quietly reshapes tooling a year later."
+      }
+    ],
+    "au": [
+      {
+        "title": "Australia's breach wave enters week three: AMP Bank, Bonds and Beacon Lighting confirm hits; Woolworths fallout still rolling",
+        "source": "Nine.com.au",
+        "loc": "Nine.com.au",
+        "url": "https://www.nine.com.au/australia-news/live-updates-woolworths-cyberattacks-cyber-crisis-continues-20261218-p61ng3.html",
+        "score": 8,
+        "badge": "worth",
+        "summary": "The Australian cyber-incident wave keeps widening: AMP Bank (thousands of mortgage customers exposed), Bonds and Beacon Lighting have now confirmed breaches on top of Woolworths (14M records, online shopping still disrupted, ~A$180M six-day cost reported), Australia Post, NAB (DDoS), Monash IVF and Estia Health. Cabinet's national security committee has held crisis talks and commentators are calling it a 'new era' of sustained, AI-fuelled pressure on Australian enterprise. If you watch Australian ICT, this is the standing story of the fortnight — and a template for what an AI-accelerated breach wave does to a whole economy at once."
+      }
+    ],
+    "videos": [
+      {
+        "title": "Open-Weight vs. Open-Source AI: What's the Difference?",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=tIbaq35JIe8",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "SKIM — the open-weight vs open-source vs open-API distinction (cake analogy) plus a solid 'open doesn't mean secure' security framing; skip the first two minutes.",
+        "summary": "Clear explainer of the three meanings of 'open' in AI: open API (black box), open weights (translucent box — parameters downloadable, training data/recipe not), and true open source (OSI definition: weights + code + training-data info + freedoms). The cybersecurity angle is the useful part for you: running an open-weight model in your own infrastructure gives control over data and updates, but access ≠ transparency ≠ security — you still have to evaluate, monitor and govern it. 12 minutes, well-paced."
+      }
+    ]
+  },
+  "also": [
+    {"title": "Timothée Chalamet closes SNL with a plea for AI guardrails", "source": "TechCrunch", "loc": "TechCrunch", "score": 3, "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"},
+    {"title": "FAA whistleblower says AI rollout is leaving air traffic controllers confused and frustrated", "source": "TechCrunch", "loc": "TechCrunch", "score": 3, "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"},
+    {"title": "Go vs. Rust: PlanetScale programmer helps you pick your poison", "source": "The Register", "loc": "The Register", "score": 3, "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840"},
+    {"title": "Don't pay Claude API rates — Lukass Schwab", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=50971112"},
+    {"title": "Block Anthropic traffic from your websites (robotic)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=50976255"},
+    {"title": "SSHush — a policy-aware SSH agent", "source": "Hacker News", "loc": "Hacker News", "score": 3, "url": "https://news.ycombinator.com/item?id=50970919"},
+    {"title": "Luxir: open-source full-text, vector and faceted search with analytics", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=50979538"},
+    {"title": "Beyond Meat ousts CEO and cuts 7% of workforce", "source": "FoodDive", "loc": "FoodDive", "score": 2, "url": "https://news.ycombinator.com/item?id=50980176"},
+    {"title": "4 warning signs a Play Store app could threaten your security", "source": "Engadget", "loc": "Engadget", "score": 3, "url": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/"},
+    {"title": "These Ring devices will stop getting security updates after 2027", "source": "Engadget", "loc": "Engadget", "score": 2, "url": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/"},
+    {"title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game", "source": "Hacker News", "loc": "Hacker News", "score": 3, "url": "https://news.ycombinator.com/item?id=50979301"},
+    {"title": "The year AI got better, and the backlash got worse (podcast)", "source": "The Verge", "loc": "The Verge", "score": 3, "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"},
+    {"title": "CockroachDB, 40C3 schedule, 'Claudnt' chatbot, forever chemicals in milk, rabbit-hole browser", "source": "various", "loc": "Hacker News", "score": 2, "url": "https://news.ycombinator.com/"}
+  ]
+}
