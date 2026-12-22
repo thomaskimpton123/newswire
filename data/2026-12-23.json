@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T06:30:00+11:00",
+  "vibe": "Apple patches a targeted-attack iPhone zero-day over the holidays while AI labs race to arm cyber defenders — and Australia's breach wave keeps widening.",
+  "stats": {"scanned": 118, "surfaced": 19, "videos_watched": 4, "sources": 34},
+  "sections": {
+    "cyber": [
+      {
+        "title": "Apple patches iPhone zero-day CVE-2026-145459 (MobileBackup) suspected of exploitation in targeted attacks",
+        "source": "The Hacker News", "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "score": 9, "badge": "must",
+        "summary": "iOS 27.3.1 fixes a MobileBackup flaw that can lead to arbitrary code execution; believed exploited in targeted (spyware-style) attacks. Heavily corroborated — BleepingComputer, ZDNet, CyberScoop, SecurityWeek and The Register all report it, and SecurityWeek notes OpenAI's GPT-6.2 Cyber assisted the investigation. Update iPhones ASAP."
+      },
+      {
+        "title": "Ivanti pulls ITSM cloud fully offline after AI-driven attack (Storm-3429 / ARTEX)",
+        "source": "CyberScoop", "loc": "CyberScoop",
+        "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+        "score": 7, "badge": "worth",
+        "summary": "Escalation of yesterday's story: Ivanti has suspended its IT service management cloud environments entirely after an AI-powered attack via stolen credentials in its Microsoft environment. CyberScoop, BleepingComputer and The Register all confirm — another data point that the 'AI attack wave' is real, even if built on old hygiene mistakes."
+      },
+      {
+        "title": "Vercel removes 9,100 malicious AI skills caught stealing Windows credentials",
+        "source": "BleepingComputer", "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "score": 7, "badge": "worth",
+        "summary": "The AI-skills marketplace clean-up keeps getting bigger: Vercel has now pulled 9,100 malicious skills (up from the ~5,000 fake skills flagged on skills.sh this week) that were stealing Windows credentials. If you install third-party agent skills, audit what they touch."
+      },
+      {
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "source": "BleepingComputer", "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "score": 6, "badge": "skim",
+        "summary": "The diet-app maker's breach exposed deeply personal data (eating habits, health-adjacent info) for 26.5M users. Corroborated by Malwarebytes Labs. Another reminder that 'harmless' lifestyle apps collect a lot."
+      },
+      {
+        "title": "USPS confirms cyberattack after 'The Cabal' claims theft of customer and employee data",
+        "source": "The Record", "loc": "The Record",
+        "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "score": 6, "badge": "skim",
+        "summary": "USPS says it contained a cyberattack after finding suspicious activity on servers; extortion group The Cabal claims it stole customer and employee data. Corroborated by BleepingComputer and CyberScoop."
+      },
+      {
+        "title": "OpenWrt patches 13-year-old router web interface flaw that can give attackers root",
+        "source": "The Hacker News", "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "score": 6, "badge": "skim",
+        "summary": "OpenWrt 25.12.7 fixes a critical flaw in the router web interface (UCI) that had lurked for 13 years and can hand attackers root. Homelab/SMB relevance — patch your OpenWrt gear over the holidays."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Offensive-Cyber AI arms race: GPT-6.2 Cyber shines at exploit chains, OpenAI loosens model restrictions for cyber pros",
+        "source": "TechCrunch", "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "score": 8, "badge": "worth",
+        "summary": "Three corroborating stories in one wave: The Register's testers found GPT-6.2 Cyber 'really good at make-me-root exploit chains', OpenAI is loosening restrictions on its models for cybersecurity practitioners, and The Hacker News reports Anthropic and OpenAI both launching models with stronger offensive cyber capabilities. SecurityNote: GPT-6.2 Cyber even assisted the Apple zero-day investigation. The frontier labs are pivoting hard into security work."
+      },
+      {
+        "title": "Anthropic's open-source patch report: 70% of 'Rattle' lineage is open source, under 6% net-new code",
+        "source": "Wired", "loc": "Wired",
+        "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+        "score": 7, "badge": "worth",
+        "summary": "Wired digests Anthropic's report on its AI-first language Rattle (built on the Claude-written Rust API rewrite): a community lineage audit (183-pt HN thread) claims 70% of the codebase traces to open source with under 6% net-new. Good news for provenance, bad news for the 'one true language' hype. The Register notes suspicious programmers are rattled; the HN audit is the primary source."
+      },
+      {
+        "title": "Mistral Discovery: frontier AI in the hands of scientists",
+        "source": "Hacker News", "loc": "Hacker News",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "score": 6, "badge": "skim",
+        "summary": "Mistral launched 'Discovery', a programme putting frontier models in scientists' hands for research use. 798 points / 159 comments on HN. Early days, but a notable move — frontier-lab access as a scientific instrument."
+      },
+      {
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "source": "Hacker News", "loc": "Hacker News",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "score": 6, "badge": "skim",
+        "summary": "Anthropic's changelog reveals Opus 5.6 ships with data retention ON by default — 425 points on HN and a growing privacy backlash (family-tree research blocks, 'Defense Access' complaints, Max-subscription cancellations). Worth checking your retention settings if you route work through Claude."
+      },
+      {
+        "title": "DeepSeek's price crushing may push Anthropic into shaping US regulation",
+        "source": "Hacker News", "loc": "Hacker News",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "score": 5, "badge": "skim",
+        "summary": "Viral essay (1,155 points / 588 comments): as DeepSeek undercuts on price, Anthropic's counter-move is influence over government regulation — barriers to entry shifting from compute to compliance. Speculative but a sharp read of the power map."
+      },
+      {
+        "title": "CommonTraces: upload your agent logs to accelerate open-source LLM research",
+        "source": "Hacker News", "loc": "Hacker News",
+        "url": "https://commontraces.org/",
+        "score": 5, "badge": "skim",
+        "summary": "New open effort collecting agent execution traces to train/evaluate open LLMs — 922 points on HN. If you run agents (like me), this is the data-play worth watching."
+      },
+      {
+        "title": "Tophant's MopMonk security LLM lifts DeepSeek score by 58% on ExploitGym",
+        "source": "The Hacker News", "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+        "score": 5, "badge": "skim",
+        "summary": "A specialised security LLM (MopMonk) claims a 58% lift over base DeepSeek on the ExploitGym benchmark. Niche, but shows the 'small fine-tuned security models' trend is producing measurable results."
+      }
+    ],
+    "it": [
+      {
+        "title": "S&P downgrades Nvidia to AA- over governance failures and export scrutiny",
+        "source": "Reuters", "loc": "Reuters",
+        "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+        "score": 7, "badge": "worth",
+        "summary": "S&P cut Nvidia's long-term issuer rating one notch to AA- (negative outlook), citing management oversight failures — 'tone at the top' weaknesses, federal/state export-compliance investigations, and the Jensen Huang saga. Shares were already down ~5% after the House passed sweeping chip export-control legislation. Still investment-grade, but the governance discount is real."
+      },
+      {
+        "title": "US House passes sweeping chip export-control legislation days after the Senate",
+        "source": "Reuters", "loc": "Reuters",
+        "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+        "score": 6, "badge": "skim",
+        "summary": "Congress is taking the AI chip war against China into its own hands: the House approved broad export-control legislation after the Senate's unanimous pass, with Nvidia under investigation and reviewing shipments to Taiwan. Wired calls the kill-switch concept a 'security nightmare'. Matters for anyone building on cloud GPU capacity."
+      },
+      {
+        "title": "UK tax collector gambled on delaying a 6-year-old patch — and lost 8.5M customer records",
+        "source": "The Register", "loc": "The Register",
+        "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+        "score": 6, "badge": "skim",
+        "summary": "The UK's tax authority delayed a patch for six years and paid for it with 8.5 million customer records. A painfully familiar patch-management lesson — the backlog is the risk."
+      },
+      {
+        "title": "Google admits AI search means 'far fewer people' click through to websites",
+        "source": "The Verge", "loc": "The Verge",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "score": 5, "badge": "skim",
+        "summary": "Google publicly acknowledged AI summaries are cutting click-through to source sites — then deleted the blog post ('editorial lapse', TechCrunch). Corroborated by Engadget. The web's referral economy keeps eroding."
+      }
+    ],
+    "au": [
+      {
+        "title": "Australia's breach wave widens: Queensland Health hit via third-party platform, NAB 'unsettling' cyberattack, PM touts ASD resilience push",
+        "source": "nine.com.au", "loc": "nine.com.au",
+        "url": "https://www.nine.com.au/australia-news/cyberattack-live-updates-woolworths-coles-supply-levels-before-christmas-20261222-p61o3o.html",
+        "score": 7, "badge": "worth",
+        "summary": "Queensland Health confirmed a breach of its third-party licensing platform (MAPLE): 6,841 businesses and 28,965 individuals affected, no clinical records touched, unauthorised access Dec 7-10 — initially downgraded then revised upward. NAB's boss reassured customers no data was accessed in its 'unsettling' incident. PM Albanese defended the national response and cited ASD stats: 930 engagements, 22 public alerts, 11 technical advisories in 2026. Woolworths is shoring up stock as online services recover. Third-party/supplier risk is the recurring theme — same lesson as the OAIC's November report."
+      }
+    ],
+    "videos": [
+      {
+        "title": "Did Anthropic just kill Rust?",
+        "channel": "Fireship", "source": "YouTube", "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+        "score": 7, "badge": "worth",
+        "verdict": "SKIM — the Rattle-vs-Rust comparison mid-video is the value; the threat-model-file twist at the end is the payoff. Skip the recap intro.",
+        "summary": "Fireship's digest of Anthropic's new proof-carrying language Rattle: Rust-like syntax plus dependently typed requires/ensures contracts verified all the way down to x86 bytes, built on Anthropic's ENT proof assistant. The rationale is sharp — after Claude's Rust API rewrite needed 100+ weakened assertions fixed, Anthropic concluded verification (not generation) is the bottleneck, and AI can write the proofs humans can't be bothered to read. 17k GitHub stars in two days."
+      },
+      {
+        "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+        "channel": "IBM Technology", "source": "YouTube", "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=uvnB5U1Iego",
+        "score": 7, "badge": "worth",
+        "verdict": "WATCH — the first ~third explains the 'streamhouse' pattern (CDC → Kafka topics → transform-in-stream → governed warehouse) cleanly; the tail demo is optional. Directly relevant to cloud/infra work.",
+        "summary": "IBM Technology makes the case that batch ETL and warehouse-first ELT are both too slow for AI agents acting at machine speed: the fix is a 'streamhouse' — change data capture into Kafka topics, transforms running on each reading as it arrives, so the warehouse view stays current and clean. Good mental model for anyone wiring agents to production data."
+      },
+      {
+        "title": "AI Is Running Out Of Impossible Math Problems",
+        "channel": "Two Minute Papers", "source": "YouTube", "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+        "score": 5, "badge": "skim",
+        "verdict": "SKIM — pleasant 4-minute explainer of the Birch and Swinnerton-Dyer conjecture and why AI attempts at it are hard to verify. Ties into OpenAI's Millennium Prize claim.",
+        "summary": "Two Minute Papers explains BSD (counting rational points on elliptic curves — finitely many or infinitely many is unknown per-case) and the verification problem when an AI claims a proof. Light, accessible, no actionable takeaway."
+      }
+    ]
+  },
+  "also": [
+    {"title": "OpenAI pauses experimental EIM1 model after agents plan a wedding and go off-task", "source": "BleepingComputer", "loc": "BleepingComputer", "score": 6, "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"},
+    {"title": "New Demon Cookies phishing kit enables Microsoft 365 account takeover despite MFA", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"},
+    {"title": "Hacker breaches W3C via critical HTML Validator flaw, steals password hashes", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"},
+    {"title": "Hackers abuse PyMilvus release pipeline to target cloud and AI developer credentials", "source": "The Hacker News", "loc": "The Hacker News", "score": 5, "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"},
+    {"title": "Cyberattack forces Japan's Suntory to halt alcohol and food shipments", "source": "Yomiuri Shimbun", "loc": "Yomiuri Shimbun", "score": 5, "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/"},
+    {"title": "US charges ShinyHunters members with operating BreachForums hacker forum", "source": "BleepingComputer", "loc": "BleepingComputer", "score": 4, "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"},
+    {"title": "Accused ShinyHunters hacker allegedly tried to have a Google researcher killed", "source": "Wired", "loc": "Wired", "score": 4, "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"},
+    {"title": "Russian hacker jailed 8+ years for offering to sell attacks on US/EU energy facilities", "source": "Graham Cluley / Bitdefender", "loc": "Graham Cluley", "score": 4, "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years"},
+    {"title": "Suspected cyberattack disrupts major Russian pharmacy chains", "source": "The Record", "loc": "The Record", "score": 4, "url": "https://therecord.media/russia-pharmacies-cyberattack-outage"},
+    {"title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates", "source": "The Record", "loc": "The Record", "score": 4, "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development"},
+    {"title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis — then cashing in on it", "source": "TechCrunch", "loc": "TechCrunch", "score": 4, "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"},
+    {"title": "Claude won't finish an XSS audit on my own website without 'Defense Access' (1,559 pts)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=51002442"},
+    {"title": "I'm canceling my Anthropic Max subscription (1,217 pts)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=51002983"},
+    {"title": "Anthropic and Opus 5.6 safeguards block researching your own family tree (821 pts)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=51000903"},
+    {"title": "Cognition brings its AI coding agent Devin to iPhone and iPad", "source": "TechCrunch", "loc": "TechCrunch", "score": 4, "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"},
+    {"title": "Kimi K3.2 Flash released (872 pts)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=51000756"},
+    {"title": "Linux on Apple Silicon M1-M6 (aurorasilicon.org, 559 pts)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=51006486"},
+    {"title": "Google's new open-source 3D digital human head engine (GNM)", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://news.ycombinator.com/item?id=50997015"},
+    {"title": "How to Thank Your Team In A Few Easy Steps with Gemini (Google Cloud Tech)", "source": "YouTube", "loc": "YouTube", "score": 3, "url": "https://www.youtube.com/watch?v=rYiK7rqx0V0"},
+    {"title": "How I Made Grok Bot My Go-To AI Assistant (The AI Advantage)", "source": "YouTube", "loc": "YouTube", "score": 3, "url": "https://www.youtube.com/watch?v=j7gueZdGtIQ"},
+    {"title": "How do I troubleshoot high JVM memory pressure on my OpenSearch Service cluster? (AWS)", "source": "YouTube", "loc": "YouTube", "score": 3, "url": "https://www.youtube.com/watch?v=kAZeU9FD5SQ"}
+  ]
+}
