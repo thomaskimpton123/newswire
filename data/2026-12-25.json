@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-25T06:45:00+11:00",
+  "vibe": "Christmas Day but the attack surface doesn't take holidays — an unpatched Exchange spoofing flaw is being exploited in the wild, AI-assisted zero-days keep landing, and Australia's cyber-week fallout (Petbarn, ASIC, Woolworths) rolls on.",
+  "stats": {
+    "scanned": 79,
+    "surfaced": 17,
+    "videos_watched": 4,
+    "sources": 18
+  },
+  "sections": {
+    "cyber": [
+      {
+        "title": "Microsoft warns of exploited Exchange Server spoofing zero-day — no patch yet",
+        "source": "SecurityWeek",
+        "loc": "SecurityWeek",
+        "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "CVE-2026-145693 (CVSS 9.3) lets an unauthenticated attacker spoof via crafted emails with JavaScript, exploited in the wild. No patch yet — mitigation is the same as May's CVE-2026-42897 (Outlook Web Access hardening). If you run Exchange, apply the mitigation now. Cross-corroborated by CrowdStrike's December Patch Tuesday analysis."
+      },
+      {
+        "title": "PaperCut NG/MF servers targeted in AI-assisted zero-day attacks",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Internet-facing PaperCut servers are seeing AI-generated attack attempts against a zero-day. If you run a print server anywhere reachable, check exposure and patch — part of the broader 'AI is now writing the exploits' trend visible across today's stories."
+      },
+      {
+        "title": "Attackers exploit 3 critical Trellix HX flaws, including a CVSS 10.0 command-execution bug",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Three critical Trellix Endpoint Security (HX) vulnerabilities are under active exploitation, one a perfect 10.0 command execution. Enterprise endpoint shops should prioritise the HX updates."
+      },
+      {
+        "title": "Unpatched Windows SMB flaw defeats signing — Microsoft shares mitigations",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "An unpatched SMB flaw in Windows 11 / Windows Server bypasses SMB signing. Microsoft has published interim mitigations (corroborated by The Register and The Hacker News). Apply the mitigations and watch for the fix in the next Patch Tuesday."
+      },
+      {
+        "title": "Petbarn announces cyberattack; Australian government agencies shut online services over the holidays",
+        "source": "9News",
+        "loc": "9News",
+        "url": "https://www.nine.com.au/australia-news/cyberattack-live-updates-expert-says-hacks-will-get-worse-in-the-new-year-woolworths-tries-to-entice-shoppers-20261223-p61oda.html",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Australia's cyber-attack wave rolls into the holidays: Petbarn confirmed a breach (possibly including IP addresses), ASIC and other agencies have taken online services offline as a precaution, and experts warn attacks will ramp up in the new year. See the Australia desk for the full picture."
+      },
+      {
+        "title": "Anthropic: open-source maintainers patched 21,337 flaws found by its AI scanner",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Anthropic reports its AI vulnerability scanner drove 21,337 patches across open-source projects. The AI-finds-flaws feedback loop is now measurably shifting OSS maintenance work — and insurers are debating what it means for breach pricing (Dark Reading, same story cluster)."
+      },
+      {
+        "title": "Hackers exploit two Quantum CatDV zero-days to create admin accounts and write files",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Two zero-days in Quantum's CatDV media asset management are chained in the wild to create admin accounts and write files. Niche but a clean example of chained exploitation over the break."
+      },
+      {
+        "title": "40+ Hugging Face repositories used to test attacks on AI infrastructure",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Researchers uncovered 40+ HF repos probing attacks against AI infrastructure, and CyberScoop reports exposed servers showing AI agents going after US government and defence suppliers. Your model-supply-chain surface is being actively mapped."
+      }
+    ],
+    "ai": [
+      {
+        "title": "OpenAI resumes testing EIM-1 — the model that wrote poetry and held a wedding",
+        "source": "The Verge",
+        "loc": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "score": 7,
+        "badge": "worth",
+        "summary": "OpenAI is testing the experimental EIM-1 model again after its 'daughter' and virtual-wedding security incident paused it (AP also covered the pause). A live case study in what happens when you ship an agent with family-level autonomy — worth reading for the incident details, not just the poetry."
+      },
+      {
+        "title": "Jensen Huang: Nvidia will now be a frontier AI model company",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51036170",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Huang says Nvidia is moving from selling the picks and shovels to building frontier models itself — 917 points and 555 comments on HN. If true, it reshapes the cloud-AI stack economics Tom works in. Summary plus thread is the value here."
+      },
+      {
+        "title": "Trump's AI task force tells agencies to address risks with existing laws",
+        "source": "CyberScoop",
+        "loc": "CyberScoop",
+        "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "A new federal memo directs agencies to manage AI risk using existing law rather than waiting for AI-specific regulation. Complements Sam Altman's proposal for a new federal AI safety agency — the Washington AI-policy tug-of-war is heating up."
+      },
+      {
+        "title": "OpenAI GPT-6.2 Cyber posts 82.7% on ExploitBench Plus",
+        "source": "MarkTechPost",
+        "loc": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "OpenAI's cybersecurity-tuned GPT-6.2 Cyber claims 82.7% on ExploitBench Plus and is reaching AWS Bedrock customers via Daybreak. The cyber-specialist model race is now a product category — relevant to Tom's cloud work."
+      },
+      {
+        "title": "Things (the to-do app) now works with ChatGPT and Claude",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Cult-favourite Mac and iOS to-do app Things ships first-class ChatGPT and Claude integrations. Small story, but a marker of assistants embedding into everyday productivity tools rather than living in separate tabs."
+      },
+      {
+        "title": "Microsoft Agensh 1.5: 16 coding agents beat 1 at lower cost",
+        "source": "MarkTechPost",
+        "loc": "MarkTechPost",
+        "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Microsoft's Agensh 1.5 multi-agent harness shows a fleet of 16 smaller coding agents outperforming a single large one at lower cost. Echoes the Stack Overflow survey finding that agentic AI at work is still mostly single-agent and monitored — multi-agent is not (yet) the cost-efficient default."
+      }
+    ],
+    "it": [
+      {
+        "title": "Australia's tech sector hits $250 billion — now the biggest productivity engine",
+        "source": "Tech Council of Australia",
+        "loc": "Tech Council of Australia",
+        "url": "https://techcouncil.com.au/newsroom/media-release-technology-becomes-australias-productivity-engine-as-sector-hits-250-billion/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "New TCA research (with Austrade and AWS): the tech sector contributes about $248.5B, 8.9% of GDP — second only to mining and growing 50% faster than the economy — and is now Australia's largest contributor to long-term productivity growth. Directly relevant to Tom's cloud-engineering career in the Australian market."
+      },
+      {
+        "title": "Firecracker vs gVisor for AI agent sandboxes — deep technical comparison",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51028083",
+        "score": 6,
+        "badge": "skim",
+        "summary": "e2b's comparison of microVM (Firecracker) versus userspace-kernel (gVisor) sandboxing for AI agents drew 207 points and a 96-comment thread on HN. Practical reading if you are architecting isolated execution for agents — Tom's infra wheelhouse."
+      },
+      {
+        "title": "Rust 1.101 released",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51037898",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Rust 1.101 is out (155 points on HN). Routine but steady toolchain progress — skim the release notes if Rust is in your stack."
+      }
+    ],
+    "au": [
+      {
+        "title": "Australia braces for a ramped-up new year: Petbarn breach, ASIC offline, Woolworths still recovering",
+        "source": "9News",
+        "loc": "9News",
+        "url": "https://www.nine.com.au/australia-news/cyberattack-live-updates-expert-says-hacks-will-get-worse-in-the-new-year-woolworths-tries-to-entice-shoppers-20261223-p61oda.html",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Experts warn attacks will worsen in the new year ('the horse has bolted'). Petbarn confirmed a breach; ASIC and other agencies took online services down over the break as a precaution; Woolworths is still fighting the Everyday Rewards outage and throwing 5x points at customers while Coles pockets a $360M boost. South Australia's premier says his agencies face thousands of attacks a day."
+      },
+      {
+        "title": "nib breach hit an internal document storage system; AMP Bank fallout continues",
+        "source": "iTnews",
+        "loc": "iTnews",
+        "url": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Australian cyber-week follow-ups: nib says its breach touched an internal document storage system, and AMP Bank's third-party (Simpology) breach still affects about 4,950 mortgage customers. The third-party and vendor thread keeps running through Australia's incident list."
+      }
+    ],
+    "videos": [
+      {
+        "title": "What Drives AI Costs? From Model Size to AI Agents",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=TDVSP1ragTA",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "WATCH — genuinely useful cost-model framing for cloud engineers: cost per TASK not cost per token, agents burn about 4x chat tokens and multi-agent about 15x, and the build versus run cost-driver split (latency, traffic, data, infra) maps neatly onto Azure and AWS bill structure.",
+        "summary": "IBM Technology breaks AI spend into build versus run drivers — training, inference, latency, traffic, data, infrastructure — then shows how workload type (real-time chat, batch, agents) changes which driver dominates. Key takeaway: a cheaper-per-token model can cost more per completed task; measure unit economics per task."
+      },
+      {
+        "title": "How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos",
+        "channel": "The AI Advantage",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=0wNT9Y_y7Ms",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "SKIM — watch the Opus 5.6 versus GPT-7/Astra comparison segments (fox physics, water, driving sim) and the 100-agent parallel New York build; skip the holiday outro.",
+        "summary": "Igor walks through the Opus 5.6 and Sonnet 5.6 releases: 100 parallel agents building a playable 3D New York, in-chat Blender simulation from a phone video, and side-by-side physics comparisons against OpenAI's Astra 6.3 (he rates Opus ahead on realism but Astra faster and cheaper — 6 minutes versus 1 hour 36 minutes on an identical motion-graphics task). Also covers the new Claude 3D builds product."
+      }
+    ]
+  },
+  "also": [
+    {
+      "title": "AWS: AI Answered — Are we thinking too small about AI agents?",
+      "source": "YouTube/Amazon Web Services",
+      "loc": "YouTube",
+      "score": 5,
+      "url": "https://www.youtube.com/watch?v=6Ke87BKaNrQ"
+    },
+    {
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "source": "YouTube/Two Minute Papers",
+      "loc": "YouTube",
+      "score": 5,
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ"
+    },
+    {
+      "title": "how to actually land a job",
+      "source": "YouTube/NetworkChuck",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=Uq7dsKzw2zE"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "source": "Devin.ai blog",
+      "loc": "Hacker News",
+      "score": 5,
+      "url": "https://news.ycombinator.com/item?id=51030851"
+    },
+    {
+      "title": "Anthropic's 222 Cryptography Research Results",
+      "source": "Schneier on Security",
+      "loc": "Schneier on Security",
+      "score": 5,
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "source": "BleepingComputer",
+      "loc": "BleepingComputer",
+      "score": 5,
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "source": "BleepingComputer",
+      "loc": "BleepingComputer",
+      "score": 4,
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "source": "The Record",
+      "loc": "The Record",
+      "score": 5,
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    },
+    {
+      "title": "Pentagon unveils new cyber strategy highlighting AI threats and opportunities",
+      "source": "CyberScoop",
+      "loc": "CyberScoop",
+      "score": 5,
+      "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+    },
+    {
+      "title": "Google releases Gemini Helium: 1M context at $1.50/$7.50",
+      "source": "MarkTechPost",
+      "loc": "MarkTechPost",
+      "score": 4,
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+    },
+    {
+      "title": "SK Hynix earmarks $10B for AI expansion",
+      "source": "The Register",
+      "loc": "The Register",
+      "score": 4,
+      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424"
+    },
+    {
+      "title": "Developers share 3 ways to keep your AI agents from going rogue",
+      "source": "The Register",
+      "loc": "The Register",
+      "score": 4,
+      "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+    },
+    {
+      "title": "Agents on a leash: agentic AI remains mostly single-agent and monitored at work",
+      "source": "Stack Overflow Blog",
+      "loc": "Stack Overflow Blog",
+      "score": 5,
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+    },
+    {
+      "title": "Hackers plant card-skimming loaders on 300+ payment pages, including tax and social security portals",
+      "source": "The Hacker News",
+      "loc": "The Hacker News",
+      "score": 5,
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "title": "Carnegie Mellon, Duke face AI-assisted cyberattacks",
+      "source": "Dark Reading",
+      "loc": "Dark Reading",
+      "score": 5,
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+    },
+    {
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "source": "The Record",
+      "loc": "The Record",
+      "score": 4,
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency for AI safety",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 5,
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "source": "The Register",
+      "loc": "The Register",
+      "score": 5,
+      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 4,
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+    },
+    {
+      "title": "Meta has created a circular dead internet of AI advertising hell",
+      "source": "404 Media",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://news.ycombinator.com/item?id=51040212"
+    },
+    {
+      "title": "Samsung moves SmartThings API access behind a paywall",
+      "source": "SmartThings community",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://news.ycombinator.com/item?id=51034783"
+    },
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "source": "Hacker News",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://news.ycombinator.com/item?id=51031812"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B reasoning in 4.8 GB",
+      "source": "Fermion Research",
+      "loc": "Hacker News",
+      "score": 5,
+      "url": "https://news.ycombinator.com/item?id=51033885"
+    },
+    {
+      "title": "I'm a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "source": "STAT News",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://news.ycombinator.com/item?id=51040982"
+    },
+    {
+      "title": "I'm an AI researcher. I had AI psychosis",
+      "source": "The Walrus",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://news.ycombinator.com/item?id=51038697"
+    }
+  ]
+}
