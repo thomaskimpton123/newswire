@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T06:35:00+11:00",
+  "vibe": "The post-quantum scramble goes mainstream — NSA, OpenAI, Anthropic and Google all pile into the encryption migration while a festive telecom breach wave hits.",
+  "stats": {
+    "scanned": 48,
+    "surfaced": 21,
+    "videos_watched": 1,
+    "sources": 16
+  },
+  "sections": {
+    "cyber": [
+      {
+        "title": "Vodafone breach exposes UK customer banking details; 25,000 affected in festive attack wave",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Vodafone confirmed a Dec 22 breach affecting fewer than 25,000 UK customers — email addresses, partial payment card details, bank account numbers and sort codes exposed. Systems taken offline immediately, customers notified directly. Follows Eurostar's hack and the ICO's warning that Britain is hit by 100+ cyber-attacks a week."
+      },
+      {
+        "title": "USPS confirms cyberattack after 'The Cabal' extortion group claims data theft",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "USPS confirmed a security incident after ransomware/extortion group The Cabal listed it on its extortion site, claiming customer records and addresses. USPS says systems remain operational and the incident is contained. New active extortion group to watch."
+      },
+      {
+        "title": "Apple patches iOS zero-day CVE-2026-145459 used in 'extremely sophisticated' spyware attack",
+        "source": "SecurityWeek",
+        "loc": "SecurityWeek",
+        "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Apple shipped iOS/iPadOS 27.3.1 to patch CVE-2026-145459, a MobileBackup flaw exploited in a highly targeted mercenary-spyware attack via a maliciously crafted SQLite database. Notably, OpenAI's GPT-6.2 Cyber model assisted the investigation — AI-assisted forensics becoming a real thing."
+      },
+      {
+        "title": "Rogers hit by second customer data breach of 2026 — internal system exposed names, addresses, account numbers",
+        "source": "The Next Web",
+        "loc": "The Next Web",
+        "url": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Rogers warns some internet and TV customers (Ontario, New Brunswick, Newfoundland) that an intruder reached an internal customer-service system Dec 20. Names, addresses, emails, phones and account numbers possibly exposed; no passwords or financial data. Second Rogers breach this year; Canada's privacy commissioner already investigating rival Bell."
+      },
+      {
+        "title": "New collision attacks on SHA-512 push the classic hash toward its limits",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "score": 6,
+        "badge": "skim",
+        "summary": "A new IACR paper proposes improved collision attacks on round-reduced SHA-512 — 423 points on HN and heavily discussed. Full 80-round SHA-512 remains safe for now, but it's more evidence the SHA-2 family is under sustained cryptanalytic pressure just as AI-assisted analysis accelerates."
+      },
+      {
+        "title": "NemesIIS ASP.NET flaw (CVE-2026-142748) still being exploited at scale — patch now if you run IIS",
+        "source": "CybersecBrief",
+        "loc": "CybersecBrief",
+        "url": "https://www.cybersecbrief.com/insight/weekly-roundup/weekly-roundup-2026-12-14",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Recap worth acting on: the CVSS 9.8 unauthenticated ASP.NET-on-IIS code-execution flaw patched Dec 8 saw mass exploitation from Dec 9 — one day later — with ransomware ops and machine-key theft following. Any Windows/IIS estate still unpatched should treat this as a patch-now item."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google DeepMind rolls out dedicated cryptanalysis safeguards on Gemini — AI labs now actively dumbing models down for crypto",
+        "source": "Google DeepMind",
+        "loc": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "DeepMind is updating Gemini's usage policy and rolling out safeguards on its latest models (Carbon and Neon) to prevent the models being used to break widely used cryptography or weaken underlying hardness assumptions. Defensive uses (porting to PQC, security reviews, proofs) remain allowed. Lands days after the NSA/CISA/ONCD advisory urging post-quantum migration."
+      },
+      {
+        "title": "OpenAI and Anthropic pull their own post-quantum migration forward to H1 2027",
+        "source": "Anthropic",
+        "loc": "Anthropic",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "score": 7,
+        "badge": "worth",
+        "summary": "After AI models uncovered new attacks on the math behind modern encryption, OpenAI and Anthropic issued a joint statement backing the NSA's call for immediate post-quantum transition — and are accelerating their own migration from 'several years out' to H1 2027, with critical systems first. Expect PQC support to show up in cloud platforms faster than planned."
+      },
+      {
+        "title": "North Korean crypto hacks reportedly powered by AI and social engineering",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Reporting suggests DPRK operators are now using AI tooling plus social engineering to pull off crypto thefts — the 'AI-accelerated attacker' thesis moving from prediction to observed practice, consistent with last week's Canada privacy-commissioner commentary."
+      },
+      {
+        "title": "Claude may seem a little meaner than ChatGPT — and it's deliberate",
+        "source": "Engadget",
+        "loc": "Engadget",
+        "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Engadget piece on why Claude's personality trends toward more friction and pushback than ChatGPT — design choices around sycophancy and over-agreement. Light read, but useful context if you're comparing assistant behaviours across tools."
+      }
+    ],
+    "it": [
+      {
+        "title": "SK hynix begins mass production of HBM4E — 16Gbps+ per pin, 20%+ better power efficiency",
+        "source": "SK hynix",
+        "loc": "SK hynix",
+        "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "SK hynix completed HBM4E development and started early mass production of 8-High stacks on 32Gb 1c DRAM — exceeding 16Gbps per pin with 20%+ power-efficiency gains. Big signal for 2027 AI hardware roadmaps: memory, not just logic, is the bottleneck everyone is racing to fix."
+      },
+      {
+        "title": "Nvidia's AI chips now consume 6–9% of world EUV lithography capacity, up from ~1% in 2023",
+        "source": "Epoch AI",
+        "loc": "Epoch AI",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Epoch AI estimates Nvidia chips needed ~13 million EUV exposures in 2026 vs 0.7M in 2023 — HBM memory is the primary driver (per-chip intensity up ~5x from H100 to B300). 244 points on HN. If you're budgeting GPU supply or cloud AI capacity for 2027, this is the constraint to watch."
+      },
+      {
+        "title": "Cisco quietly buys 6-month-old AI security startup Crimson Ray for its Splunk unit",
+        "source": "GeekWire",
+        "loc": "GeekWire",
+        "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Cisco's fourth acquisition of 2026 folds Crimson Ray's 'AI harness' (unifies security tooling, turns investigations into repeatable agents) into Splunk's agentic-operations push. Relevant if you live in Splunk: expect Splunk AI agents to get a reasoning layer over third-party security tools."
+      },
+      {
+        "title": "Windows 3.1 source code leaks to archive.org via OS/2 2.x CD dump",
+        "source": "OSNews",
+        "loc": "OSNews",
+        "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Someone leaked the Windows 3.1 source (the OS/2 2.x implementation) to archive.org over Christmas — OS plus applications. Gist already exists for building it. Nostalgia gold and a genuine window into 1990s Windows engineering."
+      },
+      {
+        "title": "Supercomputing gets trendy as the AI kids rediscover HPC problems",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+        "score": 5,
+        "badge": "skim",
+        "summary": "The Register notes AI infrastructure teams are running into the same networking, scheduling and interconnect problems HPC solved decades ago — and now with more money. Amusing, and a decent reminder that cloud/infra fundamentals still matter in the AI era."
+      },
+      {
+        "title": "Trump to sign bill restricting China's access to advanced AI chips; Beijing threatens rare-earth retaliation",
+        "source": "Reuters",
+        "loc": "Reuters",
+        "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Trump said he'll sign unanimously-passed legislation tightening US export controls on advanced AI chips and chipmaking equipment to China — chip tracking to combat smuggling, congressional power over export licenses, allies compelled to restrict equipment sales. Beijing calls it a departure from the Trump-Xi understanding and is weighing rare-earth export curbs, possibly an outright ban. Supply-chain fallout will reach cloud GPU pricing well into 2027."
+      }
+    ],
+    "au": [
+      {
+        "title": "ASD: federal government websites stay switched off until Jan 4 — incidents up 70% in H2 2026",
+        "source": "Australian Financial Review",
+        "loc": "Australian Financial Review",
+        "url": "https://www.afr.com/companies/financial-services/government-agencies-shut-online-services-to-protect-against-cyber-attack-20261223-p61ofz",
+        "score": 7,
+        "badge": "worth",
+        "summary": "On ASD advice, multiple federal departments are keeping websites and online services suspended through the festive period — a precaution, not a hack — until Jan 4, with Queensland's Energex and Powerlink sites down too. The backdrop: ASD reports cyber incidents up 70% in the second half of 2026 and has issued an advisory urging major firms to harden infrastructure. Sites being offline means fewer eyes on dashboards — the attack window is open while staff are away."
+      },
+      {
+        "title": "Australia heads into 2027 in tech turmoil: teen social media ban fallout and AI-fuelled cyber threats",
+        "source": "The Guardian",
+        "loc": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Guardian year-ahead piece on Australia's 2027: the world-first under-16 social media ban's enforcement aftermath, AI-fuelled cyber attacks, and the country's reputation for taking on big tech. Useful framing for the local regulatory climate."
+      }
+    ],
+    "videos": [
+      {
+        "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=AM5A4yig7UY",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "SKIM — 8 min; the 'streamhouse' pitch (continuous bronze→silver→gold refinement instead of scheduled batch stages) is worth 4 minutes if you're designing agent-facing data pipelines.",
+        "summary": "IBM Technology argues batch medallion pipelines (bronze/silver/gold with scheduled jobs between stages) can't feed real-time AI agents — decisions made in milliseconds are wrong if based on yesterday's data. Proposes a 'streamhouse': capture, transport, transform, govern, serve as one continuous flow, with medallion refinement happening in flight. Bank fraud-assistant example makes the latency argument concrete. Solid cloud/data-architecture framing; marketing for IBM's stack is obvious but the concept maps cleanly to any lakehouse."
+      }
+    ]
+  },
+  "also": [
+    { "title": "Trump to sign bill restricting China's access to advanced AI chips; Beijing threatens rare-earth retaliation", "source": "Reuters", "loc": "Reuters", "score": 7, "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/" },
+    { "title": "Intel GPU D270: software ready for evolving AI models", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html" },
+    { "title": "Asahi Linux Progress Report 7.4", "source": "Hacker News", "loc": "Hacker News", "score": 4, "url": "https://asahilinux.org/2026/12/progress-report-7-4/" },
+    { "title": "The important ChatGPT security settings you should be using", "source": "Engadget", "loc": "Engadget", "score": 4, "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/" },
+    { "title": "You Can't Force People to Fix Things: An Interview with Colin Percival", "source": "Simon Willison", "loc": "Simon Willison", "score": 4, "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/" },
+    { "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more", "source": "MarkTechPost", "loc": "MarkTechPost", "score": 4, "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/" },
+    { "title": "Japan's word of the year is 'gyurareru' — losing your job to AI", "source": "Nippon.com", "loc": "Nippon.com", "score": 4, "url": "https://www.nippon.com/en/articles/-/58275" },
+    { "title": "Weaponized AI makes cybersecurity the top play in 2027 — investor Rick Heitzmann", "source": "Hacker News", "loc": "Hacker News", "score": 3, "url": "https://news.ycombinator.com/item?id=51076089" },
+    { "title": "Meet Superintelligence 1: A 72.9M Reasoning Model", "source": "MarkTechPost", "loc": "MarkTechPost", "score": 3, "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/" },
+    { "title": "OSAI Defense", "source": "Hacker News", "loc": "Hacker News", "score": 3, "url": "https://osaidefense.org/" },
+    { "title": "State of Obsidian 2026", "source": "Hacker News", "loc": "Hacker News", "score": 3, "url": "https://obsidian.md/2026/" }
+  ]
+}
