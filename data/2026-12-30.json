@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-29T19:32:27.926487+00:00",
+  "vibe": "Supply-chain season: Gemini 4 code stolen, Citrix and Ansible Galaxy breached, and CISA-flagged flaws actively exploited \u2014 patch first, read second.",
+  "stats": {
+    "scanned": 106,
+    "surfaced": 18,
+    "videos_watched": 4,
+    "sources": 22
+  },
+  "sections": {
+    "cyber": [
+      {
+        "title": "Google confirms hackers stole Gemini 4 AI model code in Christmas cyberattack",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "score": 9,
+        "badge": "must",
+        "summary": "Google says attackers exfiltrated Gemini 4 Hydrogen and Carbon model code from a test environment; corroborated by The Hacker News, The Record, CyberScoop and Engadget. SEC disclosure filed."
+      },
+      {
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Critical remote code execution in ByteDance's AI agent actively exploited; CVSS 10.0 UI-TARS flaw still unpatched in three npm packages."
+      },
+      {
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Halo2Shell zero-day hitting unpatched self-hosted HaloPSA servers \u2014 vendor advice is to take instances offline until patched."
+      },
+      {
+        "title": "Citrix says hacker stole customer data in Endpoint Management Cloud breach",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Citrix Endpoint Management Cloud breach exposed device-management credentials; rotate API keys/credentials now. CyberScoop, BleepingComputer and The Record corroborate."
+      },
+      {
+        "title": "CISA warns of active attacks exploiting SonicWall, Movable Type and Rocket Software flaws",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "score": 8,
+        "badge": "worth",
+        "summary": "CISA confirms SonicWall auth bypass now exploited in attacks; three flaw families on the Known Exploited list."
+      },
+      {
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Ansible Galaxy registry breached; attackers planted code targeting users' GitHub OAuth tokens. Lava published full zero-day technical details Dec 29."
+      },
+      {
+        "title": "PaperCut ships urgent patches after attackers chain up to 4 flaws for RCE",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Chained flaws (incl. CVE-2026-81578/82078) allow unauthenticated RCE in PaperCut NG/MF; urgent patches available."
+      },
+      {
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Breach behind the global Blackboard LMS outage \u2014 institutions affected worldwide."
+      },
+      {
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Japan suspended online services after the My Number Portal breach."
+      },
+      {
+        "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Starlink patched a Dishy terminal RCE quickly; two Vienna students separately netted a $100k SpaceX bounty hacking a dish."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic removes hidden Claude Desktop fingerprinting module",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Anthropic removed the 'Umber Finch' device-fingerprinting code from Claude apps after public backlash; similar Android/iOS code disabled. The Verge, Engadget, CyberScoop and The Register report."
+      },
+      {
+        "title": "Google pledges to stop Gemini breaking widely used cryptography",
+        "source": "Engadget",
+        "loc": "Engadget",
+        "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon after warnings Gemini was helping break widely used cryptography."
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Founders' playbook for surviving frontier-lab feature launches; timely 2027 read."
+      },
+      {
+        "title": "AI's gift to workers in 2027 could be more security holes to patch",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "AI tooling is creating as many security holes as it fixes \u2014 a sober 2027 outlook."
+      }
+    ],
+    "it": [
+      {
+        "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "AWS pricing lever worth watching for cloud cost planning \u2014 GPUs first, more to follow."
+      },
+      {
+        "title": "QEMU VM escape flaw forces VPS power cycles as hosting provider warns reboots aren't enough",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "score": 5,
+        "badge": "skim",
+        "summary": "VM-escape flaw means rebooting may not clear it; providers power-cycling VPS fleets."
+      },
+      {
+        "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Mapped Nvidia's venture portfolio \u2014 useful infra/ecosystem context."
+      }
+    ],
+    "au": [
+      {
+        "title": "Australia's worst cyber month on record: more than 25 organisations hit in just 10 days",
+        "source": "techAU",
+        "loc": "techAU",
+        "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+        "score": 7,
+        "badge": "worth",
+        "summary": "December 2026 wave hit banks, health providers and government agencies incl. Regional Australia Bank, 4Cyte, Megaport, McPherson's, Crown and JB Hi-Fi/Officeworks via third parties. ASD-linked advice: patch .NET/IIS, MFA everywhere, vendor review."
+      }
+    ],
+    "videos": [
+      {
+        "title": "Gemini Notebook: AI That Sticks to Your Sources",
+        "channel": "The AI Advantage",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=-SX4YF-xwMw",
+        "score": 5,
+        "badge": "skim",
+        "verdict": "SKIM \u2014 No transcript available; rate from title/metadata only. Worth a look if you use NotebookLM-style source-grounded research.",
+        "summary": "Source-grounded AI notebook demo \u2014 no transcript was available, so this is a low-confidence, title-only skim."
+      },
+      {
+        "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "SKIM \u2014 Solid decision framework on data control vs. convenience; skim the contract-data / sensitive-data segment.",
+        "summary": "Useful API-vs-self-host decision framing: APIs scale and are easy, self-hosting buys data-location, storage and logging control \u2014 the right call when contracts hold sensitive data."
+      },
+      {
+        "title": "When AI Gets Really Good at Doing the Wrong Thing",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=jCSgEBL_Ev0",
+        "score": 5,
+        "badge": "skim",
+        "verdict": "SKIM \u2014 Opinion piece on guardrails for autonomous loops; skim the guardrails segment.",
+        "summary": "Argument that AI loops will get better at doing their tasks \u2014 including doing the wrong thing really well \u2014 so human guardrails and steering matter more, not less."
+      }
+    ]
+  },
+  "also": [
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "source": "BleepingComputer",
+      "loc": "BleepingComputer",
+      "score": 4,
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-used-on-less-than-10/"
+    },
+    {
+      "title": "Backdoor in Debian Linux",
+      "source": "Schneier on Security",
+      "loc": "Schneier on Security",
+      "score": 4,
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "source": "BleepingComputer",
+      "loc": "BleepingComputer",
+      "score": 4,
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+      "title": "Laravel Livewire patches critical flaw \u2014 unauthenticated PHP code execution",
+      "source": "The Hacker News",
+      "loc": "The Hacker News",
+      "score": 4,
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    },
+    {
+      "title": "Lantern VPN breach exposed Android and Linux signing keys",
+      "source": "The Hacker News",
+      "loc": "The Hacker News",
+      "score": 4,
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+    },
+    {
+      "title": "Yale New Haven Health to pay $7m for cybersecurity failings leading to 2025 breach",
+      "source": "The Record",
+      "loc": "The Record",
+      "score": 4,
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+    },
+    {
+      "title": "Mailcow warns of attacks targeting SOGo flaw exposing every mailbox",
+      "source": "The Hacker News",
+      "loc": "The Hacker News",
+      "score": 4,
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    },
+    {
+      "title": "Google Cloud RaMP \u2014 Tagging Guide",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=zcesgdHShAI"
+    },
+    {
+      "title": "How do I troubleshoot API Gateway HTTP invoke errors?",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=ejFyUYX3BZo"
+    },
+    {
+      "title": "One AI Assistant for All Your Tasks",
+      "source": "YouTube",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=_PthQikzWJk"
+    },
+    {
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman to testify in Congress about AI safety",
+      "source": "Engadget",
+      "loc": "Engadget",
+      "score": 4,
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 4,
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "source": "The Verge AI",
+      "loc": "The Verge",
+      "score": 3,
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
+    {
+      "title": "Linux man-pages no longer maintained due to lack of funding",
+      "source": "HackerNews",
+      "loc": "Hacker News",
+      "score": 3,
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source": "HackerNews",
+      "loc": "Hacker News",
+      "score": 3,
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    },
+    {
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "HackerNews",
+      "loc": "Hacker News",
+      "score": 3,
+      "url": "https://kantiai.com/"
+    }
+  ]
+}
