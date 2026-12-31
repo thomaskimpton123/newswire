@@ -1,0 +1,340 @@
+{
+  "date": "2027-01-01",
+  "generated": "2026-12-31T20:44:20.621487+00:00",
+  "vibe": "New Year's Day, but patch day: AI labs lock down crypto-breaking, a suspected zero-day hits ZeroTier, CISA flags eight flaws — plus Equifax/Pepper Money and a NetScaler session-theft wave, and Australia's cyber shutdown continues.",
+  "stats": {
+    "scanned": 63,
+    "surfaced": 26,
+    "videos_watched": 2,
+    "sources": 17
+  },
+  "sections": {
+    "cyber": [
+      {
+        "title": "ZeroTier discloses breach linked to suspected zero-day, urges users to recreate networks",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "score": 9,
+        "badge": "must",
+        "summary": "Intrusion Dec 18–22 via suspected zero-day in Legacy Central reached internal network, databases and possibly hosted controller keys. Credentials rotated, patched, new servers deployed — recreate your networks and audit Dec 18–22 logs."
+      },
+      {
+        "title": "CISA flags 8 actively exploited flaws in Trellix HX, VMware vCenter and PaperCut",
+        "source": "The Hacker News",
+        "loc": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "score": 9,
+        "badge": "must",
+        "summary": "KEV additions Dec 30 include a Trellix HX zero-day chain (CVE-2026-13403, CVSS 10.0) against internet-facing appliances, PaperCut weak-auth (CVE-2026-94182, 9.3) and VMware vCenter command injection. Patch now."
+      },
+      {
+        "title": "NetScaler session hijack: 94 gateways issued valid cookies in a 24 Dec scan",
+        "source": "SOCRadar via Rod Trent",
+        "loc": "SOCRadar",
+        "url": "https://rodtrent.substack.com/p/security-check-in-quick-hits-cisa-190",
+        "score": 8,
+        "badge": "worth",
+        "summary": "A 24 December campaign scanned 9,337 Citrix NetScaler ADC/Gateway endpoints (69 countries) for CVE-2026-19490 (CVSS 9.3, patched Aug 2026). 94 still-vulnerable devices issued valid session cookies to the operator — patch and terminate ALL active/persistent sessions, or stolen cookies keep working."
+      },
+      {
+        "title": "CISA adds HaloPSA auth bypass CVE-2026-160777 (CVSS 9.3) to KEV — Halo2Shell chain",
+        "source": "Windows Forum / CISA",
+        "loc": "CISA",
+        "url": "https://cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Added Dec 31. Two Slack-import flags make HaloPSA treat anonymous requests as trusted, chainable to Windows command execution. Patch self-hosted servers before Jan 3 remediation date."
+      },
+      {
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Anthropic says it faced attacks similar to the one that led to Google Gemini 4 code theft from a compromised employee credential. Corroborated by The Hacker News."
+      },
+      {
+        "title": "NSA, CISA urge immediate action on ECC, DSA and Diffie-Hellman after AI discoveries",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "AI-assisted work weakened widely used crypto; agencies want migration to post-quantum systems in H1 2027. Four cryptologic algorithms flagged for urgent attention."
+      },
+      {
+        "title": "Vail Resorts breach exposed personal info of 8.9 million guests",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Large guest-data exposure confirmed Dec 31; scope details still emerging."
+      },
+      {
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Social-engineered employee accounts led to breach with billing-fraud exposure for Zoho customers. Investigation ongoing."
+      },
+      {
+        "title": "First-known exploit chain against Apple's iOS 27 has unusual features",
+        "source": "CyberScoop",
+        "loc": "CyberScoop",
+        "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "d0wnp0ur Safari exploit kit seen in active attacks via iVerify. Early days — worth knowing, not yet a patch panic."
+      },
+      {
+        "title": "New Vim flaw allows Linux/macOS command execution when opening files",
+        "source": "BleepingComputer",
+        "loc": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Crafted text file can run commands on open. Treat untrusted files as code."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google joins OpenAI and Anthropic banning AI from cracking encryption",
+        "source": "Digital Trends via Yahoo",
+        "loc": "Digital Trends",
+        "url": "https://tech.yahoo.com/ai/gemini/articles/google-joins-openai-anthropic-banning-065333720.html",
+        "score": 8,
+        "badge": "worth",
+        "summary": "DeepMind rolling out safeguards on Gemini Carbon/Neon to block cryptanalysis after NSA warned AI posed a significant threat Dec 2. Policy text due Jan 5 still omits cryptography."
+      },
+      {
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "score": 7,
+        "badge": "worth",
+        "summary": "1000+ HN points. Desktop client reportedly uploads local code despite privacy switches — check your setup if you code with it."
+      },
+      {
+        "title": "Claude Desktop sent plaintext chat titles to third-party tracker via cloaked subdomain",
+        "source": "Tom's Hardware",
+        "loc": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Sift telemetry included hardware details, timestamps and chat URLs, with zero enterprise exemptions. See also the 'Amber Finch' hidden scanner video below."
+      },
+      {
+        "title": "OpenAI lost more money in 3 months than Anthropic has in its history",
+        "source": "247 Wall St. via Hacker News",
+        "loc": "Hacker News",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "197 HN points. Losses mount as IPO talk continues — market-watch colour, not an operational signal."
+      },
+      {
+        "title": "New York's AI safety law takes effect Jan 1 — $3M fines for repeat violators",
+        "source": "ZDNet",
+        "loc": "ZDNet",
+        "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "RAISE Act enforcement starts today. Relevant if you deploy frontier models in the US."
+      },
+      {
+        "title": "AI is coming up with math that even experts find strange",
+        "source": "TechCrunch",
+        "loc": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Frontier models producing surprising mathematical results — curiosity piece, low actionability."
+      }
+    ],
+    "it": [
+      {
+        "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+        "source": "The Register",
+        "loc": "The Register",
+        "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Sovereign-cloud migration leaving AWS baggage — a useful cloud-engineering cautionary tale."
+      },
+      {
+        "title": "How to decide what to patch in a same-day exploitation era",
+        "source": "CyberScoop",
+        "loc": "CyberScoop",
+        "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Practical prioritisation framework as exploits land same-day. Timely given today's KEV batch."
+      },
+      {
+        "title": "Chromium, the open-source browser Chrome is built from, is in F-Droid",
+        "source": "Hacker News",
+        "loc": "Hacker News",
+        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "score": 5,
+        "badge": "skim",
+        "summary": "224 HN points. F-Droid packaging widens Chromium's free-software reach."
+      }
+    ],
+    "au": [
+      {
+        "title": "Equifax Australia: credit files accessed with Pepper Money customer credentials",
+        "source": "ABC News",
+        "loc": "ABC News",
+        "url": "https://www.abc.net.au/news/",
+        "score": 8,
+        "badge": "worth",
+        "summary": "Reported 31 Dec: someone accessed Equifax credit histories using credentials belonging to non-bank lender Pepper Money, with a $1,000 loan attempt in a customer's name. Neither company would say how many people were affected — check your credit file and watch for Pepper Money loan notices."
+      },
+      {
+        "title": "CommSec customers' passports and selfies exposed via AU10TIX supplier hack",
+        "source": "TMC Insight / ABC News",
+        "loc": "ABC News",
+        "url": "https://insight.tmcnet.com/insight/supplier-hack-exposes-commsec-customers-passports-and-selfies-61a865",
+        "score": 8,
+        "badge": "worth",
+        "summary": "CBA's CommSec learned Dec 21 that attackers stole passport/driver's licence images and verification selfies from identity provider AU10TIX (attack Nov 25). No fraud confirmed yet; count undisclosed."
+      },
+      {
+        "title": "Woolworths says early-December cyberattacks cost about A$1 billion",
+        "source": "BigGo / Wall Street CN",
+        "loc": "BigGo",
+        "url": "https://finance.biggo.com/news/82a07b37-a5f2-4792-8a3e-4c828f18d6af",
+        "score": 7,
+        "badge": "worth",
+        "summary": "Two Dec 4 and Dec 8 attacks disrupted operations; Coles expected to gain A$360m. Part of the December wave hitting 90+ Australian organisations."
+      },
+      {
+        "title": "European banks shut off online services as cyberattacks surge",
+        "source": "The Record",
+        "loc": "The Record",
+        "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+        "score": 5,
+        "badge": "skim",
+        "summary": "Pre-Christmas AI-fear-driven shutdowns — context for Australia's holiday-season attack wave."
+      },
+      {
+        "title": "ATO takes services offline until 4 Jan over cyber-attack surge",
+        "source": "ATO",
+        "loc": "ATO",
+        "url": "https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security",
+        "score": 6,
+        "badge": "skim",
+        "summary": "Precautionary, not a breach: no taxpayer data compromised. Some ATO services offline 24 Dec–4 Jan while defences are strengthened, as Australia faces ~70% more cyber-attacks than 2025. Online services for individuals, business and agents remain available."
+      }
+    ],
+    "videos": [
+      {
+        "title": "What Anthropic Just Slipped Onto Your Computer",
+        "channel": "Two Minute Papers",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+        "score": 7,
+        "badge": "worth",
+        "verdict": "WATCH — ties directly to today's Claude telemetry/Sift reports",
+        "summary": "Anthropic hid an encrypted 'Amber Finch' scanner in Claude Desktop (Dec 15–27) that could check 136 fields: hardware IDs, open ports, antivirus settings, mouse/keyboard activity. Ran on <10% of personal accounts per Anthropic; users never consented."
+      },
+      {
+        "title": "Skills vs. Subagents: How AI Coding Agents Divide Work",
+        "channel": "IBM Technology",
+        "source": "YouTube",
+        "loc": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Ui3NfHhkhZI",
+        "score": 6,
+        "badge": "skim",
+        "verdict": "SKIM — useful context-window framing, summary captures it",
+        "summary": "Skills are markdown instructions loaded into the main agent's context window; subagents run separately and keep noise out. Choose by what should stay in context, not by task type alone."
+      }
+    ]
+  },
+  "also": [
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "source": "Reclaim The Net",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    },
+    {
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "source": "The Record",
+      "loc": "The Record",
+      "score": 4,
+      "url": "https://therecord.media/spain-football-rfef-cyberattack"
+    },
+    {
+      "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+      "source": "Washington Post",
+      "loc": "Hacker News",
+      "score": 4,
+      "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks/"
+    },
+    {
+      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "source": "MarkTechPost",
+      "loc": "MarkTechPost",
+      "score": 4,
+      "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+    },
+    {
+      "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "source": "MarkTechPost",
+      "loc": "MarkTechPost",
+      "score": 4,
+      "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/"
+    },
+    {
+      "title": "Qwen-Audio-4 Live, ASR and TTS voice models",
+      "source": "MarkTechPost",
+      "loc": "MarkTechPost",
+      "score": 4,
+      "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+    },
+    {
+      "title": "How Agentic Data Will Get You to Your Destination | Cloud Report at re:Invent",
+      "source": "YouTube / Amazon Web Services",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=1UFODOjBX1I"
+    },
+    {
+      "title": "My Agents Ran Mutation Tests for Weeks",
+      "source": "YouTube / DevOps Toolkit",
+      "loc": "YouTube",
+      "score": 4,
+      "url": "https://www.youtube.com/watch?v=hXomwucVf9I"
+    },
+    {
+      "title": "Hunting Seed Phrases",
+      "source": "YouTube / John Hammond",
+      "loc": "YouTube",
+      "score": 3,
+      "url": "https://www.youtube.com/watch?v=asvCQSIO1xU"
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "source": "Dark Reading",
+      "loc": "Dark Reading",
+      "score": 3,
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security"
+    },
+    {
+      "title": "The AI graveyard: projects and startups that didn't make it",
+      "source": "TechCrunch",
+      "loc": "TechCrunch",
+      "score": 3,
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    }
+  ]
+}
